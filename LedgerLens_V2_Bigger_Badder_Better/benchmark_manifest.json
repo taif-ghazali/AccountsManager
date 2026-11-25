@@ -1,0 +1,42 @@
+{
+  "invoices": 500,
+  "bank_transactions": 700,
+  "customers": 80,
+  "allocation_relationships": 730,
+  "base_scenarios": 460,
+  "overlay_diagnostics": 30,
+  "total_scenarios": 490,
+  "invoice_settlement_counts": {
+    "settled": 390,
+    "unsettled": 100,
+    "partially_settled": 10
+  },
+  "transaction_dispositions": {
+    "allocated": 600,
+    "unmatched": 30,
+    "manual_review": 25,
+    "exclude_reversed_pair": 20,
+    "duplicate_review": 15,
+    "allocated_with_excess": 10
+  },
+  "allocation_patterns": {
+    "one_to_one": 80,
+    "many_to_one": 70,
+    "unmatched_invoice": 70,
+    "one_to_many": 40,
+    "many_to_many": 40,
+    "unmatched_bank_transaction": 30,
+    "sequential_partial_final": 20,
+    "sequential_partial_open_balance": 20,
+    "advance_then_final": 20,
+    "conflicting_reference": 15,
+    "duplicate_candidate": 15,
+    "reversal_or_return": 10,
+    "bank_fee_or_net_difference": 10,
+    "cross_customer_confirmation": 10,
+    "same_amount_date_collision": 10,
+    "repeated_import_idempotency": 10,
+    "reversal_balance_restoration": 10,
+    "overpayment_excess_unapplied": 10
+  }
+}

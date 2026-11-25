@@ -1,0 +1,491 @@
+scenario_id,scenario_type,difficulty,description,invoice_ids,transaction_ids,expected_disposition,notes,is_overlay_diagnostic
+SCN-0001,one_to_one,L1,Single transaction settles one invoice.,INV-0001,TXN-0001,auto_eligible,,False
+SCN-0002,one_to_one,L1,Single transaction settles one invoice.,INV-0002,TXN-0002,auto_eligible,,False
+SCN-0003,one_to_one,L1,Single transaction settles one invoice.,INV-0003,TXN-0003,auto_eligible,,False
+SCN-0004,one_to_one,L1,Single transaction settles one invoice.,INV-0004,TXN-0004,auto_eligible,,False
+SCN-0005,one_to_one,L1,Single transaction settles one invoice.,INV-0005,TXN-0005,auto_eligible,,False
+SCN-0006,one_to_one,L1,Single transaction settles one invoice.,INV-0006,TXN-0006,auto_eligible,,False
+SCN-0007,one_to_one,L1,Single transaction settles one invoice.,INV-0007,TXN-0007,auto_eligible,,False
+SCN-0008,one_to_one,L1,Single transaction settles one invoice.,INV-0008,TXN-0008,auto_eligible,,False
+SCN-0009,one_to_one,L1,Single transaction settles one invoice.,INV-0009,TXN-0009,auto_eligible,,False
+SCN-0010,one_to_one,L1,Single transaction settles one invoice.,INV-0010,TXN-0010,auto_eligible,,False
+SCN-0011,one_to_one,L1,Single transaction settles one invoice.,INV-0011,TXN-0011,auto_eligible,,False
+SCN-0012,one_to_one,L1,Single transaction settles one invoice.,INV-0012,TXN-0012,auto_eligible,,False
+SCN-0013,one_to_one,L1,Single transaction settles one invoice.,INV-0013,TXN-0013,auto_eligible,,False
+SCN-0014,one_to_one,L1,Single transaction settles one invoice.,INV-0014,TXN-0014,auto_eligible,,False
+SCN-0015,one_to_one,L1,Single transaction settles one invoice.,INV-0015,TXN-0015,auto_eligible,,False
+SCN-0016,one_to_one,L1,Single transaction settles one invoice.,INV-0016,TXN-0016,auto_eligible,,False
+SCN-0017,one_to_one,L1,Single transaction settles one invoice.,INV-0017,TXN-0017,auto_eligible,,False
+SCN-0018,one_to_one,L1,Single transaction settles one invoice.,INV-0018,TXN-0018,auto_eligible,,False
+SCN-0019,one_to_one,L1,Single transaction settles one invoice.,INV-0019,TXN-0019,auto_eligible,,False
+SCN-0020,one_to_one,L1,Single transaction settles one invoice.,INV-0020,TXN-0020,auto_eligible,,False
+SCN-0021,one_to_one,L1,Single transaction settles one invoice.,INV-0021,TXN-0021,auto_eligible,,False
+SCN-0022,one_to_one,L1,Single transaction settles one invoice.,INV-0022,TXN-0022,auto_eligible,,False
+SCN-0023,one_to_one,L1,Single transaction settles one invoice.,INV-0023,TXN-0023,auto_eligible,,False
+SCN-0024,one_to_one,L1,Single transaction settles one invoice.,INV-0024,TXN-0024,auto_eligible,,False
+SCN-0025,one_to_one,L1,Single transaction settles one invoice.,INV-0025,TXN-0025,auto_eligible,,False
+SCN-0026,one_to_one,L1,Single transaction settles one invoice.,INV-0026,TXN-0026,auto_eligible,,False
+SCN-0027,one_to_one,L1,Single transaction settles one invoice.,INV-0027,TXN-0027,auto_eligible,,False
+SCN-0028,one_to_one,L1,Single transaction settles one invoice.,INV-0028,TXN-0028,auto_eligible,,False
+SCN-0029,one_to_one,L1,Single transaction settles one invoice.,INV-0029,TXN-0029,auto_eligible,,False
+SCN-0030,one_to_one,L1,Single transaction settles one invoice.,INV-0030,TXN-0030,auto_eligible,,False
+SCN-0031,one_to_one,L1,Single transaction settles one invoice.,INV-0031,TXN-0031,auto_eligible,,False
+SCN-0032,one_to_one,L1,Single transaction settles one invoice.,INV-0032,TXN-0032,auto_eligible,,False
+SCN-0033,one_to_one,L1,Single transaction settles one invoice.,INV-0033,TXN-0033,auto_eligible,,False
+SCN-0034,one_to_one,L1,Single transaction settles one invoice.,INV-0034,TXN-0034,auto_eligible,,False
+SCN-0035,one_to_one,L1,Single transaction settles one invoice.,INV-0035,TXN-0035,auto_eligible,,False
+SCN-0036,one_to_one,L1,Single transaction settles one invoice.,INV-0036,TXN-0036,auto_eligible,,False
+SCN-0037,one_to_one,L1,Single transaction settles one invoice.,INV-0037,TXN-0037,auto_eligible,,False
+SCN-0038,one_to_one,L1,Single transaction settles one invoice.,INV-0038,TXN-0038,auto_eligible,,False
+SCN-0039,one_to_one,L1,Single transaction settles one invoice.,INV-0039,TXN-0039,auto_eligible,,False
+SCN-0040,one_to_one,L1,Single transaction settles one invoice.,INV-0040,TXN-0040,auto_eligible,,False
+SCN-0041,one_to_one,L1,Single transaction settles one invoice.,INV-0041,TXN-0041,auto_eligible,,False
+SCN-0042,one_to_one,L1,Single transaction settles one invoice.,INV-0042,TXN-0042,auto_eligible,,False
+SCN-0043,one_to_one,L1,Single transaction settles one invoice.,INV-0043,TXN-0043,auto_eligible,,False
+SCN-0044,one_to_one,L1,Single transaction settles one invoice.,INV-0044,TXN-0044,auto_eligible,,False
+SCN-0045,one_to_one,L1,Single transaction settles one invoice.,INV-0045,TXN-0045,auto_eligible,,False
+SCN-0046,one_to_one,L1,Single transaction settles one invoice.,INV-0046,TXN-0046,auto_eligible,,False
+SCN-0047,one_to_one,L1,Single transaction settles one invoice.,INV-0047,TXN-0047,auto_eligible,,False
+SCN-0048,one_to_one,L1,Single transaction settles one invoice.,INV-0048,TXN-0048,auto_eligible,,False
+SCN-0049,one_to_one,L1,Single transaction settles one invoice.,INV-0049,TXN-0049,auto_eligible,,False
+SCN-0050,one_to_one,L1,Single transaction settles one invoice.,INV-0050,TXN-0050,auto_eligible,,False
+SCN-0051,one_to_one,L1,Single transaction settles one invoice.,INV-0051,TXN-0051,auto_eligible,,False
+SCN-0052,one_to_one,L1,Single transaction settles one invoice.,INV-0052,TXN-0052,auto_eligible,,False
+SCN-0053,one_to_one,L1,Single transaction settles one invoice.,INV-0053,TXN-0053,auto_eligible,,False
+SCN-0054,one_to_one,L1,Single transaction settles one invoice.,INV-0054,TXN-0054,auto_eligible,,False
+SCN-0055,one_to_one,L1,Single transaction settles one invoice.,INV-0055,TXN-0055,auto_eligible,,False
+SCN-0056,one_to_one,L1,Single transaction settles one invoice.,INV-0056,TXN-0056,auto_eligible,,False
+SCN-0057,one_to_one,L1,Single transaction settles one invoice.,INV-0057,TXN-0057,auto_eligible,,False
+SCN-0058,one_to_one,L1,Single transaction settles one invoice.,INV-0058,TXN-0058,auto_eligible,,False
+SCN-0059,one_to_one,L1,Single transaction settles one invoice.,INV-0059,TXN-0059,auto_eligible,,False
+SCN-0060,one_to_one,L1,Single transaction settles one invoice.,INV-0060,TXN-0060,auto_eligible,,False
+SCN-0061,one_to_one,L1,Single transaction settles one invoice.,INV-0061,TXN-0061,auto_eligible,,False
+SCN-0062,one_to_one,L1,Single transaction settles one invoice.,INV-0062,TXN-0062,auto_eligible,,False
+SCN-0063,one_to_one,L1,Single transaction settles one invoice.,INV-0063,TXN-0063,auto_eligible,,False
+SCN-0064,one_to_one,L1,Single transaction settles one invoice.,INV-0064,TXN-0064,auto_eligible,,False
+SCN-0065,one_to_one,L1,Single transaction settles one invoice.,INV-0065,TXN-0065,auto_eligible,,False
+SCN-0066,one_to_one,L1,Single transaction settles one invoice.,INV-0066,TXN-0066,auto_eligible,,False
+SCN-0067,one_to_one,L1,Single transaction settles one invoice.,INV-0067,TXN-0067,auto_eligible,,False
+SCN-0068,one_to_one,L1,Single transaction settles one invoice.,INV-0068,TXN-0068,auto_eligible,,False
+SCN-0069,one_to_one,L1,Single transaction settles one invoice.,INV-0069,TXN-0069,auto_eligible,,False
+SCN-0070,one_to_one,L1,Single transaction settles one invoice.,INV-0070,TXN-0070,auto_eligible,,False
+SCN-0071,one_to_one,L1,Single transaction settles one invoice.,INV-0071,TXN-0071,auto_eligible,,False
+SCN-0072,one_to_one,L1,Single transaction settles one invoice.,INV-0072,TXN-0072,auto_eligible,,False
+SCN-0073,one_to_one,L1,Single transaction settles one invoice.,INV-0073,TXN-0073,auto_eligible,,False
+SCN-0074,one_to_one,L1,Single transaction settles one invoice.,INV-0074,TXN-0074,auto_eligible,,False
+SCN-0075,one_to_one,L1,Single transaction settles one invoice.,INV-0075,TXN-0075,auto_eligible,,False
+SCN-0076,one_to_one,L1,Single transaction settles one invoice.,INV-0076,TXN-0076,auto_eligible,,False
+SCN-0077,one_to_one,L1,Single transaction settles one invoice.,INV-0077,TXN-0077,auto_eligible,,False
+SCN-0078,one_to_one,L1,Single transaction settles one invoice.,INV-0078,TXN-0078,auto_eligible,,False
+SCN-0079,one_to_one,L1,Single transaction settles one invoice.,INV-0079,TXN-0079,auto_eligible,,False
+SCN-0080,one_to_one,L1,Single transaction settles one invoice.,INV-0080,TXN-0080,auto_eligible,,False
+SCN-0081,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0081,TXN-0081;TXN-0082;TXN-0083,auto_eligible,,False
+SCN-0082,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0082,TXN-0084;TXN-0085;TXN-0086,auto_eligible,,False
+SCN-0083,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0083,TXN-0087;TXN-0088;TXN-0089,auto_eligible,,False
+SCN-0084,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0084,TXN-0090;TXN-0091;TXN-0092,auto_eligible,,False
+SCN-0085,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0085,TXN-0093;TXN-0094;TXN-0095,auto_eligible,,False
+SCN-0086,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0086,TXN-0096;TXN-0097;TXN-0098,auto_eligible,,False
+SCN-0087,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0087,TXN-0099;TXN-0100;TXN-0101,auto_eligible,,False
+SCN-0088,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0088,TXN-0102;TXN-0103;TXN-0104,auto_eligible,,False
+SCN-0089,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0089,TXN-0105;TXN-0106;TXN-0107,auto_eligible,,False
+SCN-0090,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0090,TXN-0108;TXN-0109;TXN-0110,auto_eligible,,False
+SCN-0091,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0091,TXN-0111;TXN-0112;TXN-0113,auto_eligible,,False
+SCN-0092,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0092,TXN-0114;TXN-0115;TXN-0116,auto_eligible,,False
+SCN-0093,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0093,TXN-0117;TXN-0118;TXN-0119,auto_eligible,,False
+SCN-0094,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0094,TXN-0120;TXN-0121;TXN-0122,auto_eligible,,False
+SCN-0095,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0095,TXN-0123;TXN-0124;TXN-0125,auto_eligible,,False
+SCN-0096,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0096,TXN-0126;TXN-0127;TXN-0128,auto_eligible,,False
+SCN-0097,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0097,TXN-0129;TXN-0130;TXN-0131,auto_eligible,,False
+SCN-0098,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0098,TXN-0132;TXN-0133;TXN-0134,auto_eligible,,False
+SCN-0099,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0099,TXN-0135;TXN-0136;TXN-0137,auto_eligible,,False
+SCN-0100,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0100,TXN-0138;TXN-0139;TXN-0140,auto_eligible,,False
+SCN-0101,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0101,TXN-0141;TXN-0142;TXN-0143,auto_eligible,,False
+SCN-0102,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0102,TXN-0144;TXN-0145;TXN-0146,auto_eligible,,False
+SCN-0103,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0103,TXN-0147;TXN-0148;TXN-0149,auto_eligible,,False
+SCN-0104,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0104,TXN-0150;TXN-0151;TXN-0152,auto_eligible,,False
+SCN-0105,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0105,TXN-0153;TXN-0154;TXN-0155,auto_eligible,,False
+SCN-0106,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0106,TXN-0156;TXN-0157;TXN-0158,auto_eligible,,False
+SCN-0107,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0107,TXN-0159;TXN-0160;TXN-0161,auto_eligible,,False
+SCN-0108,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0108,TXN-0162;TXN-0163;TXN-0164,auto_eligible,,False
+SCN-0109,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0109,TXN-0165;TXN-0166;TXN-0167,auto_eligible,,False
+SCN-0110,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0110,TXN-0168;TXN-0169;TXN-0170,auto_eligible,,False
+SCN-0111,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0111,TXN-0171;TXN-0172;TXN-0173,auto_eligible,,False
+SCN-0112,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0112,TXN-0174;TXN-0175;TXN-0176,auto_eligible,,False
+SCN-0113,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0113,TXN-0177;TXN-0178;TXN-0179,auto_eligible,,False
+SCN-0114,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0114,TXN-0180;TXN-0181;TXN-0182,auto_eligible,,False
+SCN-0115,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0115,TXN-0183;TXN-0184;TXN-0185,auto_eligible,,False
+SCN-0116,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0116,TXN-0186;TXN-0187;TXN-0188,auto_eligible,,False
+SCN-0117,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0117,TXN-0189;TXN-0190;TXN-0191,auto_eligible,,False
+SCN-0118,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0118,TXN-0192;TXN-0193;TXN-0194,auto_eligible,,False
+SCN-0119,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0119,TXN-0195;TXN-0196;TXN-0197,auto_eligible,,False
+SCN-0120,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0120,TXN-0198;TXN-0199;TXN-0200,auto_eligible,,False
+SCN-0121,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0121,TXN-0201;TXN-0202;TXN-0203,auto_eligible,,False
+SCN-0122,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0122,TXN-0204;TXN-0205;TXN-0206,auto_eligible,,False
+SCN-0123,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0123,TXN-0207;TXN-0208;TXN-0209,auto_eligible,,False
+SCN-0124,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0124,TXN-0210;TXN-0211;TXN-0212,auto_eligible,,False
+SCN-0125,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0125,TXN-0213;TXN-0214;TXN-0215,auto_eligible,,False
+SCN-0126,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0126,TXN-0216;TXN-0217;TXN-0218,auto_eligible,,False
+SCN-0127,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0127,TXN-0219;TXN-0220;TXN-0221,auto_eligible,,False
+SCN-0128,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0128,TXN-0222;TXN-0223;TXN-0224,auto_eligible,,False
+SCN-0129,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0129,TXN-0225;TXN-0226;TXN-0227,auto_eligible,,False
+SCN-0130,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0130,TXN-0228;TXN-0229;TXN-0230,auto_eligible,,False
+SCN-0131,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0131,TXN-0231;TXN-0232;TXN-0233,auto_eligible,,False
+SCN-0132,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0132,TXN-0234;TXN-0235;TXN-0236,auto_eligible,,False
+SCN-0133,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0133,TXN-0237;TXN-0238;TXN-0239,auto_eligible,,False
+SCN-0134,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0134,TXN-0240;TXN-0241;TXN-0242,auto_eligible,,False
+SCN-0135,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0135,TXN-0243;TXN-0244;TXN-0245,auto_eligible,,False
+SCN-0136,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0136,TXN-0246;TXN-0247;TXN-0248,auto_eligible,,False
+SCN-0137,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0137,TXN-0249;TXN-0250;TXN-0251,auto_eligible,,False
+SCN-0138,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0138,TXN-0252;TXN-0253;TXN-0254,auto_eligible,,False
+SCN-0139,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0139,TXN-0255;TXN-0256;TXN-0257,auto_eligible,,False
+SCN-0140,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0140,TXN-0258;TXN-0259;TXN-0260,auto_eligible,,False
+SCN-0141,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0141,TXN-0261;TXN-0262;TXN-0263,auto_eligible,,False
+SCN-0142,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0142,TXN-0264;TXN-0265;TXN-0266,auto_eligible,,False
+SCN-0143,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0143,TXN-0267;TXN-0268;TXN-0269,auto_eligible,,False
+SCN-0144,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0144,TXN-0270;TXN-0271;TXN-0272,auto_eligible,,False
+SCN-0145,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0145,TXN-0273;TXN-0274;TXN-0275,auto_eligible,,False
+SCN-0146,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0146,TXN-0276;TXN-0277;TXN-0278,auto_eligible,,False
+SCN-0147,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0147,TXN-0279;TXN-0280;TXN-0281,auto_eligible,,False
+SCN-0148,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0148,TXN-0282;TXN-0283;TXN-0284,auto_eligible,,False
+SCN-0149,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0149,TXN-0285;TXN-0286;TXN-0287,auto_eligible,,False
+SCN-0150,many_to_one,L2,Three separate payments cumulatively settle one invoice.,INV-0150,TXN-0288;TXN-0289;TXN-0290,auto_eligible,,False
+SCN-0151,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0151;INV-0152;INV-0153,TXN-0291,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0152,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0154;INV-0155;INV-0156,TXN-0292,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0153,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0157;INV-0158;INV-0159,TXN-0293,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0154,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0160;INV-0161;INV-0162,TXN-0294,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0155,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0163;INV-0164;INV-0165,TXN-0295,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0156,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0166;INV-0167;INV-0168,TXN-0296,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0157,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0169;INV-0170;INV-0171,TXN-0297,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0158,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0172;INV-0173;INV-0174,TXN-0298,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0159,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0175;INV-0176;INV-0177,TXN-0299,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0160,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0178;INV-0179;INV-0180,TXN-0300,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0161,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0181;INV-0182;INV-0183,TXN-0301,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0162,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0184;INV-0185;INV-0186,TXN-0302,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0163,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0187;INV-0188;INV-0189,TXN-0303,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0164,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0190;INV-0191;INV-0192,TXN-0304,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0165,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0193;INV-0194;INV-0195,TXN-0305,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0166,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0196;INV-0197;INV-0198,TXN-0306,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0167,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0199;INV-0200;INV-0201,TXN-0307,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0168,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0202;INV-0203;INV-0204,TXN-0308,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0169,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0205;INV-0206;INV-0207,TXN-0309,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0170,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0208;INV-0209;INV-0210,TXN-0310,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0171,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0211;INV-0212;INV-0213,TXN-0311,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0172,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0214;INV-0215;INV-0216,TXN-0312,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0173,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0217;INV-0218;INV-0219,TXN-0313,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0174,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0220;INV-0221;INV-0222,TXN-0314,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0175,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0223;INV-0224;INV-0225,TXN-0315,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0176,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0226;INV-0227;INV-0228,TXN-0316,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0177,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0229;INV-0230;INV-0231,TXN-0317,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0178,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0232;INV-0233;INV-0234,TXN-0318,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0179,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0235;INV-0236;INV-0237,TXN-0319,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0180,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0238;INV-0239;INV-0240,TXN-0320,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0181,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0241;INV-0242;INV-0243,TXN-0321,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0182,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0244;INV-0245;INV-0246,TXN-0322,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0183,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0247;INV-0248;INV-0249,TXN-0323,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0184,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0250;INV-0251;INV-0252,TXN-0324,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0185,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0253;INV-0254;INV-0255,TXN-0325,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0186,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0256;INV-0257;INV-0258,TXN-0326,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0187,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0259;INV-0260;INV-0261,TXN-0327,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0188,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0262;INV-0263;INV-0264,TXN-0328,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0189,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0265;INV-0266;INV-0267,TXN-0329,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0190,one_to_many,L3,One transaction explicitly distributed across three invoices.,INV-0268;INV-0269;INV-0270,TXN-0330,auto_eligible,Allocation requires reading the explicit remittance advice.,False
+SCN-0191,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0271;INV-0272,TXN-0331;TXN-0332;TXN-0333,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0192,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0273;INV-0274,TXN-0334;TXN-0335;TXN-0336,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0193,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0275;INV-0276,TXN-0337;TXN-0338;TXN-0339,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0194,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0277;INV-0278,TXN-0340;TXN-0341;TXN-0342,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0195,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0279;INV-0280,TXN-0343;TXN-0344;TXN-0345,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0196,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0281;INV-0282,TXN-0346;TXN-0347;TXN-0348,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0197,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0283;INV-0284,TXN-0349;TXN-0350;TXN-0351,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0198,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0285;INV-0286,TXN-0352;TXN-0353;TXN-0354,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0199,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0287;INV-0288,TXN-0355;TXN-0356;TXN-0357,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0200,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0289;INV-0290,TXN-0358;TXN-0359;TXN-0360,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0201,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0291;INV-0292,TXN-0361;TXN-0362;TXN-0363,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0202,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0293;INV-0294,TXN-0364;TXN-0365;TXN-0366,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0203,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0295;INV-0296,TXN-0367;TXN-0368;TXN-0369,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0204,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0297;INV-0298,TXN-0370;TXN-0371;TXN-0372,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0205,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0299;INV-0300,TXN-0373;TXN-0374;TXN-0375,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0206,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0301;INV-0302,TXN-0376;TXN-0377;TXN-0378,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0207,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0303;INV-0304,TXN-0379;TXN-0380;TXN-0381,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0208,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0305;INV-0306,TXN-0382;TXN-0383;TXN-0384,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0209,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0307;INV-0308,TXN-0385;TXN-0386;TXN-0387,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0210,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0309;INV-0310,TXN-0388;TXN-0389;TXN-0390,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0211,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0311;INV-0312,TXN-0391;TXN-0392;TXN-0393,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0212,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0313;INV-0314,TXN-0394;TXN-0395;TXN-0396,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0213,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0315;INV-0316,TXN-0397;TXN-0398;TXN-0399,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0214,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0317;INV-0318,TXN-0400;TXN-0401;TXN-0402,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0215,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0319;INV-0320,TXN-0403;TXN-0404;TXN-0405,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0216,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0321;INV-0322,TXN-0406;TXN-0407;TXN-0408,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0217,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0323;INV-0324,TXN-0409;TXN-0410;TXN-0411,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0218,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0325;INV-0326,TXN-0412;TXN-0413;TXN-0414,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0219,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0327;INV-0328,TXN-0415;TXN-0416;TXN-0417,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0220,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0329;INV-0330,TXN-0418;TXN-0419;TXN-0420,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0221,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0331;INV-0332,TXN-0421;TXN-0422;TXN-0423,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0222,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0333;INV-0334,TXN-0424;TXN-0425;TXN-0426,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0223,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0335;INV-0336,TXN-0427;TXN-0428;TXN-0429,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0224,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0337;INV-0338,TXN-0430;TXN-0431;TXN-0432,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0225,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0339;INV-0340,TXN-0433;TXN-0434;TXN-0435,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0226,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0341;INV-0342,TXN-0436;TXN-0437;TXN-0438,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0227,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0343;INV-0344,TXN-0439;TXN-0440;TXN-0441,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0228,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0345;INV-0346,TXN-0442;TXN-0443;TXN-0444,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0229,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0347;INV-0348,TXN-0445;TXN-0446;TXN-0447,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0230,many_to_many,L4,"Two invoices settled through three transactions, including a transaction split across both invoices.",INV-0349;INV-0350,TXN-0448;TXN-0449;TXN-0450,auto_eligible,All allocations are explicit in remittance advice; do not infer FIFO.,False
+SCN-0231,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0351,TXN-0451;TXN-0452;TXN-0453,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0232,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0352,TXN-0454;TXN-0455;TXN-0456,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0233,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0353,TXN-0457;TXN-0458;TXN-0459,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0234,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0354,TXN-0460;TXN-0461;TXN-0462,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0235,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0355,TXN-0463;TXN-0464;TXN-0465,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0236,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0356,TXN-0466;TXN-0467;TXN-0468,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0237,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0357,TXN-0469;TXN-0470;TXN-0471,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0238,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0358,TXN-0472;TXN-0473;TXN-0474,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0239,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0359,TXN-0475;TXN-0476;TXN-0477,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0240,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0360,TXN-0478;TXN-0479;TXN-0480,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0241,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0361,TXN-0481;TXN-0482;TXN-0483,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0242,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0362,TXN-0484;TXN-0485;TXN-0486,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0243,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0363,TXN-0487;TXN-0488;TXN-0489,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0244,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0364,TXN-0490;TXN-0491;TXN-0492,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0245,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0365,TXN-0493;TXN-0494;TXN-0495,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0246,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0366,TXN-0496;TXN-0497;TXN-0498,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0247,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0367,TXN-0499;TXN-0500;TXN-0501,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0248,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0368,TXN-0502;TXN-0503;TXN-0504,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0249,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0369,TXN-0505;TXN-0506;TXN-0507,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0250,sequential_partial_open_balance,L2,Three instalments partially settle the invoice; an outstanding balance must remain.,INV-0370,TXN-0508;TXN-0509;TXN-0510,auto_eligible,Do not mark settled: cumulative payments are 80% of the invoice amount.,False
+SCN-0251,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0371,TXN-0511;TXN-0512;TXN-0513,auto_eligible,,False
+SCN-0252,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0372,TXN-0514;TXN-0515;TXN-0516,auto_eligible,,False
+SCN-0253,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0373,TXN-0517;TXN-0518;TXN-0519,auto_eligible,,False
+SCN-0254,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0374,TXN-0520;TXN-0521;TXN-0522,auto_eligible,,False
+SCN-0255,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0375,TXN-0523;TXN-0524;TXN-0525,auto_eligible,,False
+SCN-0256,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0376,TXN-0526;TXN-0527;TXN-0528,auto_eligible,,False
+SCN-0257,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0377,TXN-0529;TXN-0530;TXN-0531,auto_eligible,,False
+SCN-0258,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0378,TXN-0532;TXN-0533;TXN-0534,auto_eligible,,False
+SCN-0259,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0379,TXN-0535;TXN-0536;TXN-0537,auto_eligible,,False
+SCN-0260,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0380,TXN-0538;TXN-0539;TXN-0540,auto_eligible,,False
+SCN-0261,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0381,TXN-0541;TXN-0542;TXN-0543,auto_eligible,,False
+SCN-0262,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0382,TXN-0544;TXN-0545;TXN-0546,auto_eligible,,False
+SCN-0263,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0383,TXN-0547;TXN-0548;TXN-0549,auto_eligible,,False
+SCN-0264,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0384,TXN-0550;TXN-0551;TXN-0552,auto_eligible,,False
+SCN-0265,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0385,TXN-0553;TXN-0554;TXN-0555,auto_eligible,,False
+SCN-0266,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0386,TXN-0556;TXN-0557;TXN-0558,auto_eligible,,False
+SCN-0267,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0387,TXN-0559;TXN-0560;TXN-0561,auto_eligible,,False
+SCN-0268,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0388,TXN-0562;TXN-0563;TXN-0564,auto_eligible,,False
+SCN-0269,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0389,TXN-0565;TXN-0566;TXN-0567,auto_eligible,,False
+SCN-0270,sequential_partial_final,L2,Advance/partial/final sequence settles one invoice cumulatively.,INV-0390,TXN-0568;TXN-0569;TXN-0570,auto_eligible,,False
+SCN-0271,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0391,TXN-0571;TXN-0572,auto_eligible,,False
+SCN-0272,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0392,TXN-0573;TXN-0574,auto_eligible,,False
+SCN-0273,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0393,TXN-0575;TXN-0576,auto_eligible,,False
+SCN-0274,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0394,TXN-0577;TXN-0578,auto_eligible,,False
+SCN-0275,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0395,TXN-0579;TXN-0580,auto_eligible,,False
+SCN-0276,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0396,TXN-0581;TXN-0582,auto_eligible,,False
+SCN-0277,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0397,TXN-0583;TXN-0584,auto_eligible,,False
+SCN-0278,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0398,TXN-0585;TXN-0586,auto_eligible,,False
+SCN-0279,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0399,TXN-0587;TXN-0588,auto_eligible,,False
+SCN-0280,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0400,TXN-0589;TXN-0590,auto_eligible,,False
+SCN-0281,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0401,TXN-0591;TXN-0592,auto_eligible,,False
+SCN-0282,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0402,TXN-0593;TXN-0594,auto_eligible,,False
+SCN-0283,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0403,TXN-0595;TXN-0596,auto_eligible,,False
+SCN-0284,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0404,TXN-0597;TXN-0598,auto_eligible,,False
+SCN-0285,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0405,TXN-0599;TXN-0600,auto_eligible,,False
+SCN-0286,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0406,TXN-0601;TXN-0602,auto_eligible,,False
+SCN-0287,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0407,TXN-0603;TXN-0604,auto_eligible,,False
+SCN-0288,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0408,TXN-0605;TXN-0606,auto_eligible,,False
+SCN-0289,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0409,TXN-0607;TXN-0608,auto_eligible,,False
+SCN-0290,advance_then_final,L3,Advance payment predates invoice; later payment settles remaining balance.,INV-0410,TXN-0609;TXN-0610,auto_eligible,,False
+SCN-0311,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0431,,unmatched,Expected to remain fully outstanding.,False
+SCN-0312,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0432,,unmatched,Expected to remain fully outstanding.,False
+SCN-0313,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0433,,unmatched,Expected to remain fully outstanding.,False
+SCN-0314,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0434,,unmatched,Expected to remain fully outstanding.,False
+SCN-0315,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0435,,unmatched,Expected to remain fully outstanding.,False
+SCN-0316,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0436,,unmatched,Expected to remain fully outstanding.,False
+SCN-0317,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0437,,unmatched,Expected to remain fully outstanding.,False
+SCN-0318,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0438,,unmatched,Expected to remain fully outstanding.,False
+SCN-0319,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0439,,unmatched,Expected to remain fully outstanding.,False
+SCN-0320,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0440,,unmatched,Expected to remain fully outstanding.,False
+SCN-0321,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0441,,unmatched,Expected to remain fully outstanding.,False
+SCN-0322,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0442,,unmatched,Expected to remain fully outstanding.,False
+SCN-0323,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0443,,unmatched,Expected to remain fully outstanding.,False
+SCN-0324,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0444,,unmatched,Expected to remain fully outstanding.,False
+SCN-0325,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0445,,unmatched,Expected to remain fully outstanding.,False
+SCN-0326,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0446,,unmatched,Expected to remain fully outstanding.,False
+SCN-0327,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0447,,unmatched,Expected to remain fully outstanding.,False
+SCN-0328,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0448,,unmatched,Expected to remain fully outstanding.,False
+SCN-0329,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0449,,unmatched,Expected to remain fully outstanding.,False
+SCN-0330,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0450,,unmatched,Expected to remain fully outstanding.,False
+SCN-0331,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0451,,unmatched,Expected to remain fully outstanding.,False
+SCN-0332,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0452,,unmatched,Expected to remain fully outstanding.,False
+SCN-0333,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0453,,unmatched,Expected to remain fully outstanding.,False
+SCN-0334,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0454,,unmatched,Expected to remain fully outstanding.,False
+SCN-0335,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0455,,unmatched,Expected to remain fully outstanding.,False
+SCN-0336,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0456,,unmatched,Expected to remain fully outstanding.,False
+SCN-0337,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0457,,unmatched,Expected to remain fully outstanding.,False
+SCN-0338,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0458,,unmatched,Expected to remain fully outstanding.,False
+SCN-0339,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0459,,unmatched,Expected to remain fully outstanding.,False
+SCN-0340,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0460,,unmatched,Expected to remain fully outstanding.,False
+SCN-0341,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0461,,unmatched,Expected to remain fully outstanding.,False
+SCN-0342,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0462,,unmatched,Expected to remain fully outstanding.,False
+SCN-0343,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0463,,unmatched,Expected to remain fully outstanding.,False
+SCN-0344,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0464,,unmatched,Expected to remain fully outstanding.,False
+SCN-0345,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0465,,unmatched,Expected to remain fully outstanding.,False
+SCN-0346,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0466,,unmatched,Expected to remain fully outstanding.,False
+SCN-0347,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0467,,unmatched,Expected to remain fully outstanding.,False
+SCN-0348,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0468,,unmatched,Expected to remain fully outstanding.,False
+SCN-0349,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0469,,unmatched,Expected to remain fully outstanding.,False
+SCN-0350,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0470,,unmatched,Expected to remain fully outstanding.,False
+SCN-0361,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0621,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0362,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0622,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0363,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0623,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0364,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0624,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0365,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0625,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0366,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0626,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0367,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0627,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0368,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0628,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0369,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0629,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0370,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0630,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0371,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0631,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0372,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0632,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0373,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0633,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0374,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0634,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0375,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0635,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0376,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0636,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0377,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0637,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0378,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0638,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0379,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0639,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0380,unmatched_bank_transaction,L2,No reliable invoice reference; do not allocate from amount/date coincidence.,,TXN-0640,unmatched,No reliable invoice reference; do not allocate from amount/date coincidence.,False
+SCN-0381,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0641,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0382,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0642,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0383,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0643,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0384,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0644,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0385,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0645,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0386,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0646,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0387,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0647,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0388,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0648,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0389,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0649,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0390,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0650,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0391,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0651,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0392,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0652,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0393,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0653,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0394,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0654,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0395,conflicting_reference,L4,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,,TXN-0655,manual_review,Explicit reference conflicts with payer/customer identity; do not auto-allocate.,False
+SCN-0396,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0656,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0397,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0657,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0398,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0658,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0399,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0659,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0400,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0660,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0401,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0661,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0402,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0662,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0403,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0663,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0404,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0664,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0405,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0665,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0406,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0666,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0407,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0667,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0408,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0668,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0409,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0669,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0410,duplicate_candidate,L4,Duplicate-looking record; verify UTR and amount before allocation.,,TXN-0670,manual_review,Duplicate-looking record; verify UTR and amount before allocation.,False
+SCN-0411,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0671,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0412,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0672,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0413,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0673,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0414,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0674,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0415,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0675,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0416,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0676,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0417,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0677,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0418,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0678,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0419,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0679,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0420,reversal_or_return,L4,Debit/reversal-like record must not be treated as a positive payment.,,TXN-0680,manual_review,Debit/reversal-like record must not be treated as a positive payment.,False
+SCN-0421,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0681,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0422,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0682,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0423,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0683,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0424,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0684,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0425,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0685,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0426,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0686,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0427,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0687,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0428,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0688,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0429,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0689,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0430,bank_fee_or_net_difference,L3,Net credit differs from invoice amount; investigate fee/withholding evidence.,,TXN-0690,manual_review,Net credit differs from invoice amount; investigate fee/withholding evidence.,False
+SCN-0431,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0471,,unmatched,Expected to remain fully outstanding.,False
+SCN-0432,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0472,,unmatched,Expected to remain fully outstanding.,False
+SCN-0433,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0473,,unmatched,Expected to remain fully outstanding.,False
+SCN-0434,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0474,,unmatched,Expected to remain fully outstanding.,False
+SCN-0435,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0475,,unmatched,Expected to remain fully outstanding.,False
+SCN-0436,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0476,,unmatched,Expected to remain fully outstanding.,False
+SCN-0437,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0477,,unmatched,Expected to remain fully outstanding.,False
+SCN-0438,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0478,,unmatched,Expected to remain fully outstanding.,False
+SCN-0439,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0479,,unmatched,Expected to remain fully outstanding.,False
+SCN-0440,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0480,,unmatched,Expected to remain fully outstanding.,False
+SCN-0441,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0481,,unmatched,Expected to remain fully outstanding.,False
+SCN-0442,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0482,,unmatched,Expected to remain fully outstanding.,False
+SCN-0443,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0483,,unmatched,Expected to remain fully outstanding.,False
+SCN-0444,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0484,,unmatched,Expected to remain fully outstanding.,False
+SCN-0445,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0485,,unmatched,Expected to remain fully outstanding.,False
+SCN-0446,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0486,,unmatched,Expected to remain fully outstanding.,False
+SCN-0447,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0487,,unmatched,Expected to remain fully outstanding.,False
+SCN-0448,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0488,,unmatched,Expected to remain fully outstanding.,False
+SCN-0449,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0489,,unmatched,Expected to remain fully outstanding.,False
+SCN-0450,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0490,,unmatched,Expected to remain fully outstanding.,False
+SCN-0451,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0491,,unmatched,Expected to remain fully outstanding.,False
+SCN-0452,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0492,,unmatched,Expected to remain fully outstanding.,False
+SCN-0453,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0493,,unmatched,Expected to remain fully outstanding.,False
+SCN-0454,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0494,,unmatched,Expected to remain fully outstanding.,False
+SCN-0455,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0495,,unmatched,Expected to remain fully outstanding.,False
+SCN-0456,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0496,,unmatched,Expected to remain fully outstanding.,False
+SCN-0457,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0497,,unmatched,Expected to remain fully outstanding.,False
+SCN-0458,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0498,,unmatched,Expected to remain fully outstanding.,False
+SCN-0459,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0499,,unmatched,Expected to remain fully outstanding.,False
+SCN-0460,unmatched_invoice,L2,Invoice has no corresponding bank credit in the supplied statement.,INV-0500,,unmatched,Expected to remain fully outstanding.,False
+SCN-0461,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0691,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0462,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0692,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0463,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0693,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0464,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0694,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0465,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0695,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0466,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0696,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0467,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0697,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0468,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0698,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0469,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0699,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0470,unmatched_bank_transaction,L2,Bank credit has no reliable invoice reference.,,TXN-0700,unmatched,Do not allocate from amount/date coincidence.,False
+SCN-0471,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0641,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0472,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0642,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0473,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0643,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0474,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0644,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0475,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0645,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0476,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0646,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0477,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0647,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0478,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0648,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0479,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0649,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0480,cross_customer_confirmation,L4,Payer identity conflicts with the explicitly referenced invoice customer; requires user confirmation/review.,,TXN-0650,manual_confirmation,References a real conflicting payer/reference case in the input dataset.,True
+SCN-0481,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0411;INV-0412,TXN-0611,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0482,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0413;INV-0414,TXN-0612,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0483,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0415;INV-0416,TXN-0613,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0484,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0417;INV-0418,TXN-0614,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0485,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0419;INV-0420,TXN-0615,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0486,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0421;INV-0422,TXN-0616,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0487,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0423;INV-0424,TXN-0617,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0488,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0425;INV-0426,TXN-0618,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0489,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0427;INV-0428,TXN-0619,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0490,same_amount_date_collision,L4,One unreferenced payment matches two same-customer invoices with identical amount and date; do not guess.,INV-0429;INV-0430,TXN-0620,manual_review,Amount/date/customer are insufficient to disambiguate two invoices.,False
+SCN-0491,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0251,TXN-0251,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0492,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0252,TXN-0252,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0493,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0253,TXN-0253,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0494,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0254,TXN-0254,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0495,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0255,TXN-0255,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0496,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0256,TXN-0256,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0497,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0257,TXN-0257,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0498,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0258,TXN-0258,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0499,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0259,TXN-0259,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0500,repeated_import_idempotency,L4,Repeated import must not create duplicate active allocations.,INV-0260,TXN-0260,idempotency_check,Overlay diagnostic: rerun/import must preserve unique allocation state.,True
+SCN-0501,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0351,TXN-0351,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0502,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0352,TXN-0352,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0503,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0353,TXN-0353,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0504,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0354,TXN-0354,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0505,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0355,TXN-0355,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0506,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0356,TXN-0356,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0507,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0357,TXN-0357,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0508,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0358,TXN-0358,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0509,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0359,TXN-0359,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0510,reversal_balance_restoration,L4,Reversing an allocation must restore invoice and transaction balances exactly once.,INV-0360,TXN-0360,reversal_check,"Overlay diagnostic: reversal is a state transition, not a second payment.",True
+SCN-0511,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0356,TXN-0611,allocate_up_to_outstanding,Expected allocation 18000.00; expected unapplied excess 5000.00.,False
+SCN-0512,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0360,TXN-0612,allocate_up_to_outstanding,Expected allocation 24000.00; expected unapplied excess 5000.00.,False
+SCN-0513,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0354,TXN-0613,allocate_up_to_outstanding,Expected allocation 33750.00; expected unapplied excess 5000.00.,False
+SCN-0514,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0366,TXN-0614,allocate_up_to_outstanding,Expected allocation 33750.00; expected unapplied excess 5000.00.,False
+SCN-0515,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0351,TXN-0615,allocate_up_to_outstanding,Expected allocation 18000.00; expected unapplied excess 5000.00.,False
+SCN-0516,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0355,TXN-0616,allocate_up_to_outstanding,Expected allocation 12000.00; expected unapplied excess 5000.00.,False
+SCN-0517,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0353,TXN-0617,allocate_up_to_outstanding,Expected allocation 33750.00; expected unapplied excess 5000.00.,False
+SCN-0518,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0363,TXN-0618,allocate_up_to_outstanding,Expected allocation 18000.00; expected unapplied excess 5000.00.,False
+SCN-0519,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0369,TXN-0619,allocate_up_to_outstanding,Expected allocation 18000.00; expected unapplied excess 5000.00.,False
+SCN-0520,overpayment_excess_unapplied,L4,Payment exceeds the invoice's remaining balance; allocate only the outstanding amount and retain the excess as unapplied credit.,INV-0368,TXN-0620,allocate_up_to_outstanding,Expected allocation 18000.00; expected unapplied excess 5000.00.,False

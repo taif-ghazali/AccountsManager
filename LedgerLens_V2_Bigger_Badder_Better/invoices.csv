@@ -1,0 +1,501 @@
+invoice_id,customer_id,customer_name,invoice_date,due_date,invoice_amount,currency,purchase_order,scenario_id,source_file,source_row
+INV-0001,CUST-074,BluePeak Components Trading Co,2026-07-23,2026-09-21,117520.0,INR,PO-21640,SCN-0001,sales_register_nov_2026.xlsx,388
+INV-0002,CUST-035,Keystone Engineering Pvt Ltd,2026-10-11,2026-10-26,18086.0,INR,PO-46952,SCN-0002,sales_register_sep_2026.xlsx,479
+INV-0003,CUST-031,Granite Electricals Pvt Ltd,2026-08-31,2026-10-30,32092.0,INR,PO-24951,SCN-0003,sales_register_sep_2026.xlsx,421
+INV-0004,CUST-069,Umber Plastics Industries,2026-08-08,2026-09-07,47539.0,INR,PO-17284,SCN-0004,sales_register_sep_2026.xlsx,692
+INV-0005,CUST-060,Lumen Office Products Industries,2026-07-24,2026-08-23,47593.0,INR,PO-92653,SCN-0005,sales_register_oct_2026.xlsx,460
+INV-0006,CUST-034,Juniper Foods Pvt Ltd,2026-11-02,2026-12-17,18089.0,INR,PO-79257,SCN-0006,sales_register_aug_2026.xlsx,349
+INV-0007,CUST-052,Delta Packaging Industries,2026-08-25,2026-09-24,24569.0,INR,PO-96000,SCN-0007,sales_register_aug_2026.xlsx,697
+INV-0008,CUST-013,Meridian Auto Parts,2026-07-04,2026-08-18,12542.0,INR,PO-70857,SCN-0008,sales_register_aug_2026.xlsx,208
+INV-0009,CUST-078,Falcon Retail Group Trading Co,2026-07-03,2026-08-02,47534.0,INR,PO-53310,SCN-0009,sales_register_sep_2026.xlsx,221
+INV-0010,CUST-075,Cedar Systems Trading Co,2026-09-30,2026-11-14,12512.0,INR,PO-93720,SCN-0010,sales_register_nov_2026.xlsx,707
+INV-0011,CUST-042,Redwood Electronics Pvt Ltd,2026-10-05,2026-10-20,92540.0,INR,PO-42155,SCN-0011,sales_register_jul_2026.xlsx,199
+INV-0012,CUST-079,Granite Electricals Trading Co,2026-07-16,2026-08-30,18085.0,INR,PO-66783,SCN-0012,sales_register_aug_2026.xlsx,606
+INV-0013,CUST-018,Redwood Electronics,2026-08-04,2026-09-03,24573.0,INR,PO-96594,SCN-0013,sales_register_oct_2026.xlsx,558
+INV-0014,CUST-047,Willow Consumer Goods Pvt Ltd,2026-08-11,2026-09-25,47530.0,INR,PO-90610,SCN-0014,sales_register_nov_2026.xlsx,414
+INV-0015,CUST-023,Willow Consumer Goods,2026-07-22,2026-08-21,32015.0,INR,PO-98381,SCN-0015,sales_register_oct_2026.xlsx,711
+INV-0016,CUST-022,Vertex Mobility,2026-09-20,2026-10-05,18091.0,INR,PO-13645,SCN-0016,sales_register_oct_2026.xlsx,500
+INV-0017,CUST-077,Evergreen Manufacturing Trading Co,2026-07-22,2026-08-06,32057.0,INR,PO-60671,SCN-0017,sales_register_oct_2026.xlsx,144
+INV-0018,CUST-049,Apex Industrial Supplies Industries,2026-10-09,2026-12-08,18096.0,INR,PO-20622,SCN-0018,sales_register_sep_2026.xlsx,698
+INV-0019,CUST-021,Umber Plastics,2026-09-12,2026-10-12,68068.0,INR,PO-74544,SCN-0019,sales_register_sep_2026.xlsx,757
+INV-0020,CUST-007,Granite Electricals,2026-08-07,2026-09-06,18059.0,INR,PO-95217,SCN-0020,sales_register_jul_2026.xlsx,50
+INV-0021,CUST-035,Keystone Engineering Pvt Ltd,2026-10-12,2026-11-26,12590.0,INR,PO-37894,SCN-0021,sales_register_sep_2026.xlsx,587
+INV-0022,CUST-040,Pioneer Hardware Pvt Ltd,2026-09-26,2026-10-26,24599.0,INR,PO-22775,SCN-0022,sales_register_oct_2026.xlsx,250
+INV-0023,CUST-070,Vertex Mobility Industries,2026-09-19,2026-10-19,68079.0,INR,PO-21069,SCN-0023,sales_register_sep_2026.xlsx,587
+INV-0024,CUST-005,Evergreen Manufacturing,2026-09-01,2026-10-16,47577.0,INR,PO-71349,SCN-0024,sales_register_jul_2026.xlsx,579
+INV-0025,CUST-050,BluePeak Components Industries,2026-08-31,2026-09-15,32016.0,INR,PO-61944,SCN-0025,sales_register_sep_2026.xlsx,330
+INV-0026,CUST-013,Meridian Auto Parts,2026-09-08,2026-09-23,68047.0,INR,PO-31925,SCN-0026,sales_register_nov_2026.xlsx,251
+INV-0027,CUST-026,BluePeak Components Pvt Ltd,2026-10-01,2026-10-31,18094.0,INR,PO-13853,SCN-0027,sales_register_oct_2026.xlsx,748
+INV-0028,CUST-021,Umber Plastics,2026-08-01,2026-08-16,92574.0,INR,PO-71399,SCN-0028,sales_register_jul_2026.xlsx,592
+INV-0029,CUST-033,Indigo Technologies Pvt Ltd,2026-07-30,2026-09-13,117535.0,INR,PO-34526,SCN-0029,sales_register_nov_2026.xlsx,798
+INV-0030,CUST-012,Lumen Office Products,2026-10-22,2026-11-21,12542.0,INR,PO-34424,SCN-0030,sales_register_oct_2026.xlsx,28
+INV-0031,CUST-031,Granite Electricals Pvt Ltd,2026-07-29,2026-09-12,24523.0,INR,PO-81301,SCN-0031,sales_register_jul_2026.xlsx,305
+INV-0032,CUST-010,Juniper Foods,2026-09-17,2026-11-16,32094.0,INR,PO-70589,SCN-0032,sales_register_jul_2026.xlsx,77
+INV-0033,CUST-049,Apex Industrial Supplies Industries,2026-10-25,2026-11-24,12566.0,INR,PO-88218,SCN-0033,sales_register_oct_2026.xlsx,669
+INV-0034,CUST-058,Juniper Foods Industries,2026-07-02,2026-08-16,92593.0,INR,PO-38004,SCN-0034,sales_register_nov_2026.xlsx,362
+INV-0035,CUST-069,Umber Plastics Industries,2026-07-15,2026-08-14,18061.0,INR,PO-87711,SCN-0035,sales_register_aug_2026.xlsx,31
+INV-0036,CUST-020,Titan Fasteners,2026-07-04,2026-09-02,18033.0,INR,PO-61650,SCN-0036,sales_register_jul_2026.xlsx,266
+INV-0037,CUST-012,Lumen Office Products,2026-08-13,2026-09-27,18052.0,INR,PO-47600,SCN-0037,sales_register_nov_2026.xlsx,724
+INV-0038,CUST-008,Harbor Logistics,2026-07-15,2026-08-29,68094.0,INR,PO-63019,SCN-0038,sales_register_aug_2026.xlsx,798
+INV-0039,CUST-046,Vertex Mobility Pvt Ltd,2026-09-30,2026-10-30,47512.0,INR,PO-96535,SCN-0039,sales_register_sep_2026.xlsx,776
+INV-0040,CUST-080,Harbor Logistics Trading Co,2026-09-18,2026-11-17,68089.0,INR,PO-15231,SCN-0040,sales_register_sep_2026.xlsx,160
+INV-0041,CUST-045,Umber Plastics Pvt Ltd,2026-07-06,2026-08-05,12522.0,INR,PO-66528,SCN-0041,sales_register_oct_2026.xlsx,223
+INV-0042,CUST-030,Falcon Retail Group Pvt Ltd,2026-10-06,2026-10-21,68030.0,INR,PO-30038,SCN-0042,sales_register_jul_2026.xlsx,172
+INV-0043,CUST-008,Harbor Logistics,2026-07-20,2026-08-19,32070.0,INR,PO-43496,SCN-0043,sales_register_oct_2026.xlsx,486
+INV-0044,CUST-065,Quartz Medical Devices Industries,2026-09-30,2026-11-14,92510.0,INR,PO-79885,SCN-0044,sales_register_nov_2026.xlsx,388
+INV-0045,CUST-035,Keystone Engineering Pvt Ltd,2026-07-23,2026-09-21,24588.0,INR,PO-89917,SCN-0045,sales_register_sep_2026.xlsx,371
+INV-0046,CUST-037,Meridian Auto Parts Pvt Ltd,2026-10-16,2026-11-30,32004.0,INR,PO-95156,SCN-0046,sales_register_aug_2026.xlsx,234
+INV-0047,CUST-077,Evergreen Manufacturing Trading Co,2026-08-24,2026-09-23,18019.0,INR,PO-31404,SCN-0047,sales_register_jul_2026.xlsx,258
+INV-0048,CUST-052,Delta Packaging Industries,2026-08-02,2026-09-01,117595.0,INR,PO-22969,SCN-0048,sales_register_nov_2026.xlsx,92
+INV-0049,CUST-036,Lumen Office Products Pvt Ltd,2026-07-09,2026-08-08,32048.0,INR,PO-68630,SCN-0049,sales_register_sep_2026.xlsx,129
+INV-0050,CUST-002,BluePeak Components,2026-08-29,2026-10-28,32005.0,INR,PO-94433,SCN-0050,sales_register_nov_2026.xlsx,220
+INV-0051,CUST-062,Northstar Chemicals Industries,2026-07-06,2026-08-05,32093.0,INR,PO-39985,SCN-0051,sales_register_aug_2026.xlsx,90
+INV-0052,CUST-030,Falcon Retail Group Pvt Ltd,2026-07-27,2026-08-11,117598.0,INR,PO-66309,SCN-0052,sales_register_aug_2026.xlsx,321
+INV-0053,CUST-073,Apex Industrial Supplies Trading Co,2026-10-03,2026-11-17,12533.0,INR,PO-38214,SCN-0053,sales_register_sep_2026.xlsx,693
+INV-0054,CUST-008,Harbor Logistics,2026-08-23,2026-09-22,24560.0,INR,PO-52714,SCN-0054,sales_register_jul_2026.xlsx,759
+INV-0055,CUST-028,Delta Packaging Pvt Ltd,2026-10-29,2026-12-28,12557.0,INR,PO-89804,SCN-0055,sales_register_sep_2026.xlsx,592
+INV-0056,CUST-058,Juniper Foods Industries,2026-09-27,2026-10-27,117554.0,INR,PO-70784,SCN-0056,sales_register_nov_2026.xlsx,126
+INV-0057,CUST-055,Granite Electricals Industries,2026-08-13,2026-10-12,47506.0,INR,PO-39127,SCN-0057,sales_register_nov_2026.xlsx,49
+INV-0058,CUST-076,Delta Packaging Trading Co,2026-11-03,2026-12-18,117593.0,INR,PO-61511,SCN-0058,sales_register_nov_2026.xlsx,581
+INV-0059,CUST-044,Titan Fasteners Pvt Ltd,2026-08-05,2026-09-04,12512.0,INR,PO-10375,SCN-0059,sales_register_nov_2026.xlsx,150
+INV-0060,CUST-040,Pioneer Hardware Pvt Ltd,2026-10-14,2026-11-13,47516.0,INR,PO-72615,SCN-0060,sales_register_jul_2026.xlsx,141
+INV-0061,CUST-011,Keystone Engineering,2026-10-31,2026-12-15,12581.0,INR,PO-68503,SCN-0061,sales_register_nov_2026.xlsx,599
+INV-0062,CUST-072,Zenith Tools Industries,2026-10-10,2026-11-09,68032.0,INR,PO-76738,SCN-0062,sales_register_sep_2026.xlsx,582
+INV-0063,CUST-065,Quartz Medical Devices Industries,2026-09-01,2026-09-16,24565.0,INR,PO-31795,SCN-0063,sales_register_jul_2026.xlsx,762
+INV-0064,CUST-014,Northstar Chemicals,2026-10-06,2026-11-05,18007.0,INR,PO-96678,SCN-0064,sales_register_oct_2026.xlsx,541
+INV-0065,CUST-064,Pioneer Hardware Industries,2026-10-20,2026-11-04,68070.0,INR,PO-87761,SCN-0065,sales_register_nov_2026.xlsx,42
+INV-0066,CUST-065,Quartz Medical Devices Industries,2026-09-20,2026-10-20,47584.0,INR,PO-83048,SCN-0066,sales_register_sep_2026.xlsx,598
+INV-0067,CUST-020,Titan Fasteners,2026-09-18,2026-10-18,47586.0,INR,PO-18818,SCN-0067,sales_register_oct_2026.xlsx,462
+INV-0068,CUST-030,Falcon Retail Group Pvt Ltd,2026-08-20,2026-10-04,32008.0,INR,PO-37273,SCN-0068,sales_register_oct_2026.xlsx,714
+INV-0069,CUST-026,BluePeak Components Pvt Ltd,2026-07-21,2026-09-04,92561.0,INR,PO-60148,SCN-0069,sales_register_oct_2026.xlsx,345
+INV-0070,CUST-070,Vertex Mobility Industries,2026-07-21,2026-08-20,92566.0,INR,PO-97447,SCN-0070,sales_register_sep_2026.xlsx,135
+INV-0071,CUST-034,Juniper Foods Pvt Ltd,2026-08-01,2026-09-30,47545.0,INR,PO-31100,SCN-0071,sales_register_sep_2026.xlsx,291
+INV-0072,CUST-074,BluePeak Components Trading Co,2026-09-19,2026-10-19,24541.0,INR,PO-34213,SCN-0072,sales_register_sep_2026.xlsx,274
+INV-0073,CUST-047,Willow Consumer Goods Pvt Ltd,2026-09-16,2026-10-01,12517.0,INR,PO-37297,SCN-0073,sales_register_jul_2026.xlsx,543
+INV-0074,CUST-031,Granite Electricals Pvt Ltd,2026-07-10,2026-08-24,117525.0,INR,PO-42218,SCN-0074,sales_register_nov_2026.xlsx,95
+INV-0075,CUST-005,Evergreen Manufacturing,2026-08-11,2026-08-26,47553.0,INR,PO-97013,SCN-0075,sales_register_nov_2026.xlsx,693
+INV-0076,CUST-058,Juniper Foods Industries,2026-10-11,2026-11-10,117528.0,INR,PO-14564,SCN-0076,sales_register_nov_2026.xlsx,660
+INV-0077,CUST-033,Indigo Technologies Pvt Ltd,2026-09-27,2026-10-27,68072.0,INR,PO-49806,SCN-0077,sales_register_aug_2026.xlsx,50
+INV-0078,CUST-059,Keystone Engineering Industries,2026-09-02,2026-09-17,47506.0,INR,PO-50694,SCN-0078,sales_register_oct_2026.xlsx,693
+INV-0079,CUST-045,Umber Plastics Pvt Ltd,2026-09-13,2026-10-13,117542.0,INR,PO-93790,SCN-0079,sales_register_aug_2026.xlsx,549
+INV-0080,CUST-036,Lumen Office Products Pvt Ltd,2026-09-17,2026-10-17,32082.0,INR,PO-72226,SCN-0080,sales_register_sep_2026.xlsx,160
+INV-0081,CUST-057,Indigo Technologies Industries,2026-10-31,2026-11-30,60000.0,INR,PO-72011,SCN-0081,sales_register_jul_2026.xlsx,448
+INV-0082,CUST-062,Northstar Chemicals Industries,2026-08-14,2026-09-28,150000.0,INR,PO-18588,SCN-0082,sales_register_oct_2026.xlsx,732
+INV-0083,CUST-019,Summit Infrastructure,2026-08-12,2026-09-11,120000.0,INR,PO-77201,SCN-0083,sales_register_jul_2026.xlsx,554
+INV-0084,CUST-014,Northstar Chemicals,2026-10-15,2026-11-14,75000.0,INR,PO-62632,SCN-0084,sales_register_oct_2026.xlsx,61
+INV-0085,CUST-068,Titan Fasteners Industries,2026-07-26,2026-09-24,75000.0,INR,PO-59912,SCN-0085,sales_register_nov_2026.xlsx,238
+INV-0086,CUST-024,Zenith Tools,2026-10-10,2026-10-25,75000.0,INR,PO-51415,SCN-0086,sales_register_nov_2026.xlsx,434
+INV-0087,CUST-069,Umber Plastics Industries,2026-08-17,2026-10-01,120000.0,INR,PO-14084,SCN-0087,sales_register_oct_2026.xlsx,91
+INV-0088,CUST-021,Umber Plastics,2026-10-23,2026-11-07,120000.0,INR,PO-83225,SCN-0088,sales_register_sep_2026.xlsx,786
+INV-0089,CUST-045,Umber Plastics Pvt Ltd,2026-07-18,2026-08-17,90000.0,INR,PO-39404,SCN-0089,sales_register_nov_2026.xlsx,103
+INV-0090,CUST-022,Vertex Mobility,2026-09-20,2026-10-20,75000.0,INR,PO-48565,SCN-0090,sales_register_nov_2026.xlsx,508
+INV-0091,CUST-013,Meridian Auto Parts,2026-08-19,2026-09-18,120000.0,INR,PO-66812,SCN-0091,sales_register_oct_2026.xlsx,409
+INV-0092,CUST-015,Orchid Textiles,2026-10-07,2026-11-06,150000.0,INR,PO-88476,SCN-0092,sales_register_oct_2026.xlsx,201
+INV-0093,CUST-022,Vertex Mobility,2026-08-29,2026-09-28,60000.0,INR,PO-49346,SCN-0093,sales_register_oct_2026.xlsx,7
+INV-0094,CUST-050,BluePeak Components Industries,2026-09-25,2026-10-10,150000.0,INR,PO-74293,SCN-0094,sales_register_oct_2026.xlsx,192
+INV-0095,CUST-015,Orchid Textiles,2026-09-27,2026-10-12,60000.0,INR,PO-19415,SCN-0095,sales_register_oct_2026.xlsx,290
+INV-0096,CUST-029,Evergreen Manufacturing Pvt Ltd,2026-08-18,2026-10-02,60000.0,INR,PO-30191,SCN-0096,sales_register_nov_2026.xlsx,521
+INV-0097,CUST-044,Titan Fasteners Pvt Ltd,2026-07-19,2026-09-17,60000.0,INR,PO-61437,SCN-0097,sales_register_oct_2026.xlsx,77
+INV-0098,CUST-039,Orchid Textiles Pvt Ltd,2026-08-11,2026-09-10,75000.0,INR,PO-54784,SCN-0098,sales_register_nov_2026.xlsx,386
+INV-0099,CUST-049,Apex Industrial Supplies Industries,2026-09-27,2026-11-11,90000.0,INR,PO-92766,SCN-0099,sales_register_oct_2026.xlsx,671
+INV-0100,CUST-026,BluePeak Components Pvt Ltd,2026-07-24,2026-08-08,150000.0,INR,PO-90921,SCN-0100,sales_register_nov_2026.xlsx,277
+INV-0101,CUST-012,Lumen Office Products,2026-09-20,2026-11-04,75000.0,INR,PO-16230,SCN-0101,sales_register_nov_2026.xlsx,796
+INV-0102,CUST-041,Quartz Medical Devices Pvt Ltd,2026-09-22,2026-10-22,150000.0,INR,PO-38434,SCN-0102,sales_register_aug_2026.xlsx,206
+INV-0103,CUST-059,Keystone Engineering Industries,2026-07-28,2026-08-27,75000.0,INR,PO-54335,SCN-0103,sales_register_aug_2026.xlsx,60
+INV-0104,CUST-071,Willow Consumer Goods Industries,2026-07-07,2026-08-06,150000.0,INR,PO-71953,SCN-0104,sales_register_jul_2026.xlsx,669
+INV-0105,CUST-042,Redwood Electronics Pvt Ltd,2026-10-30,2026-11-29,75000.0,INR,PO-17045,SCN-0105,sales_register_aug_2026.xlsx,355
+INV-0106,CUST-031,Granite Electricals Pvt Ltd,2026-09-11,2026-10-26,75000.0,INR,PO-35477,SCN-0106,sales_register_nov_2026.xlsx,386
+INV-0107,CUST-080,Harbor Logistics Trading Co,2026-09-21,2026-11-20,120000.0,INR,PO-10148,SCN-0107,sales_register_jul_2026.xlsx,73
+INV-0108,CUST-056,Harbor Logistics Industries,2026-08-11,2026-08-26,150000.0,INR,PO-95085,SCN-0108,sales_register_nov_2026.xlsx,233
+INV-0109,CUST-019,Summit Infrastructure,2026-09-28,2026-10-28,120000.0,INR,PO-94877,SCN-0109,sales_register_oct_2026.xlsx,145
+INV-0110,CUST-048,Zenith Tools Pvt Ltd,2026-09-20,2026-11-04,150000.0,INR,PO-10038,SCN-0110,sales_register_oct_2026.xlsx,204
+INV-0111,CUST-077,Evergreen Manufacturing Trading Co,2026-09-01,2026-10-01,150000.0,INR,PO-96761,SCN-0111,sales_register_aug_2026.xlsx,715
+INV-0112,CUST-036,Lumen Office Products Pvt Ltd,2026-08-24,2026-10-23,150000.0,INR,PO-99574,SCN-0112,sales_register_aug_2026.xlsx,277
+INV-0113,CUST-049,Apex Industrial Supplies Industries,2026-10-21,2026-12-05,60000.0,INR,PO-17873,SCN-0113,sales_register_nov_2026.xlsx,763
+INV-0114,CUST-060,Lumen Office Products Industries,2026-10-09,2026-10-24,75000.0,INR,PO-12469,SCN-0114,sales_register_oct_2026.xlsx,446
+INV-0115,CUST-037,Meridian Auto Parts Pvt Ltd,2026-08-25,2026-09-24,75000.0,INR,PO-23315,SCN-0115,sales_register_oct_2026.xlsx,410
+INV-0116,CUST-074,BluePeak Components Trading Co,2026-10-22,2026-11-21,90000.0,INR,PO-79268,SCN-0116,sales_register_jul_2026.xlsx,380
+INV-0117,CUST-078,Falcon Retail Group Trading Co,2026-09-01,2026-09-16,90000.0,INR,PO-91534,SCN-0117,sales_register_sep_2026.xlsx,378
+INV-0118,CUST-034,Juniper Foods Pvt Ltd,2026-07-30,2026-09-13,90000.0,INR,PO-45479,SCN-0118,sales_register_sep_2026.xlsx,254
+INV-0119,CUST-049,Apex Industrial Supplies Industries,2026-10-25,2026-12-09,75000.0,INR,PO-86648,SCN-0119,sales_register_oct_2026.xlsx,512
+INV-0120,CUST-030,Falcon Retail Group Pvt Ltd,2026-09-26,2026-11-10,90000.0,INR,PO-98285,SCN-0120,sales_register_nov_2026.xlsx,426
+INV-0121,CUST-025,Apex Industrial Supplies Pvt Ltd,2026-10-14,2026-12-13,60000.0,INR,PO-86714,SCN-0121,sales_register_oct_2026.xlsx,756
+INV-0122,CUST-026,BluePeak Components Pvt Ltd,2026-07-03,2026-08-17,120000.0,INR,PO-41553,SCN-0122,sales_register_aug_2026.xlsx,200
+INV-0123,CUST-038,Northstar Chemicals Pvt Ltd,2026-07-08,2026-07-23,90000.0,INR,PO-20090,SCN-0123,sales_register_aug_2026.xlsx,513
+INV-0124,CUST-077,Evergreen Manufacturing Trading Co,2026-07-22,2026-09-20,150000.0,INR,PO-70243,SCN-0124,sales_register_aug_2026.xlsx,492
+INV-0125,CUST-055,Granite Electricals Industries,2026-07-20,2026-09-03,75000.0,INR,PO-67783,SCN-0125,sales_register_aug_2026.xlsx,184
+INV-0126,CUST-016,Pioneer Hardware,2026-09-08,2026-10-08,90000.0,INR,PO-71093,SCN-0126,sales_register_oct_2026.xlsx,725
+INV-0127,CUST-065,Quartz Medical Devices Industries,2026-07-05,2026-08-04,150000.0,INR,PO-31239,SCN-0127,sales_register_jul_2026.xlsx,705
+INV-0128,CUST-008,Harbor Logistics,2026-09-03,2026-09-18,150000.0,INR,PO-61658,SCN-0128,sales_register_oct_2026.xlsx,695
+INV-0129,CUST-009,Indigo Technologies,2026-07-05,2026-08-04,60000.0,INR,PO-76455,SCN-0129,sales_register_nov_2026.xlsx,78
+INV-0130,CUST-007,Granite Electricals,2026-10-06,2026-12-05,75000.0,INR,PO-54617,SCN-0130,sales_register_jul_2026.xlsx,35
+INV-0131,CUST-024,Zenith Tools,2026-07-15,2026-09-13,90000.0,INR,PO-55871,SCN-0131,sales_register_jul_2026.xlsx,601
+INV-0132,CUST-033,Indigo Technologies Pvt Ltd,2026-09-06,2026-10-06,90000.0,INR,PO-39384,SCN-0132,sales_register_sep_2026.xlsx,783
+INV-0133,CUST-059,Keystone Engineering Industries,2026-07-30,2026-09-13,90000.0,INR,PO-19726,SCN-0133,sales_register_aug_2026.xlsx,187
+INV-0134,CUST-015,Orchid Textiles,2026-09-15,2026-11-14,90000.0,INR,PO-46874,SCN-0134,sales_register_aug_2026.xlsx,718
+INV-0135,CUST-003,Cedar Systems,2026-09-16,2026-11-15,60000.0,INR,PO-99301,SCN-0135,sales_register_sep_2026.xlsx,650
+INV-0136,CUST-012,Lumen Office Products,2026-09-24,2026-11-08,90000.0,INR,PO-68028,SCN-0136,sales_register_aug_2026.xlsx,378
+INV-0137,CUST-066,Redwood Electronics Industries,2026-07-28,2026-09-26,75000.0,INR,PO-77759,SCN-0137,sales_register_oct_2026.xlsx,390
+INV-0138,CUST-041,Quartz Medical Devices Pvt Ltd,2026-09-25,2026-10-10,120000.0,INR,PO-20411,SCN-0138,sales_register_sep_2026.xlsx,222
+INV-0139,CUST-009,Indigo Technologies,2026-07-29,2026-08-28,60000.0,INR,PO-24122,SCN-0139,sales_register_nov_2026.xlsx,454
+INV-0140,CUST-017,Quartz Medical Devices,2026-10-17,2026-11-01,150000.0,INR,PO-54683,SCN-0140,sales_register_oct_2026.xlsx,18
+INV-0141,CUST-034,Juniper Foods Pvt Ltd,2026-10-30,2026-11-29,60000.0,INR,PO-35106,SCN-0141,sales_register_jul_2026.xlsx,439
+INV-0142,CUST-072,Zenith Tools Industries,2026-09-25,2026-11-24,90000.0,INR,PO-91267,SCN-0142,sales_register_sep_2026.xlsx,599
+INV-0143,CUST-057,Indigo Technologies Industries,2026-09-28,2026-11-12,90000.0,INR,PO-37564,SCN-0143,sales_register_oct_2026.xlsx,652
+INV-0144,CUST-017,Quartz Medical Devices,2026-08-26,2026-09-25,120000.0,INR,PO-86461,SCN-0144,sales_register_jul_2026.xlsx,757
+INV-0145,CUST-047,Willow Consumer Goods Pvt Ltd,2026-08-18,2026-09-17,60000.0,INR,PO-44141,SCN-0145,sales_register_aug_2026.xlsx,372
+INV-0146,CUST-051,Cedar Systems Industries,2026-07-17,2026-08-31,60000.0,INR,PO-59464,SCN-0146,sales_register_nov_2026.xlsx,571
+INV-0147,CUST-011,Keystone Engineering,2026-10-07,2026-11-21,120000.0,INR,PO-15986,SCN-0147,sales_register_nov_2026.xlsx,78
+INV-0148,CUST-011,Keystone Engineering,2026-10-22,2026-12-21,75000.0,INR,PO-98746,SCN-0148,sales_register_jul_2026.xlsx,63
+INV-0149,CUST-042,Redwood Electronics Pvt Ltd,2026-08-29,2026-09-13,120000.0,INR,PO-14019,SCN-0149,sales_register_nov_2026.xlsx,280
+INV-0150,CUST-006,Falcon Retail Group,2026-08-31,2026-10-15,120000.0,INR,PO-16414,SCN-0150,sales_register_aug_2026.xlsx,533
+INV-0151,CUST-078,Falcon Retail Group Trading Co,2026-07-13,2026-07-28,27500.0,INR,PO-68471,SCN-0151,sales_register_nov_2026.xlsx,467
+INV-0152,CUST-078,Falcon Retail Group Trading Co,2026-07-03,2026-07-18,51000.0,INR,PO-14362,SCN-0151,sales_register_sep_2026.xlsx,468
+INV-0153,CUST-078,Falcon Retail Group Trading Co,2026-07-24,2026-08-23,35000.0,INR,PO-65344,SCN-0151,sales_register_aug_2026.xlsx,368
+INV-0154,CUST-027,Cedar Systems Pvt Ltd,2026-08-08,2026-10-07,27500.0,INR,PO-76916,SCN-0152,sales_register_jul_2026.xlsx,729
+INV-0155,CUST-027,Cedar Systems Pvt Ltd,2026-07-07,2026-07-22,42000.0,INR,PO-43045,SCN-0152,sales_register_jul_2026.xlsx,267
+INV-0156,CUST-027,Cedar Systems Pvt Ltd,2026-10-06,2026-11-05,27500.0,INR,PO-44718,SCN-0152,sales_register_oct_2026.xlsx,214
+INV-0157,CUST-065,Quartz Medical Devices Industries,2026-08-22,2026-10-06,27500.0,INR,PO-37657,SCN-0153,sales_register_oct_2026.xlsx,557
+INV-0158,CUST-065,Quartz Medical Devices Industries,2026-08-20,2026-10-04,51000.0,INR,PO-83176,SCN-0153,sales_register_jul_2026.xlsx,650
+INV-0159,CUST-065,Quartz Medical Devices Industries,2026-10-13,2026-11-12,51000.0,INR,PO-25314,SCN-0153,sales_register_nov_2026.xlsx,443
+INV-0160,CUST-069,Umber Plastics Industries,2026-07-21,2026-09-04,22000.0,INR,PO-95553,SCN-0154,sales_register_jul_2026.xlsx,40
+INV-0161,CUST-069,Umber Plastics Industries,2026-10-26,2026-11-25,22000.0,INR,PO-76285,SCN-0154,sales_register_sep_2026.xlsx,522
+INV-0162,CUST-069,Umber Plastics Industries,2026-09-04,2026-10-04,15000.0,INR,PO-20296,SCN-0154,sales_register_sep_2026.xlsx,601
+INV-0163,CUST-019,Summit Infrastructure,2026-10-06,2026-12-05,27500.0,INR,PO-78245,SCN-0155,sales_register_oct_2026.xlsx,307
+INV-0164,CUST-019,Summit Infrastructure,2026-08-18,2026-10-17,35000.0,INR,PO-19491,SCN-0155,sales_register_nov_2026.xlsx,239
+INV-0165,CUST-019,Summit Infrastructure,2026-07-30,2026-09-28,51000.0,INR,PO-90211,SCN-0155,sales_register_oct_2026.xlsx,506
+INV-0166,CUST-031,Granite Electricals Pvt Ltd,2026-07-07,2026-08-06,22000.0,INR,PO-16346,SCN-0156,sales_register_sep_2026.xlsx,119
+INV-0167,CUST-031,Granite Electricals Pvt Ltd,2026-07-01,2026-07-31,42000.0,INR,PO-83758,SCN-0156,sales_register_jul_2026.xlsx,205
+INV-0168,CUST-031,Granite Electricals Pvt Ltd,2026-07-06,2026-08-05,22000.0,INR,PO-91090,SCN-0156,sales_register_aug_2026.xlsx,214
+INV-0169,CUST-076,Delta Packaging Trading Co,2026-10-22,2026-11-06,51000.0,INR,PO-24344,SCN-0157,sales_register_aug_2026.xlsx,467
+INV-0170,CUST-076,Delta Packaging Trading Co,2026-09-10,2026-11-09,51000.0,INR,PO-18392,SCN-0157,sales_register_oct_2026.xlsx,162
+INV-0171,CUST-076,Delta Packaging Trading Co,2026-08-14,2026-08-29,22000.0,INR,PO-90817,SCN-0157,sales_register_nov_2026.xlsx,232
+INV-0172,CUST-022,Vertex Mobility,2026-09-10,2026-10-10,22000.0,INR,PO-34674,SCN-0158,sales_register_nov_2026.xlsx,88
+INV-0173,CUST-022,Vertex Mobility,2026-08-08,2026-09-22,51000.0,INR,PO-92264,SCN-0158,sales_register_aug_2026.xlsx,602
+INV-0174,CUST-022,Vertex Mobility,2026-07-22,2026-08-21,35000.0,INR,PO-50755,SCN-0158,sales_register_sep_2026.xlsx,152
+INV-0175,CUST-045,Umber Plastics Pvt Ltd,2026-10-23,2026-11-22,51000.0,INR,PO-55719,SCN-0159,sales_register_nov_2026.xlsx,423
+INV-0176,CUST-045,Umber Plastics Pvt Ltd,2026-08-30,2026-09-29,15000.0,INR,PO-23665,SCN-0159,sales_register_jul_2026.xlsx,451
+INV-0177,CUST-045,Umber Plastics Pvt Ltd,2026-09-11,2026-11-10,15000.0,INR,PO-54623,SCN-0159,sales_register_oct_2026.xlsx,41
+INV-0178,CUST-007,Granite Electricals,2026-07-18,2026-09-16,51000.0,INR,PO-74320,SCN-0160,sales_register_aug_2026.xlsx,231
+INV-0179,CUST-007,Granite Electricals,2026-07-11,2026-08-25,51000.0,INR,PO-44406,SCN-0160,sales_register_aug_2026.xlsx,532
+INV-0180,CUST-007,Granite Electricals,2026-07-01,2026-08-30,51000.0,INR,PO-71652,SCN-0160,sales_register_sep_2026.xlsx,520
+INV-0181,CUST-021,Umber Plastics,2026-09-17,2026-10-02,22000.0,INR,PO-38034,SCN-0161,sales_register_jul_2026.xlsx,93
+INV-0182,CUST-021,Umber Plastics,2026-08-12,2026-10-11,51000.0,INR,PO-14829,SCN-0161,sales_register_sep_2026.xlsx,569
+INV-0183,CUST-021,Umber Plastics,2026-08-04,2026-10-03,15000.0,INR,PO-91720,SCN-0161,sales_register_sep_2026.xlsx,60
+INV-0184,CUST-074,BluePeak Components Trading Co,2026-08-17,2026-10-16,15000.0,INR,PO-37501,SCN-0162,sales_register_nov_2026.xlsx,136
+INV-0185,CUST-074,BluePeak Components Trading Co,2026-10-13,2026-11-12,22000.0,INR,PO-13276,SCN-0162,sales_register_jul_2026.xlsx,272
+INV-0186,CUST-074,BluePeak Components Trading Co,2026-08-06,2026-10-05,27500.0,INR,PO-28888,SCN-0162,sales_register_aug_2026.xlsx,530
+INV-0187,CUST-022,Vertex Mobility,2026-07-19,2026-08-03,42000.0,INR,PO-90594,SCN-0163,sales_register_aug_2026.xlsx,561
+INV-0188,CUST-022,Vertex Mobility,2026-08-13,2026-09-27,42000.0,INR,PO-95894,SCN-0163,sales_register_jul_2026.xlsx,777
+INV-0189,CUST-022,Vertex Mobility,2026-07-03,2026-09-01,27500.0,INR,PO-84803,SCN-0163,sales_register_oct_2026.xlsx,39
+INV-0190,CUST-025,Apex Industrial Supplies Pvt Ltd,2026-09-14,2026-10-29,15000.0,INR,PO-75248,SCN-0164,sales_register_aug_2026.xlsx,761
+INV-0191,CUST-025,Apex Industrial Supplies Pvt Ltd,2026-10-31,2026-11-30,22000.0,INR,PO-92908,SCN-0164,sales_register_sep_2026.xlsx,167
+INV-0192,CUST-025,Apex Industrial Supplies Pvt Ltd,2026-11-01,2026-12-31,27500.0,INR,PO-32996,SCN-0164,sales_register_oct_2026.xlsx,605
+INV-0193,CUST-039,Orchid Textiles Pvt Ltd,2026-10-25,2026-12-24,22000.0,INR,PO-88572,SCN-0165,sales_register_oct_2026.xlsx,107
+INV-0194,CUST-039,Orchid Textiles Pvt Ltd,2026-10-09,2026-12-08,15000.0,INR,PO-52867,SCN-0165,sales_register_aug_2026.xlsx,667
+INV-0195,CUST-039,Orchid Textiles Pvt Ltd,2026-10-25,2026-11-24,27500.0,INR,PO-54966,SCN-0165,sales_register_jul_2026.xlsx,55
+INV-0196,CUST-022,Vertex Mobility,2026-09-19,2026-11-03,35000.0,INR,PO-56549,SCN-0166,sales_register_nov_2026.xlsx,607
+INV-0197,CUST-022,Vertex Mobility,2026-10-02,2026-11-16,51000.0,INR,PO-28658,SCN-0166,sales_register_nov_2026.xlsx,170
+INV-0198,CUST-022,Vertex Mobility,2026-08-22,2026-09-21,22000.0,INR,PO-13235,SCN-0166,sales_register_nov_2026.xlsx,185
+INV-0199,CUST-024,Zenith Tools,2026-10-25,2026-11-24,35000.0,INR,PO-56442,SCN-0167,sales_register_jul_2026.xlsx,619
+INV-0200,CUST-024,Zenith Tools,2026-10-17,2026-11-16,27500.0,INR,PO-44309,SCN-0167,sales_register_aug_2026.xlsx,178
+INV-0201,CUST-024,Zenith Tools,2026-10-08,2026-11-22,51000.0,INR,PO-46943,SCN-0167,sales_register_sep_2026.xlsx,521
+INV-0202,CUST-070,Vertex Mobility Industries,2026-10-21,2026-12-20,27500.0,INR,PO-32925,SCN-0168,sales_register_oct_2026.xlsx,24
+INV-0203,CUST-070,Vertex Mobility Industries,2026-07-07,2026-08-21,27500.0,INR,PO-87673,SCN-0168,sales_register_nov_2026.xlsx,589
+INV-0204,CUST-070,Vertex Mobility Industries,2026-10-07,2026-10-22,35000.0,INR,PO-85155,SCN-0168,sales_register_nov_2026.xlsx,736
+INV-0205,CUST-013,Meridian Auto Parts,2026-07-08,2026-08-07,51000.0,INR,PO-13461,SCN-0169,sales_register_nov_2026.xlsx,279
+INV-0206,CUST-013,Meridian Auto Parts,2026-08-18,2026-09-17,15000.0,INR,PO-48349,SCN-0169,sales_register_oct_2026.xlsx,433
+INV-0207,CUST-013,Meridian Auto Parts,2026-09-29,2026-10-14,42000.0,INR,PO-16927,SCN-0169,sales_register_aug_2026.xlsx,655
+INV-0208,CUST-039,Orchid Textiles Pvt Ltd,2026-08-21,2026-09-20,15000.0,INR,PO-97769,SCN-0170,sales_register_sep_2026.xlsx,647
+INV-0209,CUST-039,Orchid Textiles Pvt Ltd,2026-10-29,2026-12-28,51000.0,INR,PO-49300,SCN-0170,sales_register_nov_2026.xlsx,761
+INV-0210,CUST-039,Orchid Textiles Pvt Ltd,2026-10-16,2026-10-31,35000.0,INR,PO-81483,SCN-0170,sales_register_nov_2026.xlsx,340
+INV-0211,CUST-076,Delta Packaging Trading Co,2026-08-02,2026-09-01,42000.0,INR,PO-56034,SCN-0171,sales_register_sep_2026.xlsx,702
+INV-0212,CUST-076,Delta Packaging Trading Co,2026-10-16,2026-11-15,51000.0,INR,PO-50994,SCN-0171,sales_register_nov_2026.xlsx,77
+INV-0213,CUST-076,Delta Packaging Trading Co,2026-09-13,2026-10-13,15000.0,INR,PO-56708,SCN-0171,sales_register_nov_2026.xlsx,247
+INV-0214,CUST-010,Juniper Foods,2026-08-05,2026-10-04,27500.0,INR,PO-17095,SCN-0172,sales_register_oct_2026.xlsx,167
+INV-0215,CUST-010,Juniper Foods,2026-09-12,2026-10-27,27500.0,INR,PO-94381,SCN-0172,sales_register_jul_2026.xlsx,712
+INV-0216,CUST-010,Juniper Foods,2026-09-25,2026-10-10,35000.0,INR,PO-14083,SCN-0172,sales_register_jul_2026.xlsx,774
+INV-0217,CUST-031,Granite Electricals Pvt Ltd,2026-07-19,2026-09-02,22000.0,INR,PO-31796,SCN-0173,sales_register_sep_2026.xlsx,136
+INV-0218,CUST-031,Granite Electricals Pvt Ltd,2026-10-10,2026-12-09,15000.0,INR,PO-55294,SCN-0173,sales_register_oct_2026.xlsx,558
+INV-0219,CUST-031,Granite Electricals Pvt Ltd,2026-07-08,2026-08-07,22000.0,INR,PO-47410,SCN-0173,sales_register_aug_2026.xlsx,229
+INV-0220,CUST-063,Orchid Textiles Industries,2026-07-16,2026-08-15,15000.0,INR,PO-95212,SCN-0174,sales_register_nov_2026.xlsx,215
+INV-0221,CUST-063,Orchid Textiles Industries,2026-08-23,2026-10-07,27500.0,INR,PO-16865,SCN-0174,sales_register_oct_2026.xlsx,492
+INV-0222,CUST-063,Orchid Textiles Industries,2026-09-15,2026-10-15,51000.0,INR,PO-82115,SCN-0174,sales_register_aug_2026.xlsx,405
+INV-0223,CUST-038,Northstar Chemicals Pvt Ltd,2026-08-31,2026-10-15,51000.0,INR,PO-12538,SCN-0175,sales_register_sep_2026.xlsx,716
+INV-0224,CUST-038,Northstar Chemicals Pvt Ltd,2026-08-16,2026-09-15,42000.0,INR,PO-28167,SCN-0175,sales_register_oct_2026.xlsx,297
+INV-0225,CUST-038,Northstar Chemicals Pvt Ltd,2026-08-17,2026-09-01,27500.0,INR,PO-90816,SCN-0175,sales_register_nov_2026.xlsx,311
+INV-0226,CUST-031,Granite Electricals Pvt Ltd,2026-08-10,2026-08-25,22000.0,INR,PO-74253,SCN-0176,sales_register_jul_2026.xlsx,680
+INV-0227,CUST-031,Granite Electricals Pvt Ltd,2026-07-04,2026-08-18,27500.0,INR,PO-33420,SCN-0176,sales_register_nov_2026.xlsx,164
+INV-0228,CUST-031,Granite Electricals Pvt Ltd,2026-08-21,2026-10-20,35000.0,INR,PO-72155,SCN-0176,sales_register_aug_2026.xlsx,291
+INV-0229,CUST-016,Pioneer Hardware,2026-07-01,2026-07-16,27500.0,INR,PO-77473,SCN-0177,sales_register_sep_2026.xlsx,248
+INV-0230,CUST-016,Pioneer Hardware,2026-10-18,2026-12-17,42000.0,INR,PO-27884,SCN-0177,sales_register_sep_2026.xlsx,173
+INV-0231,CUST-016,Pioneer Hardware,2026-07-23,2026-08-07,42000.0,INR,PO-33542,SCN-0177,sales_register_oct_2026.xlsx,612
+INV-0232,CUST-053,Evergreen Manufacturing Industries,2026-10-11,2026-11-10,15000.0,INR,PO-52981,SCN-0178,sales_register_aug_2026.xlsx,238
+INV-0233,CUST-053,Evergreen Manufacturing Industries,2026-10-25,2026-12-09,51000.0,INR,PO-28002,SCN-0178,sales_register_nov_2026.xlsx,303
+INV-0234,CUST-053,Evergreen Manufacturing Industries,2026-07-23,2026-09-06,15000.0,INR,PO-83028,SCN-0178,sales_register_oct_2026.xlsx,24
+INV-0235,CUST-022,Vertex Mobility,2026-07-11,2026-09-09,27500.0,INR,PO-53158,SCN-0179,sales_register_sep_2026.xlsx,104
+INV-0236,CUST-022,Vertex Mobility,2026-07-07,2026-08-21,22000.0,INR,PO-65820,SCN-0179,sales_register_aug_2026.xlsx,672
+INV-0237,CUST-022,Vertex Mobility,2026-10-16,2026-11-15,27500.0,INR,PO-58120,SCN-0179,sales_register_jul_2026.xlsx,783
+INV-0238,CUST-050,BluePeak Components Industries,2026-09-26,2026-11-25,22000.0,INR,PO-88273,SCN-0180,sales_register_oct_2026.xlsx,702
+INV-0239,CUST-050,BluePeak Components Industries,2026-10-31,2026-12-30,27500.0,INR,PO-33052,SCN-0180,sales_register_jul_2026.xlsx,604
+INV-0240,CUST-050,BluePeak Components Industries,2026-07-01,2026-07-16,27500.0,INR,PO-94189,SCN-0180,sales_register_jul_2026.xlsx,646
+INV-0241,CUST-027,Cedar Systems Pvt Ltd,2026-09-29,2026-10-14,27500.0,INR,PO-98771,SCN-0181,sales_register_oct_2026.xlsx,533
+INV-0242,CUST-027,Cedar Systems Pvt Ltd,2026-09-29,2026-11-28,35000.0,INR,PO-82856,SCN-0181,sales_register_oct_2026.xlsx,82
+INV-0243,CUST-027,Cedar Systems Pvt Ltd,2026-09-05,2026-10-20,35000.0,INR,PO-89359,SCN-0181,sales_register_nov_2026.xlsx,356
+INV-0244,CUST-069,Umber Plastics Industries,2026-07-13,2026-07-28,42000.0,INR,PO-31082,SCN-0182,sales_register_jul_2026.xlsx,608
+INV-0245,CUST-069,Umber Plastics Industries,2026-07-08,2026-07-23,22000.0,INR,PO-13938,SCN-0182,sales_register_aug_2026.xlsx,307
+INV-0246,CUST-069,Umber Plastics Industries,2026-09-26,2026-10-26,15000.0,INR,PO-99491,SCN-0182,sales_register_aug_2026.xlsx,474
+INV-0247,CUST-023,Willow Consumer Goods,2026-09-11,2026-11-10,27500.0,INR,PO-71958,SCN-0183,sales_register_jul_2026.xlsx,369
+INV-0248,CUST-023,Willow Consumer Goods,2026-10-26,2026-12-25,27500.0,INR,PO-12093,SCN-0183,sales_register_sep_2026.xlsx,777
+INV-0249,CUST-023,Willow Consumer Goods,2026-10-16,2026-11-30,22000.0,INR,PO-54685,SCN-0183,sales_register_sep_2026.xlsx,92
+INV-0250,CUST-075,Cedar Systems Trading Co,2026-09-26,2026-11-25,42000.0,INR,PO-75988,SCN-0184,sales_register_sep_2026.xlsx,562
+INV-0251,CUST-075,Cedar Systems Trading Co,2026-07-28,2026-09-26,51000.0,INR,PO-95414,SCN-0184,sales_register_nov_2026.xlsx,369
+INV-0252,CUST-075,Cedar Systems Trading Co,2026-07-17,2026-08-16,42000.0,INR,PO-63280,SCN-0184,sales_register_jul_2026.xlsx,485
+INV-0253,CUST-016,Pioneer Hardware,2026-10-27,2026-12-11,42000.0,INR,PO-23548,SCN-0185,sales_register_oct_2026.xlsx,91
+INV-0254,CUST-016,Pioneer Hardware,2026-08-09,2026-09-08,22000.0,INR,PO-15562,SCN-0185,sales_register_oct_2026.xlsx,774
+INV-0255,CUST-016,Pioneer Hardware,2026-10-29,2026-11-28,35000.0,INR,PO-76589,SCN-0185,sales_register_nov_2026.xlsx,443
+INV-0256,CUST-067,Summit Infrastructure Industries,2026-10-25,2026-11-24,35000.0,INR,PO-70053,SCN-0186,sales_register_sep_2026.xlsx,356
+INV-0257,CUST-067,Summit Infrastructure Industries,2026-08-27,2026-09-26,42000.0,INR,PO-38215,SCN-0186,sales_register_aug_2026.xlsx,577
+INV-0258,CUST-067,Summit Infrastructure Industries,2026-08-14,2026-09-28,27500.0,INR,PO-62612,SCN-0186,sales_register_jul_2026.xlsx,568
+INV-0259,CUST-052,Delta Packaging Industries,2026-11-01,2026-12-16,42000.0,INR,PO-85906,SCN-0187,sales_register_oct_2026.xlsx,627
+INV-0260,CUST-052,Delta Packaging Industries,2026-08-25,2026-10-09,51000.0,INR,PO-97350,SCN-0187,sales_register_nov_2026.xlsx,593
+INV-0261,CUST-052,Delta Packaging Industries,2026-08-13,2026-08-28,35000.0,INR,PO-57544,SCN-0187,sales_register_oct_2026.xlsx,413
+INV-0262,CUST-013,Meridian Auto Parts,2026-09-07,2026-10-07,27500.0,INR,PO-43103,SCN-0188,sales_register_sep_2026.xlsx,389
+INV-0263,CUST-013,Meridian Auto Parts,2026-07-09,2026-08-08,15000.0,INR,PO-13222,SCN-0188,sales_register_jul_2026.xlsx,390
+INV-0264,CUST-013,Meridian Auto Parts,2026-08-04,2026-10-03,35000.0,INR,PO-54732,SCN-0188,sales_register_aug_2026.xlsx,530
+INV-0265,CUST-053,Evergreen Manufacturing Industries,2026-10-03,2026-11-02,51000.0,INR,PO-56138,SCN-0189,sales_register_sep_2026.xlsx,720
+INV-0266,CUST-053,Evergreen Manufacturing Industries,2026-07-02,2026-08-16,22000.0,INR,PO-27099,SCN-0189,sales_register_nov_2026.xlsx,582
+INV-0267,CUST-053,Evergreen Manufacturing Industries,2026-07-06,2026-08-05,51000.0,INR,PO-81418,SCN-0189,sales_register_aug_2026.xlsx,210
+INV-0268,CUST-035,Keystone Engineering Pvt Ltd,2026-08-11,2026-10-10,27500.0,INR,PO-36535,SCN-0190,sales_register_sep_2026.xlsx,25
+INV-0269,CUST-035,Keystone Engineering Pvt Ltd,2026-10-07,2026-11-21,27500.0,INR,PO-77217,SCN-0190,sales_register_aug_2026.xlsx,178
+INV-0270,CUST-035,Keystone Engineering Pvt Ltd,2026-09-12,2026-11-11,42000.0,INR,PO-13684,SCN-0190,sales_register_aug_2026.xlsx,205
+INV-0271,CUST-040,Pioneer Hardware Pvt Ltd,2026-08-05,2026-09-19,50000.0,INR,PO-56970,SCN-0191,sales_register_oct_2026.xlsx,78
+INV-0272,CUST-040,Pioneer Hardware Pvt Ltd,2026-09-02,2026-10-02,45000.0,INR,PO-57396,SCN-0191,sales_register_oct_2026.xlsx,546
+INV-0273,CUST-011,Keystone Engineering,2026-09-10,2026-10-10,50000.0,INR,PO-30869,SCN-0192,sales_register_oct_2026.xlsx,11
+INV-0274,CUST-011,Keystone Engineering,2026-08-10,2026-08-25,45000.0,INR,PO-43695,SCN-0192,sales_register_nov_2026.xlsx,185
+INV-0275,CUST-051,Cedar Systems Industries,2026-07-02,2026-08-31,40000.0,INR,PO-40637,SCN-0193,sales_register_sep_2026.xlsx,336
+INV-0276,CUST-051,Cedar Systems Industries,2026-10-16,2026-12-15,70000.0,INR,PO-47574,SCN-0193,sales_register_jul_2026.xlsx,58
+INV-0277,CUST-023,Willow Consumer Goods,2026-07-30,2026-09-28,60000.0,INR,PO-29669,SCN-0194,sales_register_nov_2026.xlsx,201
+INV-0278,CUST-023,Willow Consumer Goods,2026-08-09,2026-10-08,55000.0,INR,PO-72041,SCN-0194,sales_register_sep_2026.xlsx,429
+INV-0279,CUST-058,Juniper Foods Industries,2026-10-30,2026-11-14,60000.0,INR,PO-22647,SCN-0195,sales_register_aug_2026.xlsx,168
+INV-0280,CUST-058,Juniper Foods Industries,2026-08-28,2026-09-27,45000.0,INR,PO-28510,SCN-0195,sales_register_oct_2026.xlsx,754
+INV-0281,CUST-029,Evergreen Manufacturing Pvt Ltd,2026-07-18,2026-08-02,30000.0,INR,PO-50562,SCN-0196,sales_register_jul_2026.xlsx,151
+INV-0282,CUST-029,Evergreen Manufacturing Pvt Ltd,2026-08-20,2026-09-19,45000.0,INR,PO-21917,SCN-0196,sales_register_sep_2026.xlsx,135
+INV-0283,CUST-057,Indigo Technologies Industries,2026-08-13,2026-09-12,40000.0,INR,PO-14486,SCN-0197,sales_register_jul_2026.xlsx,154
+INV-0284,CUST-057,Indigo Technologies Industries,2026-07-11,2026-09-09,45000.0,INR,PO-34060,SCN-0197,sales_register_oct_2026.xlsx,714
+INV-0285,CUST-072,Zenith Tools Industries,2026-08-10,2026-09-09,30000.0,INR,PO-18312,SCN-0198,sales_register_oct_2026.xlsx,471
+INV-0286,CUST-072,Zenith Tools Industries,2026-09-10,2026-09-25,70000.0,INR,PO-32282,SCN-0198,sales_register_sep_2026.xlsx,738
+INV-0287,CUST-076,Delta Packaging Trading Co,2026-07-29,2026-09-27,50000.0,INR,PO-14183,SCN-0199,sales_register_sep_2026.xlsx,536
+INV-0288,CUST-076,Delta Packaging Trading Co,2026-08-23,2026-09-07,70000.0,INR,PO-19144,SCN-0199,sales_register_jul_2026.xlsx,127
+INV-0289,CUST-048,Zenith Tools Pvt Ltd,2026-08-25,2026-09-24,60000.0,INR,PO-85032,SCN-0200,sales_register_nov_2026.xlsx,81
+INV-0290,CUST-048,Zenith Tools Pvt Ltd,2026-08-20,2026-10-19,45000.0,INR,PO-48597,SCN-0200,sales_register_oct_2026.xlsx,361
+INV-0291,CUST-031,Granite Electricals Pvt Ltd,2026-10-27,2026-12-11,60000.0,INR,PO-60666,SCN-0201,sales_register_nov_2026.xlsx,10
+INV-0292,CUST-031,Granite Electricals Pvt Ltd,2026-08-19,2026-09-18,55000.0,INR,PO-95582,SCN-0201,sales_register_nov_2026.xlsx,271
+INV-0293,CUST-070,Vertex Mobility Industries,2026-10-26,2026-11-25,50000.0,INR,PO-91468,SCN-0202,sales_register_sep_2026.xlsx,710
+INV-0294,CUST-070,Vertex Mobility Industries,2026-09-09,2026-10-09,35000.0,INR,PO-70419,SCN-0202,sales_register_jul_2026.xlsx,598
+INV-0295,CUST-017,Quartz Medical Devices,2026-08-05,2026-09-04,40000.0,INR,PO-11960,SCN-0203,sales_register_sep_2026.xlsx,515
+INV-0296,CUST-017,Quartz Medical Devices,2026-10-07,2026-10-22,55000.0,INR,PO-90400,SCN-0203,sales_register_jul_2026.xlsx,31
+INV-0297,CUST-069,Umber Plastics Industries,2026-09-19,2026-11-03,50000.0,INR,PO-43636,SCN-0204,sales_register_sep_2026.xlsx,697
+INV-0298,CUST-069,Umber Plastics Industries,2026-09-24,2026-10-24,35000.0,INR,PO-58374,SCN-0204,sales_register_oct_2026.xlsx,400
+INV-0299,CUST-037,Meridian Auto Parts Pvt Ltd,2026-09-15,2026-10-30,50000.0,INR,PO-25730,SCN-0205,sales_register_oct_2026.xlsx,260
+INV-0300,CUST-037,Meridian Auto Parts Pvt Ltd,2026-10-03,2026-12-02,35000.0,INR,PO-58335,SCN-0205,sales_register_sep_2026.xlsx,56
+INV-0301,CUST-080,Harbor Logistics Trading Co,2026-07-22,2026-09-20,30000.0,INR,PO-42757,SCN-0206,sales_register_oct_2026.xlsx,532
+INV-0302,CUST-080,Harbor Logistics Trading Co,2026-07-08,2026-08-07,45000.0,INR,PO-79609,SCN-0206,sales_register_oct_2026.xlsx,708
+INV-0303,CUST-028,Delta Packaging Pvt Ltd,2026-09-05,2026-11-04,40000.0,INR,PO-99766,SCN-0207,sales_register_aug_2026.xlsx,123
+INV-0304,CUST-028,Delta Packaging Pvt Ltd,2026-07-25,2026-08-09,45000.0,INR,PO-22415,SCN-0207,sales_register_oct_2026.xlsx,774
+INV-0305,CUST-042,Redwood Electronics Pvt Ltd,2026-08-31,2026-09-15,40000.0,INR,PO-21225,SCN-0208,sales_register_oct_2026.xlsx,352
+INV-0306,CUST-042,Redwood Electronics Pvt Ltd,2026-08-16,2026-09-15,55000.0,INR,PO-84016,SCN-0208,sales_register_oct_2026.xlsx,323
+INV-0307,CUST-013,Meridian Auto Parts,2026-09-10,2026-09-25,50000.0,INR,PO-42102,SCN-0209,sales_register_sep_2026.xlsx,181
+INV-0308,CUST-013,Meridian Auto Parts,2026-10-15,2026-11-29,35000.0,INR,PO-81628,SCN-0209,sales_register_sep_2026.xlsx,93
+INV-0309,CUST-040,Pioneer Hardware Pvt Ltd,2026-08-02,2026-10-01,40000.0,INR,PO-67156,SCN-0210,sales_register_sep_2026.xlsx,461
+INV-0310,CUST-040,Pioneer Hardware Pvt Ltd,2026-08-07,2026-09-06,35000.0,INR,PO-98606,SCN-0210,sales_register_sep_2026.xlsx,78
+INV-0311,CUST-003,Cedar Systems,2026-10-18,2026-11-02,30000.0,INR,PO-18519,SCN-0211,sales_register_jul_2026.xlsx,489
+INV-0312,CUST-003,Cedar Systems,2026-07-29,2026-09-27,70000.0,INR,PO-75332,SCN-0211,sales_register_oct_2026.xlsx,564
+INV-0313,CUST-047,Willow Consumer Goods Pvt Ltd,2026-10-28,2026-11-27,30000.0,INR,PO-91235,SCN-0212,sales_register_nov_2026.xlsx,354
+INV-0314,CUST-047,Willow Consumer Goods Pvt Ltd,2026-09-13,2026-10-13,55000.0,INR,PO-23341,SCN-0212,sales_register_aug_2026.xlsx,179
+INV-0315,CUST-080,Harbor Logistics Trading Co,2026-10-17,2026-12-16,60000.0,INR,PO-33944,SCN-0213,sales_register_oct_2026.xlsx,195
+INV-0316,CUST-080,Harbor Logistics Trading Co,2026-07-09,2026-08-23,55000.0,INR,PO-92575,SCN-0213,sales_register_jul_2026.xlsx,483
+INV-0317,CUST-004,Delta Packaging,2026-08-16,2026-09-15,30000.0,INR,PO-89764,SCN-0214,sales_register_nov_2026.xlsx,647
+INV-0318,CUST-004,Delta Packaging,2026-09-30,2026-10-15,70000.0,INR,PO-31051,SCN-0214,sales_register_jul_2026.xlsx,793
+INV-0319,CUST-008,Harbor Logistics,2026-07-25,2026-09-08,50000.0,INR,PO-39104,SCN-0215,sales_register_nov_2026.xlsx,257
+INV-0320,CUST-008,Harbor Logistics,2026-10-03,2026-10-18,70000.0,INR,PO-30398,SCN-0215,sales_register_sep_2026.xlsx,635
+INV-0321,CUST-034,Juniper Foods Pvt Ltd,2026-09-01,2026-10-01,50000.0,INR,PO-74749,SCN-0216,sales_register_aug_2026.xlsx,740
+INV-0322,CUST-034,Juniper Foods Pvt Ltd,2026-09-18,2026-10-03,45000.0,INR,PO-64099,SCN-0216,sales_register_oct_2026.xlsx,300
+INV-0323,CUST-028,Delta Packaging Pvt Ltd,2026-07-08,2026-08-07,50000.0,INR,PO-80380,SCN-0217,sales_register_sep_2026.xlsx,166
+INV-0324,CUST-028,Delta Packaging Pvt Ltd,2026-07-11,2026-09-09,55000.0,INR,PO-84254,SCN-0217,sales_register_oct_2026.xlsx,175
+INV-0325,CUST-018,Redwood Electronics,2026-10-08,2026-11-07,50000.0,INR,PO-81493,SCN-0218,sales_register_nov_2026.xlsx,789
+INV-0326,CUST-018,Redwood Electronics,2026-08-17,2026-09-16,55000.0,INR,PO-72366,SCN-0218,sales_register_jul_2026.xlsx,414
+INV-0327,CUST-039,Orchid Textiles Pvt Ltd,2026-09-28,2026-11-27,50000.0,INR,PO-95387,SCN-0219,sales_register_sep_2026.xlsx,323
+INV-0328,CUST-039,Orchid Textiles Pvt Ltd,2026-10-12,2026-11-26,70000.0,INR,PO-11044,SCN-0219,sales_register_jul_2026.xlsx,618
+INV-0329,CUST-034,Juniper Foods Pvt Ltd,2026-08-28,2026-10-27,50000.0,INR,PO-80312,SCN-0220,sales_register_sep_2026.xlsx,602
+INV-0330,CUST-034,Juniper Foods Pvt Ltd,2026-08-07,2026-08-22,55000.0,INR,PO-13848,SCN-0220,sales_register_oct_2026.xlsx,468
+INV-0331,CUST-001,Apex Industrial Supplies,2026-07-10,2026-09-08,60000.0,INR,PO-86464,SCN-0221,sales_register_oct_2026.xlsx,407
+INV-0332,CUST-001,Apex Industrial Supplies,2026-08-08,2026-09-07,35000.0,INR,PO-99487,SCN-0221,sales_register_aug_2026.xlsx,674
+INV-0333,CUST-073,Apex Industrial Supplies Trading Co,2026-08-13,2026-09-27,60000.0,INR,PO-16516,SCN-0222,sales_register_sep_2026.xlsx,607
+INV-0334,CUST-073,Apex Industrial Supplies Trading Co,2026-07-03,2026-09-01,45000.0,INR,PO-50357,SCN-0222,sales_register_nov_2026.xlsx,168
+INV-0335,CUST-058,Juniper Foods Industries,2026-07-22,2026-08-21,50000.0,INR,PO-92031,SCN-0223,sales_register_jul_2026.xlsx,368
+INV-0336,CUST-058,Juniper Foods Industries,2026-07-20,2026-08-04,55000.0,INR,PO-92476,SCN-0223,sales_register_nov_2026.xlsx,426
+INV-0337,CUST-072,Zenith Tools Industries,2026-09-20,2026-11-04,30000.0,INR,PO-67797,SCN-0224,sales_register_nov_2026.xlsx,442
+INV-0338,CUST-072,Zenith Tools Industries,2026-08-12,2026-09-11,35000.0,INR,PO-11850,SCN-0224,sales_register_aug_2026.xlsx,651
+INV-0339,CUST-019,Summit Infrastructure,2026-10-07,2026-11-21,30000.0,INR,PO-33136,SCN-0225,sales_register_sep_2026.xlsx,144
+INV-0340,CUST-019,Summit Infrastructure,2026-10-06,2026-11-05,55000.0,INR,PO-28008,SCN-0225,sales_register_oct_2026.xlsx,5
+INV-0341,CUST-035,Keystone Engineering Pvt Ltd,2026-09-19,2026-10-04,50000.0,INR,PO-35575,SCN-0226,sales_register_nov_2026.xlsx,187
+INV-0342,CUST-035,Keystone Engineering Pvt Ltd,2026-10-20,2026-11-19,55000.0,INR,PO-24714,SCN-0226,sales_register_nov_2026.xlsx,66
+INV-0343,CUST-023,Willow Consumer Goods,2026-08-24,2026-09-23,60000.0,INR,PO-23646,SCN-0227,sales_register_sep_2026.xlsx,736
+INV-0344,CUST-023,Willow Consumer Goods,2026-08-30,2026-10-14,45000.0,INR,PO-11216,SCN-0227,sales_register_nov_2026.xlsx,355
+INV-0345,CUST-031,Granite Electricals Pvt Ltd,2026-08-14,2026-08-29,60000.0,INR,PO-33819,SCN-0228,sales_register_oct_2026.xlsx,211
+INV-0346,CUST-031,Granite Electricals Pvt Ltd,2026-08-27,2026-09-11,70000.0,INR,PO-44254,SCN-0228,sales_register_nov_2026.xlsx,607
+INV-0347,CUST-080,Harbor Logistics Trading Co,2026-09-14,2026-10-14,30000.0,INR,PO-24452,SCN-0229,sales_register_jul_2026.xlsx,645
+INV-0348,CUST-080,Harbor Logistics Trading Co,2026-10-27,2026-11-11,70000.0,INR,PO-40761,SCN-0229,sales_register_aug_2026.xlsx,696
+INV-0349,CUST-052,Delta Packaging Industries,2026-09-11,2026-10-26,40000.0,INR,PO-94134,SCN-0230,sales_register_oct_2026.xlsx,748
+INV-0350,CUST-052,Delta Packaging Industries,2026-11-03,2026-12-03,70000.0,INR,PO-27025,SCN-0230,sales_register_sep_2026.xlsx,170
+INV-0351,CUST-065,Quartz Medical Devices Industries,2026-08-20,2026-10-04,90000.0,INR,PO-48925,SCN-0231,sales_register_oct_2026.xlsx,408
+INV-0352,CUST-073,Apex Industrial Supplies Trading Co,2026-07-17,2026-08-01,90000.0,INR,PO-64403,SCN-0232,sales_register_aug_2026.xlsx,157
+INV-0353,CUST-070,Vertex Mobility Industries,2026-08-23,2026-10-07,168750.0,INR,PO-23859,SCN-0233,sales_register_oct_2026.xlsx,495
+INV-0354,CUST-050,BluePeak Components Industries,2026-08-29,2026-10-28,168750.0,INR,PO-51077,SCN-0234,sales_register_aug_2026.xlsx,581
+INV-0355,CUST-049,Apex Industrial Supplies Industries,2026-07-09,2026-08-08,60000.0,INR,PO-67353,SCN-0235,sales_register_sep_2026.xlsx,332
+INV-0356,CUST-017,Quartz Medical Devices,2026-07-10,2026-09-08,90000.0,INR,PO-87343,SCN-0236,sales_register_sep_2026.xlsx,308
+INV-0357,CUST-036,Lumen Office Products Pvt Ltd,2026-11-02,2026-11-17,168750.0,INR,PO-53021,SCN-0237,sales_register_jul_2026.xlsx,155
+INV-0358,CUST-045,Umber Plastics Pvt Ltd,2026-07-29,2026-08-13,60000.0,INR,PO-61771,SCN-0238,sales_register_sep_2026.xlsx,773
+INV-0359,CUST-046,Vertex Mobility Pvt Ltd,2026-08-02,2026-08-17,60000.0,INR,PO-30688,SCN-0239,sales_register_sep_2026.xlsx,43
+INV-0360,CUST-046,Vertex Mobility Pvt Ltd,2026-10-27,2026-12-26,120000.0,INR,PO-67685,SCN-0240,sales_register_nov_2026.xlsx,74
+INV-0361,CUST-067,Summit Infrastructure Industries,2026-07-25,2026-09-23,60000.0,INR,PO-56826,SCN-0241,sales_register_jul_2026.xlsx,540
+INV-0362,CUST-032,Harbor Logistics Pvt Ltd,2026-08-25,2026-09-24,168750.0,INR,PO-17565,SCN-0242,sales_register_jul_2026.xlsx,31
+INV-0363,CUST-057,Indigo Technologies Industries,2026-07-11,2026-08-10,90000.0,INR,PO-87934,SCN-0243,sales_register_sep_2026.xlsx,487
+INV-0364,CUST-033,Indigo Technologies Pvt Ltd,2026-07-07,2026-08-06,120000.0,INR,PO-80594,SCN-0244,sales_register_aug_2026.xlsx,384
+INV-0365,CUST-069,Umber Plastics Industries,2026-07-15,2026-08-14,90000.0,INR,PO-48187,SCN-0245,sales_register_jul_2026.xlsx,294
+INV-0366,CUST-020,Titan Fasteners,2026-07-07,2026-08-21,168750.0,INR,PO-41129,SCN-0246,sales_register_nov_2026.xlsx,780
+INV-0367,CUST-018,Redwood Electronics,2026-11-03,2026-11-18,120000.0,INR,PO-38471,SCN-0247,sales_register_nov_2026.xlsx,404
+INV-0368,CUST-077,Evergreen Manufacturing Trading Co,2026-08-16,2026-09-15,90000.0,INR,PO-63382,SCN-0248,sales_register_oct_2026.xlsx,536
+INV-0369,CUST-023,Willow Consumer Goods,2026-10-20,2026-12-19,90000.0,INR,PO-48849,SCN-0249,sales_register_jul_2026.xlsx,348
+INV-0370,CUST-005,Evergreen Manufacturing,2026-10-07,2026-12-06,168750.0,INR,PO-21090,SCN-0250,sales_register_nov_2026.xlsx,14
+INV-0371,CUST-014,Northstar Chemicals,2026-10-14,2026-12-13,135000.0,INR,PO-60964,SCN-0251,sales_register_aug_2026.xlsx,559
+INV-0372,CUST-012,Lumen Office Products,2026-07-07,2026-08-06,135000.0,INR,PO-22854,SCN-0252,sales_register_jul_2026.xlsx,475
+INV-0373,CUST-077,Evergreen Manufacturing Trading Co,2026-10-19,2026-11-18,96000.0,INR,PO-42608,SCN-0253,sales_register_sep_2026.xlsx,372
+INV-0374,CUST-059,Keystone Engineering Industries,2026-08-22,2026-09-21,72000.0,INR,PO-17105,SCN-0254,sales_register_sep_2026.xlsx,205
+INV-0375,CUST-063,Orchid Textiles Industries,2026-07-06,2026-08-05,135000.0,INR,PO-39987,SCN-0255,sales_register_aug_2026.xlsx,787
+INV-0376,CUST-005,Evergreen Manufacturing,2026-10-08,2026-11-07,48000.0,INR,PO-74570,SCN-0256,sales_register_oct_2026.xlsx,335
+INV-0377,CUST-065,Quartz Medical Devices Industries,2026-09-15,2026-09-30,135000.0,INR,PO-71286,SCN-0257,sales_register_jul_2026.xlsx,59
+INV-0378,CUST-007,Granite Electricals,2026-08-17,2026-09-01,48000.0,INR,PO-63024,SCN-0258,sales_register_nov_2026.xlsx,664
+INV-0379,CUST-055,Granite Electricals Industries,2026-07-19,2026-09-17,96000.0,INR,PO-45246,SCN-0259,sales_register_aug_2026.xlsx,661
+INV-0380,CUST-053,Evergreen Manufacturing Industries,2026-09-30,2026-10-30,48000.0,INR,PO-45475,SCN-0260,sales_register_sep_2026.xlsx,91
+INV-0381,CUST-075,Cedar Systems Trading Co,2026-08-02,2026-09-01,72000.0,INR,PO-34645,SCN-0261,sales_register_aug_2026.xlsx,33
+INV-0382,CUST-047,Willow Consumer Goods Pvt Ltd,2026-09-18,2026-11-02,135000.0,INR,PO-86514,SCN-0262,sales_register_aug_2026.xlsx,712
+INV-0383,CUST-052,Delta Packaging Industries,2026-09-23,2026-11-07,135000.0,INR,PO-94766,SCN-0263,sales_register_sep_2026.xlsx,372
+INV-0384,CUST-033,Indigo Technologies Pvt Ltd,2026-08-20,2026-09-19,96000.0,INR,PO-83902,SCN-0264,sales_register_jul_2026.xlsx,229
+INV-0385,CUST-070,Vertex Mobility Industries,2026-07-04,2026-09-02,48000.0,INR,PO-66676,SCN-0265,sales_register_jul_2026.xlsx,235
+INV-0386,CUST-013,Meridian Auto Parts,2026-09-18,2026-10-18,72000.0,INR,PO-89638,SCN-0266,sales_register_nov_2026.xlsx,680
+INV-0387,CUST-072,Zenith Tools Industries,2026-08-26,2026-10-25,96000.0,INR,PO-29146,SCN-0267,sales_register_jul_2026.xlsx,35
+INV-0388,CUST-005,Evergreen Manufacturing,2026-10-23,2026-11-22,48000.0,INR,PO-10015,SCN-0268,sales_register_oct_2026.xlsx,605
+INV-0389,CUST-049,Apex Industrial Supplies Industries,2026-07-16,2026-07-31,96000.0,INR,PO-78362,SCN-0269,sales_register_sep_2026.xlsx,658
+INV-0390,CUST-046,Vertex Mobility Pvt Ltd,2026-09-02,2026-11-01,48000.0,INR,PO-95301,SCN-0270,sales_register_sep_2026.xlsx,730
+INV-0391,CUST-077,Evergreen Manufacturing Trading Co,2026-10-29,2026-12-13,110000.0,INR,PO-52048,SCN-0271,sales_register_nov_2026.xlsx,642
+INV-0392,CUST-066,Redwood Electronics Industries,2026-08-02,2026-08-17,80000.0,INR,PO-18333,SCN-0272,sales_register_oct_2026.xlsx,466
+INV-0393,CUST-002,BluePeak Components,2026-08-14,2026-09-13,110000.0,INR,PO-75473,SCN-0273,sales_register_jul_2026.xlsx,26
+INV-0394,CUST-047,Willow Consumer Goods Pvt Ltd,2026-08-27,2026-09-26,110000.0,INR,PO-78269,SCN-0274,sales_register_jul_2026.xlsx,104
+INV-0395,CUST-072,Zenith Tools Industries,2026-10-25,2026-12-24,55000.0,INR,PO-90215,SCN-0275,sales_register_oct_2026.xlsx,139
+INV-0396,CUST-056,Harbor Logistics Industries,2026-08-05,2026-09-19,110000.0,INR,PO-68822,SCN-0276,sales_register_sep_2026.xlsx,694
+INV-0397,CUST-072,Zenith Tools Industries,2026-08-02,2026-09-01,110000.0,INR,PO-94861,SCN-0277,sales_register_jul_2026.xlsx,568
+INV-0398,CUST-018,Redwood Electronics,2026-09-16,2026-10-16,55000.0,INR,PO-73316,SCN-0278,sales_register_nov_2026.xlsx,83
+INV-0399,CUST-015,Orchid Textiles,2026-08-06,2026-08-21,55000.0,INR,PO-89653,SCN-0279,sales_register_oct_2026.xlsx,585
+INV-0400,CUST-074,BluePeak Components Trading Co,2026-09-06,2026-10-21,110000.0,INR,PO-59355,SCN-0280,sales_register_oct_2026.xlsx,635
+INV-0401,CUST-060,Lumen Office Products Industries,2026-08-09,2026-10-08,55000.0,INR,PO-49021,SCN-0281,sales_register_jul_2026.xlsx,123
+INV-0402,CUST-069,Umber Plastics Industries,2026-09-12,2026-11-11,55000.0,INR,PO-81037,SCN-0282,sales_register_oct_2026.xlsx,387
+INV-0403,CUST-012,Lumen Office Products,2026-08-29,2026-10-13,110000.0,INR,PO-57133,SCN-0283,sales_register_jul_2026.xlsx,504
+INV-0404,CUST-062,Northstar Chemicals Industries,2026-08-29,2026-10-28,80000.0,INR,PO-33958,SCN-0284,sales_register_aug_2026.xlsx,638
+INV-0405,CUST-008,Harbor Logistics,2026-10-19,2026-12-03,110000.0,INR,PO-72298,SCN-0285,sales_register_jul_2026.xlsx,571
+INV-0406,CUST-013,Meridian Auto Parts,2026-09-11,2026-09-26,110000.0,INR,PO-28915,SCN-0286,sales_register_jul_2026.xlsx,110
+INV-0407,CUST-005,Evergreen Manufacturing,2026-07-16,2026-09-14,110000.0,INR,PO-25956,SCN-0287,sales_register_oct_2026.xlsx,723
+INV-0408,CUST-072,Zenith Tools Industries,2026-09-01,2026-09-16,55000.0,INR,PO-92268,SCN-0288,sales_register_nov_2026.xlsx,364
+INV-0409,CUST-032,Harbor Logistics Pvt Ltd,2026-10-14,2026-11-28,55000.0,INR,PO-68807,SCN-0289,sales_register_jul_2026.xlsx,244
+INV-0410,CUST-043,Summit Infrastructure Pvt Ltd,2026-07-29,2026-09-27,80000.0,INR,PO-54874,SCN-0290,sales_register_oct_2026.xlsx,571
+INV-0411,CUST-023,Willow Consumer Goods,2026-10-11,2026-11-25,28000.0,INR,PO-88373,SCN-0291,sales_register_oct_2026.xlsx,283
+INV-0412,CUST-023,Willow Consumer Goods,2026-10-11,2026-11-25,28000.0,INR,PO-75566,SCN-0292,sales_register_jul_2026.xlsx,729
+INV-0413,CUST-009,Indigo Technologies,2026-08-29,2026-10-13,28000.0,INR,PO-10013,SCN-0293,sales_register_nov_2026.xlsx,765
+INV-0414,CUST-009,Indigo Technologies,2026-08-29,2026-10-13,28000.0,INR,PO-20162,SCN-0294,sales_register_sep_2026.xlsx,668
+INV-0415,CUST-043,Summit Infrastructure Pvt Ltd,2026-07-04,2026-08-03,73000.0,INR,PO-16363,SCN-0295,sales_register_nov_2026.xlsx,371
+INV-0416,CUST-043,Summit Infrastructure Pvt Ltd,2026-07-04,2026-08-03,73000.0,INR,PO-90283,SCN-0296,sales_register_sep_2026.xlsx,60
+INV-0417,CUST-012,Lumen Office Products,2026-10-26,2026-12-10,44000.0,INR,PO-72723,SCN-0297,sales_register_sep_2026.xlsx,81
+INV-0418,CUST-012,Lumen Office Products,2026-10-26,2026-12-10,44000.0,INR,PO-74329,SCN-0298,sales_register_jul_2026.xlsx,145
+INV-0419,CUST-014,Northstar Chemicals,2026-10-29,2026-11-28,17500.0,INR,PO-78615,SCN-0299,sales_register_nov_2026.xlsx,294
+INV-0420,CUST-014,Northstar Chemicals,2026-10-29,2026-11-28,17500.0,INR,PO-65242,SCN-0300,sales_register_sep_2026.xlsx,184
+INV-0421,CUST-078,Falcon Retail Group Trading Co,2026-10-23,2026-12-07,44000.0,INR,PO-39019,SCN-0301,sales_register_oct_2026.xlsx,608
+INV-0422,CUST-078,Falcon Retail Group Trading Co,2026-10-23,2026-12-07,44000.0,INR,PO-89101,SCN-0302,sales_register_aug_2026.xlsx,239
+INV-0423,CUST-038,Northstar Chemicals Pvt Ltd,2026-08-13,2026-09-12,73000.0,INR,PO-92265,SCN-0303,sales_register_oct_2026.xlsx,244
+INV-0424,CUST-038,Northstar Chemicals Pvt Ltd,2026-08-13,2026-09-12,73000.0,INR,PO-39453,SCN-0304,sales_register_oct_2026.xlsx,587
+INV-0425,CUST-004,Delta Packaging,2026-10-15,2026-10-30,28000.0,INR,PO-27851,SCN-0305,sales_register_sep_2026.xlsx,376
+INV-0426,CUST-004,Delta Packaging,2026-10-15,2026-10-30,28000.0,INR,PO-75983,SCN-0306,sales_register_nov_2026.xlsx,280
+INV-0427,CUST-005,Evergreen Manufacturing,2026-07-29,2026-08-28,28000.0,INR,PO-55875,SCN-0307,sales_register_jul_2026.xlsx,152
+INV-0428,CUST-005,Evergreen Manufacturing,2026-07-29,2026-08-28,28000.0,INR,PO-71060,SCN-0308,sales_register_sep_2026.xlsx,155
+INV-0429,CUST-014,Northstar Chemicals,2026-09-08,2026-11-07,73000.0,INR,PO-55932,SCN-0309,sales_register_sep_2026.xlsx,349
+INV-0430,CUST-014,Northstar Chemicals,2026-09-08,2026-11-07,73000.0,INR,PO-14236,SCN-0310,sales_register_oct_2026.xlsx,598
+INV-0431,CUST-048,Zenith Tools Pvt Ltd,2026-09-07,2026-10-07,9000.0,INR,PO-29938,SCN-0311,sales_register_aug_2026.xlsx,744
+INV-0432,CUST-003,Cedar Systems,2026-07-13,2026-08-12,17500.0,INR,PO-94668,SCN-0312,sales_register_aug_2026.xlsx,544
+INV-0433,CUST-011,Keystone Engineering,2026-10-30,2026-11-29,9000.0,INR,PO-81122,SCN-0313,sales_register_jul_2026.xlsx,5
+INV-0434,CUST-035,Keystone Engineering Pvt Ltd,2026-08-14,2026-09-28,73000.0,INR,PO-49512,SCN-0314,sales_register_oct_2026.xlsx,3
+INV-0435,CUST-066,Redwood Electronics Industries,2026-10-05,2026-11-19,9000.0,INR,PO-78419,SCN-0315,sales_register_oct_2026.xlsx,674
+INV-0436,CUST-053,Evergreen Manufacturing Industries,2026-07-26,2026-09-09,44000.0,INR,PO-93964,SCN-0316,sales_register_jul_2026.xlsx,638
+INV-0437,CUST-072,Zenith Tools Industries,2026-08-16,2026-09-15,9000.0,INR,PO-72487,SCN-0317,sales_register_aug_2026.xlsx,166
+INV-0438,CUST-018,Redwood Electronics,2026-07-11,2026-09-09,17500.0,INR,PO-43081,SCN-0318,sales_register_aug_2026.xlsx,131
+INV-0439,CUST-078,Falcon Retail Group Trading Co,2026-09-04,2026-09-19,44000.0,INR,PO-39158,SCN-0319,sales_register_nov_2026.xlsx,479
+INV-0440,CUST-056,Harbor Logistics Industries,2026-11-01,2026-12-01,44000.0,INR,PO-35188,SCN-0320,sales_register_sep_2026.xlsx,299
+INV-0441,CUST-017,Quartz Medical Devices,2026-08-23,2026-10-22,17500.0,INR,PO-93877,SCN-0321,sales_register_nov_2026.xlsx,39
+INV-0442,CUST-065,Quartz Medical Devices Industries,2026-09-12,2026-09-27,73000.0,INR,PO-70484,SCN-0322,sales_register_jul_2026.xlsx,29
+INV-0443,CUST-050,BluePeak Components Industries,2026-07-20,2026-08-04,44000.0,INR,PO-62157,SCN-0323,sales_register_aug_2026.xlsx,530
+INV-0444,CUST-070,Vertex Mobility Industries,2026-09-24,2026-10-09,44000.0,INR,PO-40724,SCN-0324,sales_register_sep_2026.xlsx,236
+INV-0445,CUST-070,Vertex Mobility Industries,2026-10-24,2026-11-23,17500.0,INR,PO-90667,SCN-0325,sales_register_jul_2026.xlsx,545
+INV-0446,CUST-076,Delta Packaging Trading Co,2026-08-02,2026-09-16,9000.0,INR,PO-59679,SCN-0326,sales_register_oct_2026.xlsx,415
+INV-0447,CUST-037,Meridian Auto Parts Pvt Ltd,2026-08-14,2026-08-29,28000.0,INR,PO-17976,SCN-0327,sales_register_sep_2026.xlsx,522
+INV-0448,CUST-029,Evergreen Manufacturing Pvt Ltd,2026-09-03,2026-11-02,44000.0,INR,PO-41320,SCN-0328,sales_register_sep_2026.xlsx,654
+INV-0449,CUST-039,Orchid Textiles Pvt Ltd,2026-07-22,2026-09-20,9000.0,INR,PO-40688,SCN-0329,sales_register_jul_2026.xlsx,20
+INV-0450,CUST-071,Willow Consumer Goods Industries,2026-08-27,2026-09-11,73000.0,INR,PO-46057,SCN-0330,sales_register_aug_2026.xlsx,236
+INV-0451,CUST-005,Evergreen Manufacturing,2026-07-28,2026-08-27,28000.0,INR,PO-81101,SCN-0331,sales_register_nov_2026.xlsx,482
+INV-0452,CUST-022,Vertex Mobility,2026-09-25,2026-11-24,9000.0,INR,PO-43485,SCN-0332,sales_register_jul_2026.xlsx,540
+INV-0453,CUST-076,Delta Packaging Trading Co,2026-10-19,2026-11-18,44000.0,INR,PO-48991,SCN-0333,sales_register_aug_2026.xlsx,60
+INV-0454,CUST-020,Titan Fasteners,2026-07-24,2026-08-23,73000.0,INR,PO-76872,SCN-0334,sales_register_aug_2026.xlsx,609
+INV-0455,CUST-077,Evergreen Manufacturing Trading Co,2026-09-19,2026-11-18,17500.0,INR,PO-63077,SCN-0335,sales_register_oct_2026.xlsx,501
+INV-0456,CUST-011,Keystone Engineering,2026-10-09,2026-11-23,44000.0,INR,PO-50146,SCN-0336,sales_register_jul_2026.xlsx,82
+INV-0457,CUST-042,Redwood Electronics Pvt Ltd,2026-11-01,2026-12-16,17500.0,INR,PO-49874,SCN-0337,sales_register_sep_2026.xlsx,307
+INV-0458,CUST-063,Orchid Textiles Industries,2026-08-09,2026-10-08,9000.0,INR,PO-82115,SCN-0338,sales_register_nov_2026.xlsx,516
+INV-0459,CUST-072,Zenith Tools Industries,2026-08-27,2026-10-11,73000.0,INR,PO-66697,SCN-0339,sales_register_aug_2026.xlsx,145
+INV-0460,CUST-073,Apex Industrial Supplies Trading Co,2026-10-19,2026-11-03,9000.0,INR,PO-33811,SCN-0340,sales_register_oct_2026.xlsx,782
+INV-0461,CUST-057,Indigo Technologies Industries,2026-10-12,2026-11-11,9000.0,INR,PO-36284,SCN-0341,sales_register_sep_2026.xlsx,560
+INV-0462,CUST-074,BluePeak Components Trading Co,2026-09-27,2026-11-11,73000.0,INR,PO-51181,SCN-0342,sales_register_sep_2026.xlsx,288
+INV-0463,CUST-001,Apex Industrial Supplies,2026-09-22,2026-10-07,17500.0,INR,PO-22766,SCN-0343,sales_register_aug_2026.xlsx,443
+INV-0464,CUST-011,Keystone Engineering,2026-07-27,2026-09-25,28000.0,INR,PO-17515,SCN-0344,sales_register_jul_2026.xlsx,226
+INV-0465,CUST-016,Pioneer Hardware,2026-10-20,2026-11-04,9000.0,INR,PO-81255,SCN-0345,sales_register_jul_2026.xlsx,756
+INV-0466,CUST-054,Falcon Retail Group Industries,2026-08-10,2026-09-09,9000.0,INR,PO-77917,SCN-0346,sales_register_jul_2026.xlsx,411
+INV-0467,CUST-072,Zenith Tools Industries,2026-10-03,2026-11-17,17500.0,INR,PO-41332,SCN-0347,sales_register_oct_2026.xlsx,147
+INV-0468,CUST-004,Delta Packaging,2026-07-16,2026-08-15,73000.0,INR,PO-97040,SCN-0348,sales_register_nov_2026.xlsx,569
+INV-0469,CUST-055,Granite Electricals Industries,2026-07-11,2026-08-25,44000.0,INR,PO-93441,SCN-0349,sales_register_jul_2026.xlsx,325
+INV-0470,CUST-002,BluePeak Components,2026-10-18,2026-11-17,73000.0,INR,PO-98178,SCN-0350,sales_register_sep_2026.xlsx,645
+INV-0471,CUST-040,Pioneer Hardware Pvt Ltd,2026-09-12,2026-10-12,19500.0,INR,PO-32325,SCN-0431,sales_register_sep_2026.xlsx,477
+INV-0472,CUST-018,Redwood Electronics,2026-08-11,2026-08-26,30500.0,INR,PO-64196,SCN-0432,sales_register_aug_2026.xlsx,461
+INV-0473,CUST-030,Falcon Retail Group Pvt Ltd,2026-10-12,2026-12-11,19500.0,INR,PO-82664,SCN-0433,sales_register_oct_2026.xlsx,97
+INV-0474,CUST-010,Juniper Foods,2026-10-19,2026-12-18,46500.0,INR,PO-12861,SCN-0434,sales_register_aug_2026.xlsx,631
+INV-0475,CUST-059,Keystone Engineering Industries,2026-10-28,2026-11-12,19500.0,INR,PO-78386,SCN-0435,sales_register_aug_2026.xlsx,323
+INV-0476,CUST-070,Vertex Mobility Industries,2026-10-16,2026-10-31,11000.0,INR,PO-38727,SCN-0436,sales_register_jul_2026.xlsx,238
+INV-0477,CUST-032,Harbor Logistics Pvt Ltd,2026-10-05,2026-11-19,11000.0,INR,PO-83107,SCN-0437,sales_register_jul_2026.xlsx,219
+INV-0478,CUST-035,Keystone Engineering Pvt Ltd,2026-10-21,2026-12-20,46500.0,INR,PO-75333,SCN-0438,sales_register_oct_2026.xlsx,425
+INV-0479,CUST-001,Apex Industrial Supplies,2026-09-09,2026-10-24,11000.0,INR,PO-78559,SCN-0439,sales_register_jul_2026.xlsx,774
+INV-0480,CUST-063,Orchid Textiles Industries,2026-10-07,2026-11-06,11000.0,INR,PO-36679,SCN-0440,sales_register_jul_2026.xlsx,602
+INV-0481,CUST-014,Northstar Chemicals,2026-07-01,2026-08-30,76000.0,INR,PO-54066,SCN-0441,sales_register_jul_2026.xlsx,3
+INV-0482,CUST-067,Summit Infrastructure Industries,2026-10-08,2026-12-07,19500.0,INR,PO-72561,SCN-0442,sales_register_jul_2026.xlsx,436
+INV-0483,CUST-034,Juniper Foods Pvt Ltd,2026-08-11,2026-09-10,76000.0,INR,PO-32749,SCN-0443,sales_register_nov_2026.xlsx,10
+INV-0484,CUST-022,Vertex Mobility,2026-08-11,2026-09-10,76000.0,INR,PO-98722,SCN-0444,sales_register_nov_2026.xlsx,441
+INV-0485,CUST-040,Pioneer Hardware Pvt Ltd,2026-10-01,2026-10-31,11000.0,INR,PO-21911,SCN-0445,sales_register_sep_2026.xlsx,261
+INV-0486,CUST-064,Pioneer Hardware Industries,2026-08-26,2026-09-25,76000.0,INR,PO-47555,SCN-0446,sales_register_sep_2026.xlsx,256
+INV-0487,CUST-070,Vertex Mobility Industries,2026-10-24,2026-11-08,76000.0,INR,PO-39835,SCN-0447,sales_register_aug_2026.xlsx,413
+INV-0488,CUST-058,Juniper Foods Industries,2026-09-19,2026-11-18,11000.0,INR,PO-31127,SCN-0448,sales_register_sep_2026.xlsx,477
+INV-0489,CUST-035,Keystone Engineering Pvt Ltd,2026-08-15,2026-08-30,30500.0,INR,PO-99057,SCN-0449,sales_register_sep_2026.xlsx,775
+INV-0490,CUST-067,Summit Infrastructure Industries,2026-09-28,2026-10-28,11000.0,INR,PO-38465,SCN-0450,sales_register_nov_2026.xlsx,46
+INV-0491,CUST-059,Keystone Engineering Industries,2026-08-07,2026-08-22,19500.0,INR,PO-43883,SCN-0451,sales_register_jul_2026.xlsx,35
+INV-0492,CUST-079,Granite Electricals Trading Co,2026-09-06,2026-10-06,19500.0,INR,PO-49608,SCN-0452,sales_register_sep_2026.xlsx,677
+INV-0493,CUST-015,Orchid Textiles,2026-07-29,2026-08-13,46500.0,INR,PO-34710,SCN-0453,sales_register_aug_2026.xlsx,82
+INV-0494,CUST-001,Apex Industrial Supplies,2026-08-31,2026-09-30,30500.0,INR,PO-19930,SCN-0454,sales_register_jul_2026.xlsx,335
+INV-0495,CUST-039,Orchid Textiles Pvt Ltd,2026-08-15,2026-09-29,11000.0,INR,PO-65008,SCN-0455,sales_register_aug_2026.xlsx,753
+INV-0496,CUST-078,Falcon Retail Group Trading Co,2026-08-01,2026-08-31,76000.0,INR,PO-73108,SCN-0456,sales_register_aug_2026.xlsx,789
+INV-0497,CUST-069,Umber Plastics Industries,2026-07-10,2026-08-09,76000.0,INR,PO-77221,SCN-0457,sales_register_nov_2026.xlsx,641
+INV-0498,CUST-067,Summit Infrastructure Industries,2026-08-06,2026-10-05,46500.0,INR,PO-83531,SCN-0458,sales_register_sep_2026.xlsx,769
+INV-0499,CUST-011,Keystone Engineering,2026-09-13,2026-11-12,76000.0,INR,PO-92419,SCN-0459,sales_register_nov_2026.xlsx,301
+INV-0500,CUST-053,Evergreen Manufacturing Industries,2026-10-15,2026-10-30,11000.0,INR,PO-38116,SCN-0460,sales_register_nov_2026.xlsx,324

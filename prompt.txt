@@ -1,0 +1,40 @@
+This is a very strong assessment. I agree with the central architectural qualification: the Knowledge Graph should initially be a derived, evidence-bearing projection over our existing relational ledger, not a new canonical financial store.
+
+I want to proceed with this direction.
+
+A few additional considerations should be incorporated into the design:
+
+1. **Negative knowledge:** The graph should eventually represent rejected relationships, known conflicts, confirmed non-matches and other blocking evidence. We don't want the AI repeatedly proposing relationships that LedgerLens has already investigated and rejected.
+
+2. **Reusable knowledge:** Longer term, verified customer identities, aliases, historical reference relationships and other evidence-backed knowledge should be reusable across reconciliation runs and imports. These assertions must remain traceable, correctable and subject to validity rules.
+
+3. **Explainability:** Every proposed or established relationship should be explainable through its supporting evidence, provenance, discovery mechanism and decision history.
+
+4. **Global consistency:** Preserve your proposed rule that graph partitioning never guarantees financial independence. Commit-time validation and transactional boundaries remain authoritative.
+
+5. **Benchmark integrity:** Keep deterministic-stub, live-AI and hybrid evaluations separate. We must not mistake an offline benchmark for actual model performance.
+
+### Implementation authorization
+
+I approve the proposed architectural direction.
+
+Proceed with Milestone 1: Read-only Graph Projection.
+
+Then proceed to Milestone 2: Shadow Partition Planner, provided Milestone 1 passes its tests.
+
+For these first two milestones:
+
+- Do not modify allocation behaviour.
+- Do not introduce a persistent graph database.
+- Do not duplicate authoritative financial records or balances.
+- Do not introduce new AI requests.
+- Do not change Fresh/Continue semantics.
+- Preserve existing audit, evidence, reversal and decision-history behaviour.
+
+The graph must be reproducible from the existing ledger and discovery mechanisms.
+
+The shadow planner should expose its proposed groups, dependencies, blockers, estimated request sizes and reasons for refusing to partition certain records.
+
+Before moving to staged AI orchestration, report the implementation, test results, limitations and any unresolved architectural decisions.
+
+Let's build this incrementally. Correctness first, then scalability.
