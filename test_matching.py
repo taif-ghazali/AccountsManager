@@ -129,6 +129,31 @@ class MatchingTests(unittest.TestCase):
         self.assertFalse(result['matches'])
         self.assertIn('different invoice', result['conflicts'][0]['reason'])
 
+    def test_unpaid_partially_settled_and_fully_settled_classification(self):
+        from decimal import Decimal
+        from matching import confirm_allocation
+        inv, bank = self.ingest(
+            'INV-101,Acme,100,2026-01-01\nINV-102,Beta,100,2026-01-01\nINV-103,Gamma,100,2026-01-01\n',
+            'TX1,INV101,100,2026-01-02\nTX2,INV102,40,2026-01-02\nTX3,INV102,60,2026-01-03\n',
+        )
+        inv_ids = [r[0] for r in self.db.execute('SELECT id FROM record WHERE batch_id=? ORDER BY row_number', (inv,))]
+        bank_ids = [r[0] for r in self.db.execute('SELECT id FROM record WHERE batch_id=? ORDER BY row_number', (bank,))]
+        confirm_allocation(self.db, inv_ids[0], bank_ids[0], '100')
+        confirm_allocation(self.db, inv_ids[1], bank_ids[1], '40')
+        result = inspect(self.db, inv, bank)
+        ineligible_ids = {item['id']: item['reasons'] for item in result['ineligible']}
+        self.assertIn(inv_ids[0], ineligible_ids)
+        self.assertIn('Already allocated', ineligible_ids[inv_ids[0]])
+        self.assertNotIn(inv_ids[1], ineligible_ids)
+        self.assertNotIn(inv_ids[2], ineligible_ids)
+        eligible_inv = {item['id']: item for item in result['eligible']['invoice']}
+        self.assertEqual(eligible_inv[inv_ids[1]]['settlement_status'], 'partially settled')
+        self.assertEqual(eligible_inv[inv_ids[1]]['amount'], Decimal('60.00'))
+        self.assertEqual(eligible_inv[inv_ids[2]]['settlement_status'], 'unsettled')
+        self.assertEqual(eligible_inv[inv_ids[2]]['amount'], Decimal('100.00'))
+        self.assertEqual(len(result['matches']), 1)
+        self.assertEqual((result['matches'][0]['invoice']['id'], result['matches'][0]['bank']['id']), (inv_ids[1], bank_ids[2]))
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -9,6 +9,8 @@ from contextlib import contextmanager
 from ai_allocation import build_context, current_scope
 from customer_identity import identity_key
 from matching import text
+from reference_discovery import ReferenceIndex
+from record_schema import bank_status_allows_allocation
 
 
 @contextmanager
@@ -30,6 +32,8 @@ def _project(db, invoice_batch, bank_batch, lookback, lookahead, scope_id):
         raise ValueError('Date windows must be non-negative whole days.')
     scope = current_scope(db, invoice_batch, bank_batch) if scope_id is None else scope_id
     context = build_context(db, invoice_batch, bank_batch, lookback, lookahead, scope)
+    invoice_by_id = {r['record_id']: r for r in context['invoices']}
+    reference_index = ReferenceIndex(context['invoices'])
     nodes, edges, blockers = [], [], []
     selected = {r['record_id'] for r in context['invoices'] + context['transactions']}
     locations = {r['id']: dict(r) for r in db.execute(
@@ -55,12 +59,39 @@ def _project(db, invoice_batch, bank_batch, lookback, lookahead, scope_id):
                 blockers.append({'record_id': rid, 'reason': 'Record is rejected or has no valid balance'})
             if kind != 'transaction':
                 continue
+            advice = data.get('remittance_advice')
+            advice_fragment = {'normalized': {'narration': advice}, 'source_values': {}}
+            advice_candidates = reference_index.discover(advice_fragment) if advice else []
+            advice_unknown = reference_index.unrecognized(advice_fragment) if advice else []
+            advice_exact = {c['invoice_record_id'] for c in advice_candidates if c['match'] in ('exact', 'normalized')}
+            explicit = {c['invoice_record_id'] for c in record['reference_candidates'] if c['match'] in ('exact', 'normalized')}
             for candidate in record['reference_candidates']:
+                inv = invoice_by_id[candidate['invoice_record_id']]
+                inv_data = inv['normalized']
+                invoice_party = identity_key(db, inv_data.get('counterparty'))
+                bank_party = identity_key(db, data.get('counterparty') or data.get('payer_name'))
+                verified = (candidate['match'] in ('exact', 'normalized') and not candidate['collision']
+                            and record['accepted'] and inv['accepted'] and bank_status_allows_allocation(data)
+                            and bool(invoice_party and invoice_party == bank_party)
+                            and bool(data.get('currency') and data.get('currency') == inv_data.get('currency'))
+                            and not record['bank_relationships']['blockers']
+                            and not record['unrecognized_references'] and not record['evidence_consistency']['problems']
+                            and not advice_unknown
+                            and not (advice_exact - explicit))
                 edges.append({'source': rid, 'target': candidate['invoice_record_id'], 'type': 'reference_candidate',
-                              'classification': 'discovered_candidate', 'evidence': {**candidate, 'source': location(rid),
+                              'classification': 'discovered_candidate', 'category': 'strong' if verified else 'conditional',
+                              'independent_advice_claim': candidate['invoice_record_id'] in advice_exact,
+                              'evidence': {**candidate, 'source': location(rid),
                               'target_source': location(candidate['invoice_record_id'])}})
                 if candidate['collision']:
                     blockers.append({'record_id': rid, 'reason': 'Colliding invoice reference'})
+            for candidate in advice_candidates:
+                if candidate['invoice_record_id'] not in {c['invoice_record_id'] for c in record['reference_candidates']}:
+                    edges.append({'source': rid, 'target': candidate['invoice_record_id'], 'type': 'reference_candidate',
+                                  'classification': 'discovered_candidate', 'category': 'conditional',
+                                  'independent_advice_claim': candidate['match'] in ('exact', 'normalized'),
+                                  'evidence': {**candidate, 'field': 'remittance_advice', 'source': location(rid),
+                                               'target_source': location(candidate['invoice_record_id'])}})
             for link in record['bank_relationships']['relationships']:
                 edges.append({'source': rid, 'target': link.get('target_record_id'), 'type': link['type'],
                               'classification': 'source_relationship', 'state': link['state'],
@@ -71,6 +102,8 @@ def _project(db, invoice_batch, bank_batch, lookback, lookahead, scope_id):
                 blockers.append({'record_id': rid, 'reason': reason})
             if record['unrecognized_references']:
                 blockers.append({'record_id': rid, 'reason': 'Unrecognized invoice references', 'evidence': record['unrecognized_references']})
+            if advice_unknown:
+                blockers.append({'record_id': rid, 'reason': 'Unrecognized invoice references in remittance advice', 'evidence': advice_unknown})
     for row in db.execute('''SELECT a.*,e.evidence FROM allocation a LEFT JOIN allocation_evidence e ON e.allocation_id=a.id
                               WHERE a.invoice_record_id IN (SELECT id FROM record WHERE batch_id=?)
                                  OR a.bank_record_id IN (SELECT id FROM record WHERE batch_id=?)''', (invoice_batch, bank_batch)):
@@ -89,6 +122,10 @@ def _project(db, invoice_batch, bank_batch, lookback, lookahead, scope_id):
                       'reasons': json.loads(row['reasons']), 'source_run_id': row['source_run_id']}})
         if row['decision_scope'] == scope and row['status'] in ('pending', 'rejected'):
             blockers.append({'record_id': row['bank_record_id'], 'reason': 'Pending or rejected review in current scope', 'review_id': row['id']})
+    for edge in edges:
+        if 'category' not in edge:
+            edge['category'] = ('strong' if (edge['type'] in ('duplicate', 'reversal', 'reversed_by') and edge.get('state') == 'confirmed')
+                                or (edge['type'] == 'allocation' and edge.get('state') == 'confirmed') else 'conditional')
     edges.sort(key=lambda x: json.dumps(x, sort_keys=True, ensure_ascii=False))
     blockers.sort(key=lambda x: json.dumps(x, sort_keys=True, ensure_ascii=False))
     nodes.sort(key=lambda x: x['id'])

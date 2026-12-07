@@ -19,7 +19,7 @@ class AIAllocationTests(AllocationIntelligenceTests):
     test_consolidated_payment_and_ambiguous_split = None
     test_exceptions_and_user_decisions = None
 
-    def test_model_drives_partial_allocation_and_repeat_is_idempotent(self):
+    def test_unreferenced_model_proposal_requires_review_and_repeat_is_idempotent(self):
         batches = self.datasets([('INV-2401', 'Acme', 100, '2026-01-01', 'INR')],
                                 [('T1', 'Acme', 'October settlement', 40, '2026-01-02', 'INR')])
         inv, bank = [self.db.execute('SELECT id FROM record WHERE batch_id=?', (batch,)).fetchone()[0] for batch in batches]
@@ -29,11 +29,13 @@ class AIAllocationTests(AllocationIntelligenceTests):
                     'inconsistencies': [], 'recommendation': 'automatic'}
         with patch('ai_allocation.model_proposals', return_value=([proposal], {'model': 'test', 'response_id': 'r'})):
             outcome = run(self.db, *batches)
-            self.assertEqual(len(outcome['executed']), 1)
+            self.assertFalse(outcome['executed'])
+            self.assertEqual(len(outcome['review']), 1)
             self.assertFalse(run(self.db, *batches)['executed'])
-        self.assertEqual(balances(self.db, batches[0])[0]['remaining'], Decimal('60'))
-        evidence = json.loads(self.db.execute('SELECT evidence FROM allocation_evidence').fetchone()[0])
-        self.assertEqual(evidence['review']['proposal'], proposal)
+        self.assertEqual(balances(self.db, batches[0])[0]['remaining'], Decimal('100'))
+        self.assertEqual(self.db.execute('SELECT count(*) FROM allocation_review').fetchone()[0], 1)
+        outcomes = json.loads(self.db.execute('SELECT outcomes_json FROM ai_allocation_run WHERE id=?', (outcome['run_id'],)).fetchone()[0])
+        self.assertTrue(any(item.get('decision') == 'HUMAN_REVIEW' for item in outcomes))
 
     def test_invalid_model_response_and_failure_write_nothing(self):
         batches = self.datasets([('INV-2401', 'Acme', 100, '2026-01-01', 'INR')],
@@ -55,6 +57,19 @@ class AIAllocationTests(AllocationIntelligenceTests):
         with patch('ai_allocation.model_proposals', return_value=([proposal], {'model': 'test', 'response_id': 'r'})):
             outcome = run(self.db, *batches)
         self.assertEqual(len(outcome['review']), 1)
+        self.assertEqual(self.db.execute('SELECT count(*) FROM allocation').fetchone()[0], 0)
+
+    def test_invented_partial_amount_requires_review(self):
+        batches = self.datasets([('INV-2401', 'Acme', 100, '2026-01-01', 'INR')],
+                                [('T1', 'Acme', 'INV-2401', 40, '2026-01-02', 'INR')])
+        inv, bank = [self.db.execute('SELECT id FROM record WHERE batch_id=?', (batch,)).fetchone()[0] for batch in batches]
+        proposal = {'invoice_record_id': inv, 'bank_record_id': bank, 'reference': 'INV-2401', 'amount': '10',
+                    'relationship_type': 'partial', 'evidence': ['INV-2401'], 'explanation': 'Reference',
+                    'confidence': 'high', 'inconsistencies': [], 'recommendation': 'automatic'}
+        with patch('ai_allocation.model_proposals', return_value=([proposal], {'model':'test', 'response_id':'r'})):
+            result = run(self.db, *batches)
+        self.assertFalse(result['executed'])
+        self.assertEqual(len(result['review']), 1)
         self.assertEqual(self.db.execute('SELECT count(*) FROM allocation').fetchone()[0], 0)
 
     def test_descriptive_evidence_and_excess_credit(self):

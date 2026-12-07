@@ -406,3 +406,51 @@ class BankRecoveryAppTests(AppTests):
             self.assertFalse(any('Missing invoice direction' in message for message in messages))
             self.assertIsNone(self.find(app.selectbox, 'Record type').value)
             self.assertTrue(any(item.value == 'Import history' for item in app.subheader))
+
+    def test_builtin_sample_workbook_reconciles_without_ai_key(self):
+        from decimal import Decimal
+        from ai_allocation import run
+        from ai_mapping import detect_columns
+        from allocation_balances import balances
+        from app import sample
+        from ledger import workbook
+
+        content = sample()
+        book = workbook(content, 'ledgerlens-sample.xlsx')
+        try:
+            inv_headers = [c for c in next(book['Sales Invoices'].iter_rows(min_row=1, max_row=1, values_only=True))]
+            inv_rows = list(book['Sales Invoices'].iter_rows(min_row=2, values_only=True))
+            bank_headers = [c for c in next(book['Bank'].iter_rows(min_row=1, max_row=1, values_only=True))]
+            bank_rows = list(book['Bank'].iter_rows(min_row=2, values_only=True))
+        finally:
+            book.close()
+
+        inv_analysis = detect_columns(inv_headers, inv_rows, 'auto', '', '', 'Sales Invoices', 'ledgerlens-sample.xlsx')
+        bank_analysis = detect_columns(bank_headers, bank_rows, 'auto', '', '', 'Bank', 'ledgerlens-sample.xlsx')
+        self.assertEqual(inv_analysis['kind'], 'invoice')
+        self.assertEqual(inv_analysis['invoice_direction'], 'receivable')
+        self.assertEqual(bank_analysis['kind'], 'bank')
+
+        db = connect(self.database)
+        try:
+            inv_batch = import_excel(db, content, 'ledgerlens-sample.xlsx', 'Sales Invoices', 1,
+                                     inv_analysis['mapping'], 'invoice', 'INR', inv_analysis['invoice_direction'])
+            bank_batch = import_excel(db, content, 'ledgerlens-sample.xlsx', 'Bank', 1,
+                                      bank_analysis['mapping'], 'bank', 'INR', None)
+            with patch('ai_allocation.ai_config', return_value=('groq', '', 'openai/gpt-oss-120b')):
+                outcome = run(db, inv_batch, bank_batch, deterministic=True)
+            # TX-101 (exact), TX-102 (partial), TX-103 (grouped across INV-103 & INV-104) => 4 allocations
+            self.assertEqual(len(outcome['executed']), 4)
+            self.assertEqual(outcome['routing']['resolved_without_ai'], 3)
+            # TX-104 (advance outside 30-day lookback) held for review; INV-106 & TX-105 flagged at import
+            self.assertEqual(outcome['routing']['manual_review_transactions'], 1)
+            inv_balances = {item['identifier']: item for item in balances(db, inv_batch)}
+            self.assertEqual(inv_balances['INV-101']['settlement_status'], 'settled')
+            self.assertEqual(inv_balances['INV-102']['settlement_status'], 'partially settled')
+            self.assertEqual(inv_balances['INV-102']['remaining'], Decimal('30000.00'))
+            self.assertEqual(inv_balances['INV-103']['settlement_status'], 'settled')
+            self.assertEqual(inv_balances['INV-104']['settlement_status'], 'settled')
+            self.assertEqual(inv_balances['INV-105']['settlement_status'], 'unsettled')
+            self.assertNotIn('INV-106', inv_balances)
+        finally:
+            db.close()

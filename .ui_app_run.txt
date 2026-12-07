@@ -1,0 +1,8 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.7, pytest-7.4.4, pluggy-1.0.0 -- C:\Users\Taif Al Ghazali\anaconda3\python.exe
+cachedir: .pytest_cache
+rootdir: D:\CUDA and more\AccountManger
+plugins: anyio-4.2.0
+collecting ... collected 32 items
+
+test_app.py::AppTests::test_bank_classification_override_and_optional_mapping 

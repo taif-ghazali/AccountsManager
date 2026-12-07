@@ -14,7 +14,19 @@ class CommunicationTests(AIAllocationTests):
                 'confidence': 'high', 'inconsistencies': [], 'recommendation': 'automatic'}
 
     def run_response(self, batches, proposals):
-        body = {'id': 'test', 'model': 'test', 'choices': [{'finish_reason': 'stop', 'message': {'content': json.dumps({'proposals': proposals})}}]}
+        compact = []
+        for index, proposal in enumerate(proposals):
+            bank = proposal['bank_record_id']
+            if bank is None:
+                compact.append({'proposal_id':f'p{index}','group_id':None,'invoice_record_id':proposal['invoice_record_id'],
+                                'bank_record_id':None,'reference':'','amount':None,'evidence':[],
+                                'decision':'abstain','reason_code':'insufficient','confidence':'low'})
+            else:
+                compact.append({'proposal_id':f'p{index}','group_id':None,'invoice_record_id':proposal['invoice_record_id'],
+                                'bank_record_id':bank,'reference':proposal['reference'],'amount':proposal['amount'],
+                                'evidence':[f'b:{bank}:narration'],'decision':proposal['recommendation'],
+                                'reason_code':'partial','confidence':proposal['confidence']})
+        body = {'id': 'test', 'model': 'test', 'choices': [{'finish_reason': 'stop', 'message': {'content': json.dumps({'proposals': compact})}}]}
         with patch('ai_allocation.ai_config', return_value=('openrouter', 'key', 'test')), \
              patch('ai_allocation.request_completion', return_value=body) as request:
             result = run(self.db, *batches)
@@ -34,6 +46,42 @@ class CommunicationTests(AIAllocationTests):
         self.assertIn(bank, result['rejected'][0]['reason'])
         self.assertEqual(context['permitted_ids'], {'invoices': [inv], 'transactions': [bank]})
         self.assertNotIn('source_values', context['transactions'][0])
+        self.assertIn(f'b:{bank}:narration', {source['id'] for source in context['evidence_sources']})
+        evidence = json.loads(self.db.execute('SELECT evidence FROM allocation_evidence').fetchone()[0])
+        self.assertEqual(evidence['review']['proposal']['evidence_refs'], [f'b:{bank}:narration'])
+
+    def test_legacy_request_holds_and_audits_conflicting_abstention(self):
+        batches = self.datasets([('INV-1', 'Acme', 100, '2026-01-01', 'INR')],
+                                [('T1', 'Acme', 'INV-1', 40, '2026-01-02', 'INR')])
+        inv,bank=[self.db.execute('SELECT id FROM record WHERE batch_id=?',(b,)).fetchone()[0] for b in batches]
+        proposal={'proposal_id':'p1','group_id':None,'invoice_record_id':inv,'bank_record_id':bank,
+                  'reference':'INV-1','amount':'40','evidence':[f'b:{bank}:narration'],
+                  'decision':'automatic','reason_code':'partial','confidence':'high'}
+        abstain={'proposal_id':'p2','group_id':None,'invoice_record_id':None,'bank_record_id':bank,
+                 'reference':'','amount':None,'evidence':[],'decision':'abstain','reason_code':'insufficient','confidence':'low'}
+        body={'id':'test','model':'test','choices':[{'finish_reason':'stop','message':{'content':json.dumps({'proposals':[proposal,abstain]})}}]}
+        with patch('ai_allocation.ai_config',return_value=('openrouter','key','test')), \
+             patch('ai_allocation.request_completion',return_value=body):
+            result=run(self.db,*batches)
+        self.assertFalse(result['executed'])
+        self.assertTrue(result['review'])
+        self.assertTrue(self.db.execute("SELECT 1 FROM audit WHERE event LIKE '%Model abstained%'").fetchone())
+
+    def test_invalid_evidence_on_same_payment_blocks_automatic_proposal(self):
+        batches=self.datasets([('INV-1','Acme',100,'2026-01-01','INR')],
+                              [('T1','Acme','INV-1',40,'2026-01-02','INR')])
+        inv,bank=[self.db.execute('SELECT id FROM record WHERE batch_id=?',(b,)).fetchone()[0] for b in batches]
+        proposal={'proposal_id':'p1','group_id':None,'invoice_record_id':inv,'bank_record_id':bank,
+                  'reference':'INV-1','amount':'40','evidence':[f'b:{bank}:narration'],
+                  'decision':'automatic','reason_code':'partial','confidence':'high'}
+        bad={**proposal,'proposal_id':'p2','evidence':['invented-reference']}
+        body={'id':'test','model':'test','choices':[{'finish_reason':'stop','message':{'content':json.dumps({'proposals':[proposal,bad]})}}]}
+        with patch('ai_allocation.ai_config',return_value=('openrouter','key','test')), \
+             patch('ai_allocation.request_completion',return_value=body):
+            result=run(self.db,*batches)
+        self.assertFalse(result['executed'])
+        self.assertTrue(result['review'])
+        self.assertEqual(len(result['rejected']),1)
 
     def test_unmatched_invoice_does_not_discard_valid_proposal(self):
         batches = self.datasets([('INV-1', 'Acme', 100, '2026-01-01', 'INR')],

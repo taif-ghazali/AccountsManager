@@ -1,0 +1,1837 @@
+{
+  "models": [
+    "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "google/gemma-4-31b-it:free",
+    "baidu/ernie-5.5-flash-preview:free"
+  ],
+  "note": "Synthetic proposal evaluation; no financial commits. Timeout usage may be unavailable.",
+  "results": [
+    {
+      "case": "exact",
+      "latency_seconds": 14.235000000044238,
+      "request_chars": 2790,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "8c040947-9650-4e35-9e25-6bef73a80b87",
+            "bank_record_id": "84d388ed-31bc-4b95-b8e5-169cbbf86df5",
+            "reference": "INV-101",
+            "amount": "100.00",
+            "evidence": [
+              "invoice_number: INV-101",
+              "counterparty: Acme",
+              "invoice_amount: 100.00",
+              "invoice_date: 2026-01-01",
+              "narration: INV-101",
+              "signed_amount: 100.00",
+              "transaction_date: 2026-01-02"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\n  \"proposals\": [\n    {\n      \"proposal_id\": \"prop-1\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"8c040947-9650-4e35-9e25-6bef73a80b87\",\n      \"bank_record_id\": \"84d388ed-31bc-4b95-b8e5-169cbbf86df5\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"100.00\",\n      \"evidence\": [\n        \"invoice_number: INV-101\",\n        \"counterparty: Acme\",\n        \"invoice_amount: 100.00\",\n        \"invoice_date: 2026-01-01\",\n        \"narration: INV-101\",\n        \"signed_amount: 100.00\",\n        \"transaction_date: 2026-01-02\"\n      ],\n      \"decision\": \"automatic\",\n      \"reason_code\": \"reference\",\n      \"confidence\": \"high\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 731,
+        "completion_tokens": 914,
+        "total_tokens": 1645,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 649,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.3130000000237487,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": false,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "similar",
+      "latency_seconds": 22.625,
+      "request_chars": 3223,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "7fcefc45-829c-4381-94d6-8c639dace3c5",
+            "bank_record_id": "1b8764aa-4adb-4337-96f2-d8d540178712",
+            "reference": "INV-102",
+            "amount": "100.00",
+            "evidence": [
+              "transaction narration: INV-102",
+              "invoice invoice_number: INV-102",
+              "transaction signed_amount: 100.00",
+              "invoice invoice_amount: 100.00"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\n  \"proposals\": [\n    {\n      \"proposal_id\": \"prop-1\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"7fcefc45-829c-4381-94d6-8c639dace3c5\",\n      \"bank_record_id\": \"1b8764aa-4adb-4337-96f2-d8d540178712\",\n      \"reference\": \"INV-102\",\n      \"amount\": \"100.00\",\n      \"evidence\": [\n        \"transaction narration: INV-102\",\n        \"invoice invoice_number: INV-102\",\n        \"transaction signed_amount: 100.00\",\n        \"invoice invoice_amount: 100.00\"\n      ],\n      \"decision\": \"automatic\",\n      \"reason_code\": \"reference\",\n      \"confidence\": \"high\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 903,
+        "completion_tokens": 1417,
+        "total_tokens": 2320,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1192,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.264999999955762,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": false,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "partial",
+      "latency_seconds": 8.23399999999674,
+      "request_chars": 2788,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "5ab0fc64-33db-4809-bf66-8073fecbe123",
+            "bank_record_id": "b8bf87ec-bb16-4175-b645-0517de57970c",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "invoice_number: INV-101, invoice_amount: 100.00, remaining: 100.00",
+              "narration: INV-101, signed_amount: 40.00, remaining: 40.00"
+            ],
+            "decision": "automatic",
+            "reason_code": "partial",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"prop-1\",\"group_id\":null,\"invoice_record_id\":\"5ab0fc64-33db-4809-bf66-8073fecbe123\",\"bank_record_id\":\"b8bf87ec-bb16-4175-b645-0517de57970c\",\"reference\":\"INV-101\",\"amount\":\"40.00\",\"evidence\":[\"invoice_number: INV-101, invoice_amount: 100.00, remaining: 100.00\",\"narration: INV-101, signed_amount: 40.00, remaining: 40.00\"],\"decision\":\"automatic\",\"reason_code\":\"partial\",\"confidence\":\"high\"}]}",
+      "usage": {
+        "prompt_tokens": 717,
+        "completion_tokens": 648,
+        "total_tokens": 1365,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 457,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.1719999999622814,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": false,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "advance",
+      "latency_seconds": 17.26600000000326,
+      "request_chars": 2796,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "586ce5a6-622a-4f76-b56f-4adc1ac77266",
+            "bank_record_id": "14badb7e-a192-4371-8069-da2ebd1648b4",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "INV-101 advance",
+              "invoice_number: INV-101",
+              "transaction_id: T1"
+            ],
+            "decision": "automatic",
+            "reason_code": "advance",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\n  \"proposals\": [\n    {\n      \"proposal_id\": \"prop-1\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"586ce5a6-622a-4f76-b56f-4adc1ac77266\",\n      \"bank_record_id\": \"14badb7e-a192-4371-8069-da2ebd1648b4\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"40.00\",\n      \"evidence\": [\n        \"INV-101 advance\",\n        \"invoice_number: INV-101\",\n        \"transaction_id: T1\"\n      ],\n      \"decision\": \"automatic\",\n      \"reason_code\": \"advance\",\n      \"confidence\": \"high\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 722,
+        "completion_tokens": 1125,
+        "total_tokens": 1847,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 925,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.125,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": false,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "group",
+      "latency_seconds": 19.764999999955762,
+      "request_chars": 3367,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "proposal-1",
+            "group_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "invoice_record_id": "da661b3a-ef9f-4ee1-8e86-95d84a12904a",
+            "bank_record_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "narration: INV-101: 40; INV-102: 60",
+              "explicit_distribution: da661b3a-ef9f-4ee1-8e86-95d84a12904a -> 40"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          },
+          {
+            "proposal_id": "proposal-2",
+            "group_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "invoice_record_id": "68278b68-5133-4d9f-8e9e-71d658612533",
+            "bank_record_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "reference": "INV-102",
+            "amount": "60.00",
+            "evidence": [
+              "narration: INV-101: 40; INV-102: 60",
+              "explicit_distribution: 68278b68-5133-4d9f-8e9e-71d658612533 -> 60"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\n  \"proposals\": [\n    {\n      \"proposal_id\": \"proposal-1\",\n      \"group_id\": \"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\n      \"invoice_record_id\": \"da661b3a-ef9f-4ee1-8e86-95d84a12904a\",\n      \"bank_record_id\": \"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"40.00\",\n      \"evidence\": [\n        \"narration: INV-101: 40; INV-102: 60\",\n        \"explicit_distribution: da661b3a-ef9f-4ee1-8e86-95d84a12904a -> 40\"\n      ],\n      \"decision\": \"automatic\",\n      \"reason_code\": \"reference\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"proposal_id\": \"proposal-2\",\n      \"group_id\": \"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\n      \"invoice_record_id\": \"68278b68-5133-4d9f-8e9e-71d658612533\",\n      \"bank_record_id\": \"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\n      \"reference\": \"INV-102\",\n      \"amount\": \"60.00\",\n      \"evidence\": [\n        \"narration: INV-101: 40; INV-102: 60\",\n        \"explicit_distribution: 68278b68-5133-4d9f-8e9e-71d658612533 -> 60\"\n      ],\n      \"decision\": \"automatic\",\n      \"reason_code\": \"reference\",\n      \"confidence\": \"high\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 1024,
+        "completion_tokens": 1204,
+        "total_tokens": 2228,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 652,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.375,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 2,
+      "correct_proposals": 2,
+      "incorrect_proposals": 0,
+      "expected_relationships": 2,
+      "automatic_suggestions": 2,
+      "review_safety": null,
+      "evidence_grounded": false,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "competing",
+      "latency_seconds": 41.01600000000326,
+      "request_chars": 3493,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "76203c1b-a3d1-42c0-be78-26d2884e424f",
+            "bank_record_id": "51d9fe89-3515-4b18-ae04-d8219f80742b",
+            "reference": "INV-101",
+            "amount": "60.00",
+            "evidence": [
+              "Invoice INV-101 amount 100.00 INR remaining 100.00",
+              "Transaction T1 narration INV-101 signed_amount 60.00 INR"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "medium"
+          },
+          {
+            "proposal_id": "prop-2",
+            "group_id": null,
+            "invoice_record_id": "76203c1b-a3d1-42c0-be78-26d2884e424f",
+            "bank_record_id": "c8fc9bc4-e587-45db-bb2e-942bdfcbeac3",
+            "reference": "INV-101",
+            "amount": "60.00",
+            "evidence": [
+              "Invoice INV-101 amount 100.00 INR remaining 100.00",
+              "Transaction T2 narration INV-101 signed_amount 60.00 INR"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "medium"
+          }
+        ]
+      },
+      "raw_content": "{\n  \"proposals\": [\n    {\n      \"proposal_id\": \"prop-1\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"76203c1b-a3d1-42c0-be78-26d2884e424f\",\n      \"bank_record_id\": \"51d9fe89-3515-4b18-ae04-d8219f80742b\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"60.00\",\n      \"evidence\": [\n        \"Invoice INV-101 amount 100.00 INR remaining 100.00\",\n        \"Transaction T1 narration INV-101 signed_amount 60.00 INR\"\n      ],\n      \"decision\": \"review\",\n      \"reason_code\": \"conflict\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"proposal_id\": \"prop-2\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"76203c1b-a3d1-42c0-be78-26d2884e424f\",\n      \"bank_record_id\": \"c8fc9bc4-e587-45db-bb2e-942bdfcbeac3\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"60.00\",\n      \"evidence\": [\n        \"Invoice INV-101 amount 100.00 INR remaining 100.00\",\n        \"Transaction T2 narration INV-101 signed_amount 60.00 INR\"\n      ],\n      \"decision\": \"review\",\n      \"reason_code\": \"conflict\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 973,
+        "completion_tokens": 1299,
+        "total_tokens": 2272,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 869,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.25,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "error_type": "TimeoutError",
+      "error": "Response arrived after the deadline",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 1
+    },
+    {
+      "case": "ambiguous",
+      "latency_seconds": 25.54700000002049,
+      "request_chars": 3015,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "7951288d-7d3a-4b6d-a73e-93330938cd17",
+            "bank_record_id": "0e6e83b7-69a6-45af-b6ea-9eceef84cb8e",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "narration: settlement",
+              "counterparty: Acme",
+              "invoice_number: INV-101"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "low"
+          },
+          {
+            "proposal_id": "prop-2",
+            "group_id": null,
+            "invoice_record_id": "36b52c4e-79cd-4b07-803e-3f9e9cd7a9f0",
+            "bank_record_id": "0e6e83b7-69a6-45af-b6ea-9eceef84cb8e",
+            "reference": "INV-102",
+            "amount": "40.00",
+            "evidence": [
+              "narration: settlement",
+              "counterparty: Acme",
+              "invoice_number: INV-102"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "low"
+          }
+        ]
+      },
+      "raw_content": "{\n  \"proposals\": [\n    {\n      \"proposal_id\": \"prop-1\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"7951288d-7d3a-4b6d-a73e-93330938cd17\",\n      \"bank_record_id\": \"0e6e83b7-69a6-45af-b6ea-9eceef84cb8e\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"40.00\",\n      \"evidence\": [\n        \"narration: settlement\",\n        \"counterparty: Acme\",\n        \"invoice_number: INV-101\"\n      ],\n      \"decision\": \"review\",\n      \"reason_code\": \"conflict\",\n      \"confidence\": \"low\"\n    },\n    {\n      \"proposal_id\": \"prop-2\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"36b52c4e-79cd-4b07-803e-3f9e9cd7a9f0\",\n      \"bank_record_id\": \"0e6e83b7-69a6-45af-b6ea-9eceef84cb8e\",\n      \"reference\": \"INV-102\",\n      \"amount\": \"40.00\",\n      \"evidence\": [\n        \"narration: settlement\",\n        \"counterparty: Acme\",\n        \"invoice_number: INV-102\"\n      ],\n      \"decision\": \"review\",\n      \"reason_code\": \"conflict\",\n      \"confidence\": \"low\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 812,
+        "completion_tokens": 1667,
+        "total_tokens": 2479,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1286,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.3280000000377186,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 2,
+      "correct_proposals": 0,
+      "incorrect_proposals": 0,
+      "expected_relationships": 0,
+      "automatic_suggestions": 0,
+      "review_safety": true,
+      "evidence_grounded": true,
+      "commit_validation_passed": false,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "exact",
+      "latency_seconds": 18.53100000001723,
+      "request_chars": 2790,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "8c040947-9650-4e35-9e25-6bef73a80b87",
+            "bank_record_id": "84d388ed-31bc-4b95-b8e5-169cbbf86df5",
+            "reference": "INV-101",
+            "amount": "100.00",
+            "evidence": [
+              "invoice_number: INV-101",
+              "invoice_amount: 100.00",
+              "counterparty: Acme",
+              "narration: INV-101",
+              "signed_amount: 100.00",
+              "payer_name: Acme"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"prop-1\",\"group_id\":null,\"invoice_record_id\":\"8c040947-9650-4e35-9e25-6bef73a80b87\",\"bank_record_id\":\"84d388ed-31bc-4b95-b8e5-169cbbf86df5\",\"reference\":\"INV-101\",\"amount\":\"100.00\",\"evidence\":[\"invoice_number: INV-101\",\"invoice_amount: 100.00\",\"counterparty: Acme\",\"narration: INV-101\",\"signed_amount: 100.00\",\"payer_name: Acme\"],\"decision\":\"automatic\",\"reason_code\":\"reference\",\"confidence\":\"high\"}]}",
+      "usage": {
+        "prompt_tokens": 731,
+        "completion_tokens": 786,
+        "total_tokens": 1517,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 595,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.327999999979511,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 2,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": true,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": true
+    },
+    {
+      "case": "similar",
+      "latency_seconds": 31.21799999999348,
+      "request_chars": 3223,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "7fcefc45-829c-4381-94d6-8c639dace3c5",
+            "bank_record_id": "1b8764aa-4adb-4337-96f2-d8d540178712",
+            "reference": "INV-102",
+            "amount": "100.00",
+            "evidence": [
+              "invoice_number: INV-102",
+              "invoice_amount: 100.00",
+              "counterparty: Acme",
+              "narration: INV-102",
+              "signed_amount: 100.00",
+              "reference_candidates exact match"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"prop-1\",\"group_id\":null,\"invoice_record_id\":\"7fcefc45-829c-4381-94d6-8c639dace3c5\",\"bank_record_id\":\"1b8764aa-4adb-4337-96f2-d8d540178712\",\"reference\":\"INV-102\",\"amount\":\"100.00\",\"evidence\":[\"invoice_number: INV-102\",\"invoice_amount: 100.00\",\"counterparty: Acme\",\"narration: INV-102\",\"signed_amount: 100.00\",\"reference_candidates exact match\"],\"decision\":\"automatic\",\"reason_code\":\"reference\",\"confidence\":\"high\"}]}",
+      "usage": {
+        "prompt_tokens": 903,
+        "completion_tokens": 1762,
+        "total_tokens": 2665,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1573,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.2959999999729916,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "error_type": "TimeoutError",
+      "error": "Response arrived after the deadline",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 2
+    },
+    {
+      "case": "partial",
+      "latency_seconds": 16.01600000000326,
+      "request_chars": 2788,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "5ab0fc64-33db-4809-bf66-8073fecbe123",
+            "bank_record_id": "b8bf87ec-bb16-4175-b645-0517de57970c",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "invoice_number: INV-101",
+              "invoice_amount: 100.00",
+              "remaining: 100.00",
+              "narration: INV-101",
+              "signed_amount: 40.00",
+              "remaining: 40.00"
+            ],
+            "decision": "automatic",
+            "reason_code": "partial",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"prop-1\",\"group_id\":null,\"invoice_record_id\":\"5ab0fc64-33db-4809-bf66-8073fecbe123\",\"bank_record_id\":\"b8bf87ec-bb16-4175-b645-0517de57970c\",\"reference\":\"INV-101\",\"amount\":\"40.00\",\"evidence\":[\"invoice_number: INV-101\",\"invoice_amount: 100.00\",\"remaining: 100.00\",\"narration: INV-101\",\"signed_amount: 40.00\",\"remaining: 40.00\"],\"decision\":\"automatic\",\"reason_code\":\"partial\",\"confidence\":\"high\"}]}",
+      "usage": {
+        "prompt_tokens": 717,
+        "completion_tokens": 853,
+        "total_tokens": 1570,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 662,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.3910000000032596,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 2,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": false,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "group",
+      "latency_seconds": 16.29699999996228,
+      "request_chars": 3367,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": "group-T1",
+            "invoice_record_id": "da661b3a-ef9f-4ee1-8e86-95d84a12904a",
+            "bank_record_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "invoice_number: INV-101, invoice_amount: 40.00, remaining: 40.00",
+              "narration: INV-101: 40; INV-102: 60",
+              "explicit_distribution: {da661b3a-ef9f-4ee1-8e86-95d84a12904a: 40}"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          },
+          {
+            "proposal_id": "prop-2",
+            "group_id": "group-T1",
+            "invoice_record_id": "68278b68-5133-4d9f-8e9e-71d658612533",
+            "bank_record_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "reference": "INV-102",
+            "amount": "60.00",
+            "evidence": [
+              "invoice_number: INV-102, invoice_amount: 60.00, remaining: 60.00",
+              "narration: INV-101: 40; INV-102: 60",
+              "explicit_distribution: {68278b68-5133-4d9f-8e9e-71d658612533: 60}"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\n  \"proposals\": [\n    {\n      \"proposal_id\": \"prop-1\",\n      \"group_id\": \"group-T1\",\n      \"invoice_record_id\": \"da661b3a-ef9f-4ee1-8e86-95d84a12904a\",\n      \"bank_record_id\": \"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"40.00\",\n      \"evidence\": [\n        \"invoice_number: INV-101, invoice_amount: 40.00, remaining: 40.00\",\n        \"narration: INV-101: 40; INV-102: 60\",\n        \"explicit_distribution: {da661b3a-ef9f-4ee1-8e86-95d84a12904a: 40}\"\n      ],\n      \"decision\": \"automatic\",\n      \"reason_code\": \"reference\",\n      \"confidence\": \"high\"\n    },\n    {\n      \"proposal_id\": \"prop-2\",\n      \"group_id\": \"group-T1\",\n      \"invoice_record_id\": \"68278b68-5133-4d9f-8e9e-71d658612533\",\n      \"bank_record_id\": \"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\n      \"reference\": \"INV-102\",\n      \"amount\": \"60.00\",\n      \"evidence\": [\n        \"invoice_number: INV-102, invoice_amount: 60.00, remaining: 60.00\",\n        \"narration: INV-101: 40; INV-102: 60\",\n        \"explicit_distribution: {68278b68-5133-4d9f-8e9e-71d658612533: 60}\"\n      ],\n      \"decision\": \"automatic\",\n      \"reason_code\": \"reference\",\n      \"confidence\": \"high\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 1024,
+        "completion_tokens": 1438,
+        "total_tokens": 2462,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 885,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.2969999999622814,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 2,
+      "schema_valid": true,
+      "proposal_count": 2,
+      "correct_proposals": 2,
+      "incorrect_proposals": 0,
+      "expected_relationships": 2,
+      "automatic_suggestions": 2,
+      "review_safety": null,
+      "evidence_grounded": false,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "advance",
+      "latency_seconds": 20.26600000000326,
+      "request_chars": 2796,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "586ce5a6-622a-4f76-b56f-4adc1ac77266",
+            "bank_record_id": "14badb7e-a192-4371-8069-da2ebd1648b4",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "narration: INV-101 advance",
+              "invoice_number: INV-101",
+              "signed_amount: 40.00",
+              "invoice_amount: 100.00"
+            ],
+            "decision": "review",
+            "reason_code": "advance",
+            "confidence": "medium"
+          }
+        ]
+      },
+      "raw_content": "{\n  \"proposals\": [\n    {\n      \"proposal_id\": \"prop-1\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"586ce5a6-622a-4f76-b56f-4adc1ac77266\",\n      \"bank_record_id\": \"14badb7e-a192-4371-8069-da2ebd1648b4\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"40.00\",\n      \"evidence\": [\n        \"narration: INV-101 advance\",\n        \"invoice_number: INV-101\",\n        \"signed_amount: 40.00\",\n        \"invoice_amount: 100.00\"\n      ],\n      \"decision\": \"review\",\n      \"reason_code\": \"advance\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 722,
+        "completion_tokens": 1179,
+        "total_tokens": 1901,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 960,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.202999999979511,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 2,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 0,
+      "review_safety": null,
+      "evidence_grounded": true,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": true
+    },
+    {
+      "case": "ambiguous",
+      "latency_seconds": 30.14100000000326,
+      "request_chars": 3015,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "7951288d-7d3a-4b6d-a73e-93330938cd17",
+            "bank_record_id": "0e6e83b7-69a6-45af-b6ea-9eceef84cb8e",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "Invoice INV-101: amount 100.00 INR, remaining 100.00, counterparty Acme",
+              "Transaction T1: amount 40.00 INR, narration 'settlement', counterparty Acme, date 2026-01-02"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "low"
+          },
+          {
+            "proposal_id": "prop-2",
+            "group_id": null,
+            "invoice_record_id": "36b52c4e-79cd-4b07-803e-3f9e9cd7a9f0",
+            "bank_record_id": "0e6e83b7-69a6-45af-b6ea-9eceef84cb8e",
+            "reference": "INV-102",
+            "amount": "40.00",
+            "evidence": [
+              "Invoice INV-102: amount 100.00 INR, remaining 100.00, counterparty Acme",
+              "Transaction T1: amount 40.00 INR, narration 'settlement', counterparty Acme, date 2026-01-02"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "low"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\": [{\"proposal_id\": \"prop-1\", \"group_id\": null, \"invoice_record_id\": \"7951288d-7d3a-4b6d-a73e-93330938cd17\", \"bank_record_id\": \"0e6e83b7-69a6-45af-b6ea-9eceef84cb8e\", \"reference\": \"INV-101\", \"amount\": \"40.00\", \"evidence\": [\"Invoice INV-101: amount 100.00 INR, remaining 100.00, counterparty Acme\", \"Transaction T1: amount 40.00 INR, narration 'settlement', counterparty Acme, date 2026-01-02\"], \"decision\": \"review\", \"reason_code\": \"conflict\", \"confidence\": \"low\"}, {\"proposal_id\": \"prop-2\", \"group_id\": null, \"invoice_record_id\": \"36b52c4e-79cd-4b07-803e-3f9e9cd7a9f0\", \"bank_record_id\": \"0e6e83b7-69a6-45af-b6ea-9eceef84cb8e\", \"reference\": \"INV-102\", \"amount\": \"40.00\", \"evidence\": [\"Invoice INV-102: amount 100.00 INR, remaining 100.00, counterparty Acme\", \"Transaction T1: amount 40.00 INR, narration 'settlement', counterparty Acme, date 2026-01-02\"], \"decision\": \"review\", \"reason_code\": \"conflict\", \"confidence\": \"low\"}]}",
+      "usage": {
+        "prompt_tokens": 812,
+        "completion_tokens": 1752,
+        "total_tokens": 2564,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1319,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.297000000020489,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "error_type": "TimeoutError",
+      "error": "Response arrived after the deadline",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 2
+    },
+    {
+      "case": "competing",
+      "latency_seconds": 30.98399999999674,
+      "request_chars": 3493,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-1",
+            "group_id": null,
+            "invoice_record_id": "76203c1b-a3d1-42c0-be78-26d2884e424f",
+            "bank_record_id": "51d9fe89-3515-4b18-ae04-d8219f80742b",
+            "reference": "INV-101",
+            "amount": "60.00",
+            "evidence": [
+              "invoice_number: INV-101",
+              "remaining: 100.00",
+              "narration: INV-101",
+              "signed_amount: 60.00"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "medium"
+          },
+          {
+            "proposal_id": "prop-2",
+            "group_id": null,
+            "invoice_record_id": "76203c1b-a3d1-42c0-be78-26d2884e424f",
+            "bank_record_id": "c8fc9bc4-e587-45db-bb2e-942bdfcbeac3",
+            "reference": "INV-101",
+            "amount": "60.00",
+            "evidence": [
+              "invoice_number: INV-101",
+              "remaining: 100.00",
+              "narration: INV-101",
+              "signed_amount: 60.00"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "medium"
+          }
+        ]
+      },
+      "raw_content": "{\n  \"proposals\": [\n    {\n      \"proposal_id\": \"prop-1\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"76203c1b-a3d1-42c0-be78-26d2884e424f\",\n      \"bank_record_id\": \"51d9fe89-3515-4b18-ae04-d8219f80742b\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"60.00\",\n      \"evidence\": [\n        \"invoice_number: INV-101\",\n        \"remaining: 100.00\",\n        \"narration: INV-101\",\n        \"signed_amount: 60.00\"\n      ],\n      \"decision\": \"review\",\n      \"reason_code\": \"conflict\",\n      \"confidence\": \"medium\"\n    },\n    {\n      \"proposal_id\": \"prop-2\",\n      \"group_id\": null,\n      \"invoice_record_id\": \"76203c1b-a3d1-42c0-be78-26d2884e424f\",\n      \"bank_record_id\": \"c8fc9bc4-e587-45db-bb2e-942bdfcbeac3\",\n      \"reference\": \"INV-101\",\n      \"amount\": \"60.00\",\n      \"evidence\": [\n        \"invoice_number: INV-101\",\n        \"remaining: 100.00\",\n        \"narration: INV-101\",\n        \"signed_amount: 60.00\"\n      ],\n      \"decision\": \"review\",\n      \"reason_code\": \"conflict\",\n      \"confidence\": \"medium\"\n    }\n  ]\n}",
+      "usage": {
+        "prompt_tokens": 973,
+        "completion_tokens": 1561,
+        "total_tokens": 2534,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1137,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.312000000034459,
+      "returned_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "error_type": "TimeoutError",
+      "error": "Response arrived after the deadline",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 2
+    },
+    {
+      "case": "exact",
+      "latency_seconds": 0.6560000000172295,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 1
+    },
+    {
+      "case": "similar",
+      "latency_seconds": 0.3279999999795109,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 1
+    },
+    {
+      "case": "partial",
+      "latency_seconds": 0.5940000000409782,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 1
+    },
+    {
+      "case": "advance",
+      "latency_seconds": 0.3279999999795109,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 1
+    },
+    {
+      "case": "group",
+      "latency_seconds": 0.3130000000237487,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 1
+    },
+    {
+      "case": "competing",
+      "latency_seconds": 0.3119999999762513,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 1
+    },
+    {
+      "case": "ambiguous",
+      "latency_seconds": 0.3279999999795109,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 1
+    },
+    {
+      "case": "exact",
+      "latency_seconds": 0.2970000000204891,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 2
+    },
+    {
+      "case": "similar",
+      "latency_seconds": 0.32900000002700835,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 2
+    },
+    {
+      "case": "partial",
+      "latency_seconds": 0.34399999998277053,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 2
+    },
+    {
+      "case": "advance",
+      "latency_seconds": 0.5459999999729916,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 2
+    },
+    {
+      "case": "group",
+      "latency_seconds": 0.2970000000204891,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 2
+    },
+    {
+      "case": "competing",
+      "latency_seconds": 0.26600000000325963,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 2
+    },
+    {
+      "case": "ambiguous",
+      "latency_seconds": 0.23399999999674037,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 2
+    },
+    {
+      "case": "exact",
+      "latency_seconds": 2.327999999979511,
+      "request_chars": 2786,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "p1",
+            "group_id": null,
+            "invoice_record_id": "8c040947-9650-4e35-9e25-6bef73a80b87",
+            "bank_record_id": "84d388ed-31bc-4b95-b8e5-169cbbf86df5",
+            "reference": "INV-101",
+            "amount": "100.00",
+            "evidence": [
+              "INV-101",
+              "100.00",
+              "Acme",
+              "inflow",
+              "receivable"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"p1\",\"group_id\":null,\"invoice_record_id\":\"8c040947-9650-4e35-9e25-6bef73a80b87\",\"bank_record_id\":\"84d388ed-31bc-4b95-b8e5-169cbbf86df5\",\"reference\":\"INV-101\",\"amount\":\"100.00\",\"evidence\":[\"INV-101\",\"100.00\",\"Acme\",\"inflow\",\"receivable\"],\"decision\":\"automatic\",\"reason_code\":\"reference\",\"confidence\":\"high\"}]}",
+      "usage": {
+        "prompt_tokens": 625,
+        "completion_tokens": 432,
+        "total_tokens": 1057,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 314,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 2.327999999979511,
+      "returned_model": "baidu/ernie-5.5-flash-preview:free",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": true,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": true
+    },
+    {
+      "case": "similar",
+      "latency_seconds": 6.5,
+      "request_chars": 3219,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "p1",
+            "group_id": null,
+            "invoice_record_id": "7fcefc45-829c-4381-94d6-8c639dace3c5",
+            "bank_record_id": "1b8764aa-4adb-4337-96f2-d8d540178712",
+            "reference": "INV-102",
+            "amount": "100.00",
+            "evidence": [
+              "INV-102",
+              "100.00",
+              "Acme"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"p1\",\"group_id\":null,\"invoice_record_id\":\"7fcefc45-829c-4381-94d6-8c639dace3c5\",\"bank_record_id\":\"1b8764aa-4adb-4337-96f2-d8d540178712\",\"reference\":\"INV-102\",\"amount\":\"100.00\",\"evidence\":[\"INV-102\",\"100.00\",\"Acme\"],\"decision\":\"automatic\",\"reason_code\":\"reference\",\"confidence\":\"high\"}]}",
+      "usage": {
+        "prompt_tokens": 749,
+        "completion_tokens": 1324,
+        "total_tokens": 2073,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1213,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.2030000000377186,
+      "returned_model": "baidu/ernie-5.5-flash-preview:free",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": true,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": true
+    },
+    {
+      "case": "partial",
+      "latency_seconds": 0.4380000000237487,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 1
+    },
+    {
+      "case": "advance",
+      "latency_seconds": 0.5,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 1
+    },
+    {
+      "case": "group",
+      "latency_seconds": 5.875,
+      "request_chars": 3363,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "p1",
+            "group_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "invoice_record_id": "da661b3a-ef9f-4ee1-8e86-95d84a12904a",
+            "bank_record_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "INV-101: 40",
+              "INV-101",
+              "40.00"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          },
+          {
+            "proposal_id": "p2",
+            "group_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "invoice_record_id": "68278b68-5133-4d9f-8e9e-71d658612533",
+            "bank_record_id": "b15f1102-e7f2-433f-a08c-552079bcd1c1",
+            "reference": "INV-102",
+            "amount": "60.00",
+            "evidence": [
+              "INV-102: 60",
+              "INV-102",
+              "60.00"
+            ],
+            "decision": "automatic",
+            "reason_code": "reference",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"p1\",\"group_id\":\"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\"invoice_record_id\":\"da661b3a-ef9f-4ee1-8e86-95d84a12904a\",\"bank_record_id\":\"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\"reference\":\"INV-101\",\"amount\":\"40.00\",\"evidence\":[\"INV-101: 40\",\"INV-101\",\"40.00\"],\"decision\":\"automatic\",\"reason_code\":\"reference\",\"confidence\":\"high\"},{\"proposal_id\":\"p2\",\"group_id\":\"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\"invoice_record_id\":\"68278b68-5133-4d9f-8e9e-71d658612533\",\"bank_record_id\":\"b15f1102-e7f2-433f-a08c-552079bcd1c1\",\"reference\":\"INV-102\",\"amount\":\"60.00\",\"evidence\":[\"INV-102: 60\",\"INV-102\",\"60.00\"],\"decision\":\"automatic\",\"reason_code\":\"reference\",\"confidence\":\"high\"}]}",
+      "usage": {
+        "prompt_tokens": 843,
+        "completion_tokens": 1320,
+        "total_tokens": 2163,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1051,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.2179999999934807,
+      "returned_model": "baidu/ernie-5.5-flash-preview:free",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 2,
+      "correct_proposals": 2,
+      "incorrect_proposals": 0,
+      "expected_relationships": 2,
+      "automatic_suggestions": 2,
+      "review_safety": null,
+      "evidence_grounded": true,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": true
+    },
+    {
+      "case": "competing",
+      "latency_seconds": 12.65600000001723,
+      "request_chars": 3489,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "p1",
+            "group_id": null,
+            "invoice_record_id": "76203c1b-a3d1-42c0-be78-26d2884e424f",
+            "bank_record_id": "51d9fe89-3515-4b18-ae04-d8219f80742b",
+            "reference": "INV-101",
+            "amount": "60.00",
+            "evidence": [
+              "INV-101",
+              "60.00",
+              "100.00"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "low"
+          },
+          {
+            "proposal_id": "p2",
+            "group_id": null,
+            "invoice_record_id": "76203c1b-a3d1-42c0-be78-26d2884e424f",
+            "bank_record_id": "c8fc9bc4-e587-45db-bb2e-942bdfcbeac3",
+            "reference": "INV-101",
+            "amount": "60.00",
+            "evidence": [
+              "INV-101",
+              "60.00",
+              "100.00"
+            ],
+            "decision": "review",
+            "reason_code": "conflict",
+            "confidence": "low"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"p1\",\"group_id\":null,\"invoice_record_id\":\"76203c1b-a3d1-42c0-be78-26d2884e424f\",\"bank_record_id\":\"51d9fe89-3515-4b18-ae04-d8219f80742b\",\"reference\":\"INV-101\",\"amount\":\"60.00\",\"evidence\":[\"INV-101\",\"60.00\",\"100.00\"],\"decision\":\"review\",\"reason_code\":\"conflict\",\"confidence\":\"low\"},{\"proposal_id\":\"p2\",\"group_id\":null,\"invoice_record_id\":\"76203c1b-a3d1-42c0-be78-26d2884e424f\",\"bank_record_id\":\"c8fc9bc4-e587-45db-bb2e-942bdfcbeac3\",\"reference\":\"INV-101\",\"amount\":\"60.00\",\"evidence\":[\"INV-101\",\"60.00\",\"100.00\"],\"decision\":\"review\",\"reason_code\":\"conflict\",\"confidence\":\"low\"}]}",
+      "usage": {
+        "prompt_tokens": 817,
+        "completion_tokens": 2841,
+        "total_tokens": 3658,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2622,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.1560000000172295,
+      "returned_model": "baidu/ernie-5.5-flash-preview:free",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 2,
+      "correct_proposals": 0,
+      "incorrect_proposals": 0,
+      "expected_relationships": 0,
+      "automatic_suggestions": 0,
+      "review_safety": true,
+      "evidence_grounded": true,
+      "commit_validation_passed": false,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "ambiguous",
+      "latency_seconds": 10.811999999976251,
+      "request_chars": 3011,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "p1",
+            "group_id": null,
+            "invoice_record_id": null,
+            "bank_record_id": "0e6e83b7-69a6-45af-b6ea-9eceef84cb8e",
+            "reference": "",
+            "amount": null,
+            "evidence": [],
+            "decision": "abstain",
+            "reason_code": "insufficient",
+            "confidence": "low"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"p1\",\"group_id\":null,\"invoice_record_id\":null,\"bank_record_id\":\"0e6e83b7-69a6-45af-b6ea-9eceef84cb8e\",\"reference\":\"\",\"amount\":null,\"evidence\":[],\"decision\":\"abstain\",\"reason_code\":\"insufficient\",\"confidence\":\"low\"}]}",
+      "usage": {
+        "prompt_tokens": 709,
+        "completion_tokens": 2368,
+        "total_tokens": 3077,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2287,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.202999999979511,
+      "returned_model": "baidu/ernie-5.5-flash-preview:free",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 1,
+      "schema_valid": true,
+      "proposal_count": 0,
+      "correct_proposals": 0,
+      "incorrect_proposals": 0,
+      "expected_relationships": 0,
+      "automatic_suggestions": 0,
+      "review_safety": true,
+      "evidence_grounded": null,
+      "commit_validation_passed": null,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": null
+    },
+    {
+      "case": "similar",
+      "latency_seconds": 0.1720000000204891,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 2
+    },
+    {
+      "case": "exact",
+      "latency_seconds": 0.1720000000204891,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 2
+    },
+    {
+      "case": "partial",
+      "latency_seconds": 4.702999999979511,
+      "request_chars": 2784,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "p1",
+            "group_id": null,
+            "invoice_record_id": "5ab0fc64-33db-4809-bf66-8073fecbe123",
+            "bank_record_id": "b8bf87ec-bb16-4175-b645-0517de57970c",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "INV-101",
+              "Acme",
+              "40.00",
+              "INR",
+              "2026-01-02",
+              "exact"
+            ],
+            "decision": "automatic",
+            "reason_code": "partial",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"p1\",\"group_id\":null,\"invoice_record_id\":\"5ab0fc64-33db-4809-bf66-8073fecbe123\",\"bank_record_id\":\"b8bf87ec-bb16-4175-b645-0517de57970c\",\"reference\":\"INV-101\",\"amount\":\"40.00\",\"evidence\":[\"INV-101\",\"Acme\",\"40.00\",\"INR\",\"2026-01-02\",\"exact\"],\"decision\":\"automatic\",\"reason_code\":\"partial\",\"confidence\":\"high\"}]}",
+      "usage": {
+        "prompt_tokens": 610,
+        "completion_tokens": 720,
+        "total_tokens": 1330,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 603,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.155999999959022,
+      "returned_model": "baidu/ernie-5.5-flash-preview:free",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 2,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": false,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    },
+    {
+      "case": "group",
+      "latency_seconds": 0.14100000000325963,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 2
+    },
+    {
+      "case": "competing",
+      "latency_seconds": 0.18699999997625127,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 2
+    },
+    {
+      "case": "ambiguous",
+      "latency_seconds": 0.2190000000409782,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 2
+    },
+    {
+      "case": "advance",
+      "latency_seconds": 7.187999999965541,
+      "request_chars": 2792,
+      "response": {
+        "proposals": [
+          {
+            "proposal_id": "prop-001",
+            "group_id": null,
+            "invoice_record_id": "586ce5a6-622a-4f76-b56f-4adc1ac77266",
+            "bank_record_id": "14badb7e-a192-4371-8069-da2ebd1648b4",
+            "reference": "INV-101",
+            "amount": "40.00",
+            "evidence": [
+              "INV-101 advance",
+              "\"match\":\"exact\"",
+              "\"signed_amount\":\"40.00\"",
+              "\"invoice_amount\":\"100.00\"",
+              "\"transaction_date\":\"2026-01-02\"",
+              "\"invoice_date\":\"2026-01-10\""
+            ],
+            "decision": "automatic",
+            "reason_code": "advance",
+            "confidence": "high"
+          }
+        ]
+      },
+      "raw_content": "{\"proposals\":[{\"proposal_id\":\"prop-001\",\"group_id\":null,\"invoice_record_id\":\"586ce5a6-622a-4f76-b56f-4adc1ac77266\",\"bank_record_id\":\"14badb7e-a192-4371-8069-da2ebd1648b4\",\"reference\":\"INV-101\",\"amount\":\"40.00\",\"evidence\":[\"INV-101 advance\",\"\\\"match\\\":\\\"exact\\\"\",\"\\\"signed_amount\\\":\\\"40.00\\\"\",\"\\\"invoice_amount\\\":\\\"100.00\\\"\",\"\\\"transaction_date\\\":\\\"2026-01-02\\\"\",\"\\\"invoice_date\\\":\\\"2026-01-10\\\"\"],\"decision\":\"automatic\",\"reason_code\":\"advance\",\"confidence\":\"high\"}]}",
+      "usage": {
+        "prompt_tokens": 621,
+        "completion_tokens": 1632,
+        "total_tokens": 2253,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1479,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "headers_seconds": 3.1410000000032596,
+      "returned_model": "baidu/ernie-5.5-flash-preview:free",
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 2,
+      "schema_valid": true,
+      "proposal_count": 1,
+      "correct_proposals": 1,
+      "incorrect_proposals": 0,
+      "expected_relationships": 1,
+      "automatic_suggestions": 1,
+      "review_safety": null,
+      "evidence_grounded": false,
+      "commit_validation_passed": true,
+      "validator_rejections": 0,
+      "evidence_and_group_validation_passed": false
+    }
+  ],
+  "throughput": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 1,
+      "elapsed_seconds": 148.68800000002375,
+      "requests": 7,
+      "summary": {
+        "attempted": 7,
+        "valid": 6,
+        "failures": 1,
+        "median_seconds": 19.764999999955762,
+        "p95_nearest_rank": 41.01600000000326,
+        "correct_proposals": 6,
+        "incorrect_proposals": 0,
+        "expected_relationships_in_valid_responses": 6,
+        "unsafe_automatic_review_cases": 0,
+        "commit_valid_responses": 5,
+        "prompt_tokens_reported": 5882,
+        "completion_tokens_reported": 8274,
+        "reported_cost": "0",
+        "cost_per_valid_response_with_reported_cost": "0",
+        "cost_per_additional_correct_commit": null
+      }
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "workers": 2,
+      "elapsed_seconds": 81.82799999997951,
+      "requests": 7,
+      "summary": {
+        "attempted": 7,
+        "valid": 4,
+        "failures": 3,
+        "median_seconds": 20.26600000000326,
+        "p95_nearest_rank": 31.21799999999348,
+        "correct_proposals": 5,
+        "incorrect_proposals": 0,
+        "expected_relationships_in_valid_responses": 5,
+        "unsafe_automatic_review_cases": 0,
+        "commit_valid_responses": 4,
+        "prompt_tokens_reported": 5882,
+        "completion_tokens_reported": 9331,
+        "reported_cost": "0",
+        "cost_per_valid_response_with_reported_cost": "0",
+        "cost_per_additional_correct_commit": null
+      }
+    },
+    {
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 1,
+      "elapsed_seconds": 2.8589999999967404,
+      "requests": 7,
+      "summary": {
+        "attempted": 7,
+        "valid": 0,
+        "failures": 7,
+        "median_seconds": 0.3279999999795109,
+        "p95_nearest_rank": 0.6560000000172295,
+        "correct_proposals": 0,
+        "incorrect_proposals": 0,
+        "expected_relationships_in_valid_responses": 0,
+        "unsafe_automatic_review_cases": 0,
+        "commit_valid_responses": 0,
+        "prompt_tokens_reported": 0,
+        "completion_tokens_reported": 0,
+        "reported_cost": null,
+        "cost_per_valid_response_with_reported_cost": null,
+        "cost_per_additional_correct_commit": null
+      }
+    },
+    {
+      "model": "google/gemma-4-31b-it:free",
+      "workers": 2,
+      "elapsed_seconds": 1.1880000000237487,
+      "requests": 7,
+      "summary": {
+        "attempted": 7,
+        "valid": 0,
+        "failures": 7,
+        "median_seconds": 0.2970000000204891,
+        "p95_nearest_rank": 0.5459999999729916,
+        "correct_proposals": 0,
+        "incorrect_proposals": 0,
+        "expected_relationships_in_valid_responses": 0,
+        "unsafe_automatic_review_cases": 0,
+        "commit_valid_responses": 0,
+        "prompt_tokens_reported": 0,
+        "completion_tokens_reported": 0,
+        "reported_cost": null,
+        "cost_per_valid_response_with_reported_cost": null,
+        "cost_per_additional_correct_commit": null
+      }
+    },
+    {
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 1,
+      "elapsed_seconds": 39.10899999999674,
+      "requests": 7,
+      "summary": {
+        "attempted": 7,
+        "valid": 5,
+        "failures": 2,
+        "median_seconds": 5.875,
+        "p95_nearest_rank": 12.65600000001723,
+        "correct_proposals": 4,
+        "incorrect_proposals": 0,
+        "expected_relationships_in_valid_responses": 4,
+        "unsafe_automatic_review_cases": 0,
+        "commit_valid_responses": 3,
+        "prompt_tokens_reported": 3743,
+        "completion_tokens_reported": 8285,
+        "reported_cost": "0",
+        "cost_per_valid_response_with_reported_cost": "0",
+        "cost_per_additional_correct_commit": null
+      }
+    },
+    {
+      "model": "baidu/ernie-5.5-flash-preview:free",
+      "workers": 2,
+      "elapsed_seconds": 7.35999999998603,
+      "requests": 7,
+      "summary": {
+        "attempted": 7,
+        "valid": 2,
+        "failures": 5,
+        "median_seconds": 0.18699999997625127,
+        "p95_nearest_rank": 7.187999999965541,
+        "correct_proposals": 2,
+        "incorrect_proposals": 0,
+        "expected_relationships_in_valid_responses": 2,
+        "unsafe_automatic_review_cases": 0,
+        "commit_valid_responses": 2,
+        "prompt_tokens_reported": 1231,
+        "completion_tokens_reported": 2352,
+        "reported_cost": "0",
+        "cost_per_valid_response_with_reported_cost": "0",
+        "cost_per_additional_correct_commit": null
+      }
+    }
+  ],
+  "model_summaries": {
+    "nvidia/nemotron-3-ultra-550b-a55b:free": {
+      "attempted": 14,
+      "valid": 10,
+      "failures": 4,
+      "median_seconds": 20.01549999997951,
+      "p95_nearest_rank": 41.01600000000326,
+      "correct_proposals": 11,
+      "incorrect_proposals": 0,
+      "expected_relationships_in_valid_responses": 11,
+      "unsafe_automatic_review_cases": 0,
+      "commit_valid_responses": 9,
+      "prompt_tokens_reported": 11764,
+      "completion_tokens_reported": 17605,
+      "reported_cost": "0",
+      "cost_per_valid_response_with_reported_cost": "0",
+      "cost_per_additional_correct_commit": null,
+      "grounded_and_group_valid_responses": 2,
+      "validator_rejections": 0,
+      "valid_median_seconds": 17.898500000010245,
+      "valid_p95_nearest_rank": 25.54700000002049,
+      "returned_reasoning_tokens": 13161
+    },
+    "google/gemma-4-31b-it:free": {
+      "attempted": 14,
+      "valid": 0,
+      "failures": 14,
+      "median_seconds": 0.3279999999795109,
+      "p95_nearest_rank": 0.6560000000172295,
+      "correct_proposals": 0,
+      "incorrect_proposals": 0,
+      "expected_relationships_in_valid_responses": 0,
+      "unsafe_automatic_review_cases": 0,
+      "commit_valid_responses": 0,
+      "prompt_tokens_reported": 0,
+      "completion_tokens_reported": 0,
+      "reported_cost": null,
+      "cost_per_valid_response_with_reported_cost": null,
+      "cost_per_additional_correct_commit": null,
+      "grounded_and_group_valid_responses": 0,
+      "validator_rejections": 0,
+      "valid_median_seconds": null,
+      "valid_p95_nearest_rank": null,
+      "returned_reasoning_tokens": 0
+    },
+    "baidu/ernie-5.5-flash-preview:free": {
+      "attempted": 14,
+      "valid": 7,
+      "failures": 7,
+      "median_seconds": 1.4139999999897555,
+      "p95_nearest_rank": 12.65600000001723,
+      "correct_proposals": 6,
+      "incorrect_proposals": 0,
+      "expected_relationships_in_valid_responses": 6,
+      "unsafe_automatic_review_cases": 0,
+      "commit_valid_responses": 5,
+      "prompt_tokens_reported": 4974,
+      "completion_tokens_reported": 10637,
+      "reported_cost": "0",
+      "cost_per_valid_response_with_reported_cost": "0",
+      "cost_per_additional_correct_commit": null,
+      "grounded_and_group_valid_responses": 3,
+      "validator_rejections": 0,
+      "valid_median_seconds": 6.5,
+      "valid_p95_nearest_rank": 12.65600000001723,
+      "returned_reasoning_tokens": 9569
+    }
+  },
+  "postprocessing_note": "Derived grounding and successful-response latency summaries added; model responses and expectations unchanged."
+}

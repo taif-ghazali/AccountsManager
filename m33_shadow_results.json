@@ -1,0 +1,5333 @@
+{
+  "metrics": {
+    "routes": {
+      "targeted AI": 26,
+      "deterministic": 203,
+      "joint review": 451,
+      "blocked": 20
+    },
+    "proposed_pairs": 215,
+    "exact": 215,
+    "wrong_amounts": 0,
+    "false_positives": 0,
+    "false_negatives": 515
+  },
+  "distributions": {
+    "TXN-0291": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    "TXN-0292": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0293": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0294": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0295": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0645",
+          "target": "INV-0165",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0296": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0641",
+          "target": "INV-0167",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0650",
+          "target": "INV-0167",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0649",
+          "target": "INV-0166",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0297": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0642",
+          "target": "INV-0170",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0646",
+          "target": "INV-0171",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0298": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "deterministic",
+      "reason": null
+    },
+    "TXN-0299": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0641",
+          "target": "INV-0177",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0650",
+          "target": "INV-0177",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0649",
+          "target": "INV-0176",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0300": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0642",
+          "target": "INV-0180",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0649",
+          "target": "INV-0180",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0301": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0649",
+          "target": "INV-0181",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0649",
+          "target": "INV-0182",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0649",
+          "target": "INV-0183",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0302": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0303": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0641",
+          "target": "INV-0187",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0650",
+          "target": "INV-0187",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0649",
+          "target": "INV-0187",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0649",
+          "target": "INV-0188",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0649",
+          "target": "INV-0189",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0304": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0332",
+          "target": "INV-0191",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0334",
+          "target": "INV-0192",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0642",
+          "target": "INV-0190",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0305": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0337",
+          "target": "INV-0193",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0341",
+          "target": "INV-0194",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0343",
+          "target": "INV-0195",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0345",
+          "target": "INV-0195",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0344",
+          "target": "INV-0195",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0306": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0346",
+          "target": "INV-0196",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0347",
+          "target": "INV-0196",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0348",
+          "target": "INV-0196",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0350",
+          "target": "INV-0197",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0349",
+          "target": "INV-0197",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0351",
+          "target": "INV-0197",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0353",
+          "target": "INV-0198",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0352",
+          "target": "INV-0198",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0641",
+          "target": "INV-0197",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0649",
+          "target": "INV-0196",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0647",
+          "target": "INV-0196",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0307": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0355",
+          "target": "INV-0199",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0357",
+          "target": "INV-0199",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0358",
+          "target": "INV-0200",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0360",
+          "target": "INV-0200",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0363",
+          "target": "INV-0201",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0308": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0366",
+          "target": "INV-0202",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0365",
+          "target": "INV-0202",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0367",
+          "target": "INV-0203",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0368",
+          "target": "INV-0203",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0369",
+          "target": "INV-0203",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0370",
+          "target": "INV-0204",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0372",
+          "target": "INV-0204",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0309": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0310": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0311": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0312": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0400",
+          "target": "INV-0214",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0401",
+          "target": "INV-0214",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0402",
+          "target": "INV-0214",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0404",
+          "target": "INV-0215",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0408",
+          "target": "INV-0216",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0406",
+          "target": "INV-0216",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0407",
+          "target": "INV-0216",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0651",
+          "target": "INV-0216",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0313": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0314": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0315": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0429",
+          "target": "INV-0223",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0431",
+          "target": "INV-0224",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0432",
+          "target": "INV-0224",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0430",
+          "target": "INV-0224",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0435",
+          "target": "INV-0225",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0434",
+          "target": "INV-0225",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0316": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0437",
+          "target": "INV-0226",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0438",
+          "target": "INV-0226",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0436",
+          "target": "INV-0226",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0440",
+          "target": "INV-0227",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0439",
+          "target": "INV-0227",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0441",
+          "target": "INV-0227",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0442",
+          "target": "INV-0228",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0444",
+          "target": "INV-0228",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0443",
+          "target": "INV-0228",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0643",
+          "target": "INV-0228",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0641",
+          "target": "INV-0227",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0653",
+          "target": "INV-0228",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0317": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0318": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "deterministic",
+      "reason": null
+    },
+    "TXN-0319": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "targeted AI",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0320": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0653",
+          "target": "INV-0238",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0653",
+          "target": "INV-0240",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0321": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0653",
+          "target": "INV-0241",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0653",
+          "target": "INV-0242",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0653",
+          "target": "INV-0243",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0322": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0323": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    "TXN-0324": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0646",
+          "target": "INV-0251",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0325": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "deterministic",
+      "reason": null
+    },
+    "TXN-0326": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision",
+      "competing_edges": [
+        {
+          "source": "TXN-0650",
+          "target": "INV-0257",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        },
+        {
+          "source": "TXN-0653",
+          "target": "INV-0258",
+          "type": "reference_candidate",
+          "reason": "Weak reference candidate requires boundary review"
+        }
+      ]
+    },
+    "TXN-0327": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "deterministic",
+      "reason": null
+    },
+    "TXN-0328": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "deterministic",
+      "reason": null
+    },
+    "TXN-0329": {
+      "cohort": "shortlist",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "deterministic",
+      "reason": null
+    },
+    "TXN-0330": {
+      "cohort": "one_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Outside configured date window"
+    },
+    "TXN-0331": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0332": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0333": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0334": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0335": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0336": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0337": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0338": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0339": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0340": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0341": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0342": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0343": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0344": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0345": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0346": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0347": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0348": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0349": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0350": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0351": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0352": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0353": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0354": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0355": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0356": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0357": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0358": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0359": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0360": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0361": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0362": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0363": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0364": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0365": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0366": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0367": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0368": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0369": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0370": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0371": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0372": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0373": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0374": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0375": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0376": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0377": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0378": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0379": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0380": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0381": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0382": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0383": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0384": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0385": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0386": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0387": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0388": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0389": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0390": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0391": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0392": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0393": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0394": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0395": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0396": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0397": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0398": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0399": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0400": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0401": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0402": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0403": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0404": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0405": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0406": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0407": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0408": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0409": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0410": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0411": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0412": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0413": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0414": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0415": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0416": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0417": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0418": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0419": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0420": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0421": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0422": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0423": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0424": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0425": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0426": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0427": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0428": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0429": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0430": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0431": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0432": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0433": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0434": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0435": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0436": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0437": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0438": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0439": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0440": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0441": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0442": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0443": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0444": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0445": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0446": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "passed",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0447": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0448": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    "TXN-0449": {
+      "cohort": "many_to_many",
+      "parse": "Complete itemized advice",
+      "individual_preflight": "Outside configured date window",
+      "route": "joint review",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    "TXN-0450": {
+      "cohort": "many_to_many",
+      "parse": "Advice and explicit references name different invoice sets",
+      "individual_preflight": null,
+      "route": "joint review",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    }
+  },
+  "misses": [
+    {
+      "transaction": "TXN-0012",
+      "invoice": "INV-0012",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0013",
+      "invoice": "INV-0013",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0014",
+      "invoice": "INV-0014",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0015",
+      "invoice": "INV-0015",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0016",
+      "invoice": "INV-0016",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0017",
+      "invoice": "INV-0017",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0019",
+      "invoice": "INV-0019",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0020",
+      "invoice": "INV-0020",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0024",
+      "invoice": "INV-0024",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0025",
+      "invoice": "INV-0025",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0026",
+      "invoice": "INV-0026",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0027",
+      "invoice": "INV-0027",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0028",
+      "invoice": "INV-0028",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0029",
+      "invoice": "INV-0029",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0035",
+      "invoice": "INV-0035",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0036",
+      "invoice": "INV-0036",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0038",
+      "invoice": "INV-0038",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0040",
+      "invoice": "INV-0040",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0041",
+      "invoice": "INV-0041",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0042",
+      "invoice": "INV-0042",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0043",
+      "invoice": "INV-0043",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0044",
+      "invoice": "INV-0044",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0045",
+      "invoice": "INV-0045",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0046",
+      "invoice": "INV-0046",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0047",
+      "invoice": "INV-0047",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0048",
+      "invoice": "INV-0048",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0049",
+      "invoice": "INV-0049",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0050",
+      "invoice": "INV-0050",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0051",
+      "invoice": "INV-0051",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0052",
+      "invoice": "INV-0052",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0053",
+      "invoice": "INV-0053",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0054",
+      "invoice": "INV-0054",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0055",
+      "invoice": "INV-0055",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0056",
+      "invoice": "INV-0056",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0057",
+      "invoice": "INV-0057",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0059",
+      "invoice": "INV-0059",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0065",
+      "invoice": "INV-0065",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0066",
+      "invoice": "INV-0066",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0068",
+      "invoice": "INV-0068",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0070",
+      "invoice": "INV-0070",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0071",
+      "invoice": "INV-0071",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0074",
+      "invoice": "INV-0074",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0075",
+      "invoice": "INV-0075",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0076",
+      "invoice": "INV-0076",
+      "reason": "Counterparty missing or differs; confirm identity; Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0078",
+      "invoice": "INV-0078",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0093",
+      "invoice": "INV-0085",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0094",
+      "invoice": "INV-0085",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0095",
+      "invoice": "INV-0085",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0096",
+      "invoice": "INV-0086",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0097",
+      "invoice": "INV-0086",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0098",
+      "invoice": "INV-0086",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0123",
+      "invoice": "INV-0095",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0124",
+      "invoice": "INV-0095",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0125",
+      "invoice": "INV-0095",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0126",
+      "invoice": "INV-0096",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0127",
+      "invoice": "INV-0096",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0128",
+      "invoice": "INV-0096",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0132",
+      "invoice": "INV-0098",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0133",
+      "invoice": "INV-0098",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0134",
+      "invoice": "INV-0098",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0138",
+      "invoice": "INV-0100",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0139",
+      "invoice": "INV-0100",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0140",
+      "invoice": "INV-0100",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0147",
+      "invoice": "INV-0103",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0148",
+      "invoice": "INV-0103",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0149",
+      "invoice": "INV-0103",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0150",
+      "invoice": "INV-0104",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0151",
+      "invoice": "INV-0104",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0152",
+      "invoice": "INV-0104",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0153",
+      "invoice": "INV-0105",
+      "reason": "Counterparty missing or differs; confirm identity; Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0154",
+      "invoice": "INV-0105",
+      "reason": "Counterparty missing or differs; confirm identity; Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0155",
+      "invoice": "INV-0105",
+      "reason": "Counterparty missing or differs; confirm identity; Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0156",
+      "invoice": "INV-0106",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0157",
+      "invoice": "INV-0106",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0158",
+      "invoice": "INV-0106",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0159",
+      "invoice": "INV-0107",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0160",
+      "invoice": "INV-0107",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0161",
+      "invoice": "INV-0107",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0168",
+      "invoice": "INV-0110",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0169",
+      "invoice": "INV-0110",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0170",
+      "invoice": "INV-0110",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0171",
+      "invoice": "INV-0111",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0172",
+      "invoice": "INV-0111",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0173",
+      "invoice": "INV-0111",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0186",
+      "invoice": "INV-0116",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0187",
+      "invoice": "INV-0116",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0188",
+      "invoice": "INV-0116",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0189",
+      "invoice": "INV-0117",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0190",
+      "invoice": "INV-0117",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0191",
+      "invoice": "INV-0117",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0198",
+      "invoice": "INV-0120",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0199",
+      "invoice": "INV-0120",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0200",
+      "invoice": "INV-0120",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0201",
+      "invoice": "INV-0121",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0202",
+      "invoice": "INV-0121",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0203",
+      "invoice": "INV-0121",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0204",
+      "invoice": "INV-0122",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0205",
+      "invoice": "INV-0122",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0206",
+      "invoice": "INV-0122",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0207",
+      "invoice": "INV-0123",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0208",
+      "invoice": "INV-0123",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0209",
+      "invoice": "INV-0123",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0210",
+      "invoice": "INV-0124",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0211",
+      "invoice": "INV-0124",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0212",
+      "invoice": "INV-0124",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0213",
+      "invoice": "INV-0125",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0214",
+      "invoice": "INV-0125",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0215",
+      "invoice": "INV-0125",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0216",
+      "invoice": "INV-0126",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0217",
+      "invoice": "INV-0126",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0218",
+      "invoice": "INV-0126",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0219",
+      "invoice": "INV-0127",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0220",
+      "invoice": "INV-0127",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0221",
+      "invoice": "INV-0127",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0222",
+      "invoice": "INV-0128",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0223",
+      "invoice": "INV-0128",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0224",
+      "invoice": "INV-0128",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0225",
+      "invoice": "INV-0129",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0226",
+      "invoice": "INV-0129",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0227",
+      "invoice": "INV-0129",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0231",
+      "invoice": "INV-0131",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0232",
+      "invoice": "INV-0131",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0233",
+      "invoice": "INV-0131",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0246",
+      "invoice": "INV-0136",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0247",
+      "invoice": "INV-0136",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0248",
+      "invoice": "INV-0136",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0249",
+      "invoice": "INV-0137",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0250",
+      "invoice": "INV-0137",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0251",
+      "invoice": "INV-0137",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0273",
+      "invoice": "INV-0145",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0274",
+      "invoice": "INV-0145",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0275",
+      "invoice": "INV-0145",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0276",
+      "invoice": "INV-0146",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0277",
+      "invoice": "INV-0146",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0278",
+      "invoice": "INV-0146",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0279",
+      "invoice": "INV-0147",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0280",
+      "invoice": "INV-0147",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0281",
+      "invoice": "INV-0147",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0282",
+      "invoice": "INV-0148",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0283",
+      "invoice": "INV-0148",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0284",
+      "invoice": "INV-0148",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0288",
+      "invoice": "INV-0150",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0289",
+      "invoice": "INV-0150",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0290",
+      "invoice": "INV-0150",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0291",
+      "invoice": "INV-0151",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0291",
+      "invoice": "INV-0152",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0291",
+      "invoice": "INV-0153",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0292",
+      "invoice": "INV-0154",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0292",
+      "invoice": "INV-0155",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0292",
+      "invoice": "INV-0156",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0293",
+      "invoice": "INV-0157",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0293",
+      "invoice": "INV-0158",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0293",
+      "invoice": "INV-0159",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0294",
+      "invoice": "INV-0160",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0294",
+      "invoice": "INV-0161",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0294",
+      "invoice": "INV-0162",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0295",
+      "invoice": "INV-0163",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0295",
+      "invoice": "INV-0164",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0295",
+      "invoice": "INV-0165",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0296",
+      "invoice": "INV-0166",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0296",
+      "invoice": "INV-0167",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0296",
+      "invoice": "INV-0168",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0297",
+      "invoice": "INV-0169",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0297",
+      "invoice": "INV-0170",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0297",
+      "invoice": "INV-0171",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0299",
+      "invoice": "INV-0175",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0299",
+      "invoice": "INV-0176",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0299",
+      "invoice": "INV-0177",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0300",
+      "invoice": "INV-0178",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0300",
+      "invoice": "INV-0179",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0300",
+      "invoice": "INV-0180",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0301",
+      "invoice": "INV-0181",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0301",
+      "invoice": "INV-0182",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0301",
+      "invoice": "INV-0183",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0302",
+      "invoice": "INV-0184",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0302",
+      "invoice": "INV-0185",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0302",
+      "invoice": "INV-0186",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0303",
+      "invoice": "INV-0187",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0303",
+      "invoice": "INV-0188",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0303",
+      "invoice": "INV-0189",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0304",
+      "invoice": "INV-0190",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0304",
+      "invoice": "INV-0191",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0304",
+      "invoice": "INV-0192",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0305",
+      "invoice": "INV-0193",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0305",
+      "invoice": "INV-0194",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0305",
+      "invoice": "INV-0195",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0306",
+      "invoice": "INV-0196",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0306",
+      "invoice": "INV-0197",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0306",
+      "invoice": "INV-0198",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0307",
+      "invoice": "INV-0199",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0307",
+      "invoice": "INV-0200",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0307",
+      "invoice": "INV-0201",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0308",
+      "invoice": "INV-0202",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0308",
+      "invoice": "INV-0203",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0308",
+      "invoice": "INV-0204",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0309",
+      "invoice": "INV-0205",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0309",
+      "invoice": "INV-0206",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0309",
+      "invoice": "INV-0207",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0310",
+      "invoice": "INV-0208",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0310",
+      "invoice": "INV-0209",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0310",
+      "invoice": "INV-0210",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0311",
+      "invoice": "INV-0211",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0311",
+      "invoice": "INV-0212",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0311",
+      "invoice": "INV-0213",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0312",
+      "invoice": "INV-0214",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0312",
+      "invoice": "INV-0215",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0312",
+      "invoice": "INV-0216",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0313",
+      "invoice": "INV-0217",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0313",
+      "invoice": "INV-0218",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0313",
+      "invoice": "INV-0219",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0314",
+      "invoice": "INV-0220",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0314",
+      "invoice": "INV-0221",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0314",
+      "invoice": "INV-0222",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0315",
+      "invoice": "INV-0223",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0315",
+      "invoice": "INV-0224",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0315",
+      "invoice": "INV-0225",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0316",
+      "invoice": "INV-0226",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0316",
+      "invoice": "INV-0227",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0316",
+      "invoice": "INV-0228",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0317",
+      "invoice": "INV-0229",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0317",
+      "invoice": "INV-0230",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0317",
+      "invoice": "INV-0231",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0319",
+      "invoice": "INV-0235",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0319",
+      "invoice": "INV-0236",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0319",
+      "invoice": "INV-0237",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0320",
+      "invoice": "INV-0238",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0320",
+      "invoice": "INV-0239",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0320",
+      "invoice": "INV-0240",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0321",
+      "invoice": "INV-0241",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0321",
+      "invoice": "INV-0242",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0321",
+      "invoice": "INV-0243",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0322",
+      "invoice": "INV-0244",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0322",
+      "invoice": "INV-0245",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0322",
+      "invoice": "INV-0246",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0323",
+      "invoice": "INV-0247",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0323",
+      "invoice": "INV-0248",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0323",
+      "invoice": "INV-0249",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0324",
+      "invoice": "INV-0250",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0324",
+      "invoice": "INV-0251",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0324",
+      "invoice": "INV-0252",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0326",
+      "invoice": "INV-0256",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0326",
+      "invoice": "INV-0257",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0326",
+      "invoice": "INV-0258",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0330",
+      "invoice": "INV-0268",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0330",
+      "invoice": "INV-0269",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0330",
+      "invoice": "INV-0270",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0331",
+      "invoice": "INV-0271",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0332",
+      "invoice": "INV-0271",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0332",
+      "invoice": "INV-0272",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0333",
+      "invoice": "INV-0272",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0334",
+      "invoice": "INV-0273",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0335",
+      "invoice": "INV-0273",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0335",
+      "invoice": "INV-0274",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0336",
+      "invoice": "INV-0274",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0337",
+      "invoice": "INV-0275",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0338",
+      "invoice": "INV-0275",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0338",
+      "invoice": "INV-0276",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0339",
+      "invoice": "INV-0276",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0340",
+      "invoice": "INV-0277",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0341",
+      "invoice": "INV-0277",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0341",
+      "invoice": "INV-0278",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0342",
+      "invoice": "INV-0278",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0343",
+      "invoice": "INV-0279",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0344",
+      "invoice": "INV-0279",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0344",
+      "invoice": "INV-0280",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0345",
+      "invoice": "INV-0280",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0346",
+      "invoice": "INV-0281",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0347",
+      "invoice": "INV-0281",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0347",
+      "invoice": "INV-0282",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0348",
+      "invoice": "INV-0282",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0349",
+      "invoice": "INV-0283",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0350",
+      "invoice": "INV-0283",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0350",
+      "invoice": "INV-0284",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0351",
+      "invoice": "INV-0284",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0352",
+      "invoice": "INV-0285",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0353",
+      "invoice": "INV-0285",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0353",
+      "invoice": "INV-0286",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0354",
+      "invoice": "INV-0286",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0355",
+      "invoice": "INV-0287",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0356",
+      "invoice": "INV-0287",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0356",
+      "invoice": "INV-0288",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0357",
+      "invoice": "INV-0288",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0358",
+      "invoice": "INV-0289",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0359",
+      "invoice": "INV-0289",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0359",
+      "invoice": "INV-0290",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0360",
+      "invoice": "INV-0290",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0361",
+      "invoice": "INV-0291",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0362",
+      "invoice": "INV-0291",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0362",
+      "invoice": "INV-0292",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0363",
+      "invoice": "INV-0292",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0364",
+      "invoice": "INV-0293",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0365",
+      "invoice": "INV-0293",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0365",
+      "invoice": "INV-0294",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0366",
+      "invoice": "INV-0294",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0367",
+      "invoice": "INV-0295",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0368",
+      "invoice": "INV-0295",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0368",
+      "invoice": "INV-0296",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0369",
+      "invoice": "INV-0296",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0370",
+      "invoice": "INV-0297",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0371",
+      "invoice": "INV-0297",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0371",
+      "invoice": "INV-0298",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0372",
+      "invoice": "INV-0298",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0373",
+      "invoice": "INV-0299",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0374",
+      "invoice": "INV-0299",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0374",
+      "invoice": "INV-0300",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0375",
+      "invoice": "INV-0300",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0376",
+      "invoice": "INV-0301",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0377",
+      "invoice": "INV-0301",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0377",
+      "invoice": "INV-0302",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0378",
+      "invoice": "INV-0302",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0379",
+      "invoice": "INV-0303",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0380",
+      "invoice": "INV-0303",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0380",
+      "invoice": "INV-0304",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0381",
+      "invoice": "INV-0304",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0382",
+      "invoice": "INV-0305",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0383",
+      "invoice": "INV-0305",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0383",
+      "invoice": "INV-0306",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0384",
+      "invoice": "INV-0306",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0385",
+      "invoice": "INV-0307",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0386",
+      "invoice": "INV-0307",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0386",
+      "invoice": "INV-0308",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0387",
+      "invoice": "INV-0308",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0388",
+      "invoice": "INV-0309",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0389",
+      "invoice": "INV-0309",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0389",
+      "invoice": "INV-0310",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0390",
+      "invoice": "INV-0310",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0391",
+      "invoice": "INV-0311",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0392",
+      "invoice": "INV-0311",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0392",
+      "invoice": "INV-0312",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0393",
+      "invoice": "INV-0312",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0394",
+      "invoice": "INV-0313",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0395",
+      "invoice": "INV-0313",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0395",
+      "invoice": "INV-0314",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0396",
+      "invoice": "INV-0314",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0397",
+      "invoice": "INV-0315",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0398",
+      "invoice": "INV-0315",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0398",
+      "invoice": "INV-0316",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0399",
+      "invoice": "INV-0316",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0400",
+      "invoice": "INV-0317",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0401",
+      "invoice": "INV-0317",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0401",
+      "invoice": "INV-0318",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0402",
+      "invoice": "INV-0318",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0403",
+      "invoice": "INV-0319",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0404",
+      "invoice": "INV-0319",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0404",
+      "invoice": "INV-0320",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0405",
+      "invoice": "INV-0320",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0406",
+      "invoice": "INV-0321",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0407",
+      "invoice": "INV-0321",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0407",
+      "invoice": "INV-0322",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0408",
+      "invoice": "INV-0322",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0409",
+      "invoice": "INV-0323",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0410",
+      "invoice": "INV-0323",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0410",
+      "invoice": "INV-0324",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0411",
+      "invoice": "INV-0324",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0412",
+      "invoice": "INV-0325",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0413",
+      "invoice": "INV-0325",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0413",
+      "invoice": "INV-0326",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0414",
+      "invoice": "INV-0326",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0415",
+      "invoice": "INV-0327",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0416",
+      "invoice": "INV-0327",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0416",
+      "invoice": "INV-0328",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0417",
+      "invoice": "INV-0328",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0418",
+      "invoice": "INV-0329",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0419",
+      "invoice": "INV-0329",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0419",
+      "invoice": "INV-0330",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0420",
+      "invoice": "INV-0330",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0421",
+      "invoice": "INV-0331",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0422",
+      "invoice": "INV-0331",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0422",
+      "invoice": "INV-0332",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0423",
+      "invoice": "INV-0332",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0424",
+      "invoice": "INV-0333",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0425",
+      "invoice": "INV-0333",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0425",
+      "invoice": "INV-0334",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0426",
+      "invoice": "INV-0334",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0427",
+      "invoice": "INV-0335",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0428",
+      "invoice": "INV-0335",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0428",
+      "invoice": "INV-0336",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0429",
+      "invoice": "INV-0336",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0430",
+      "invoice": "INV-0337",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0431",
+      "invoice": "INV-0337",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0431",
+      "invoice": "INV-0338",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0432",
+      "invoice": "INV-0338",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0433",
+      "invoice": "INV-0339",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0434",
+      "invoice": "INV-0339",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0434",
+      "invoice": "INV-0340",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0435",
+      "invoice": "INV-0340",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0436",
+      "invoice": "INV-0341",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0437",
+      "invoice": "INV-0341",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0437",
+      "invoice": "INV-0342",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0438",
+      "invoice": "INV-0342",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0439",
+      "invoice": "INV-0343",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0440",
+      "invoice": "INV-0343",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0440",
+      "invoice": "INV-0344",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0441",
+      "invoice": "INV-0344",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0442",
+      "invoice": "INV-0345",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0443",
+      "invoice": "INV-0345",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0443",
+      "invoice": "INV-0346",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0444",
+      "invoice": "INV-0346",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0445",
+      "invoice": "INV-0347",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0446",
+      "invoice": "INV-0347",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0446",
+      "invoice": "INV-0348",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0447",
+      "invoice": "INV-0348",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0448",
+      "invoice": "INV-0349",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0449",
+      "invoice": "INV-0349",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0449",
+      "invoice": "INV-0350",
+      "reason": "Unresolved competing payment shares an invoice"
+    },
+    {
+      "transaction": "TXN-0450",
+      "invoice": "INV-0350",
+      "reason": "Multiple explicit claims without a complete consistent distribution"
+    },
+    {
+      "transaction": "TXN-0451",
+      "invoice": "INV-0351",
+      "reason": "Combined proposals exceed available balance for ['793780fc-1439-4f9f-a989-2a59d3b5ce30']"
+    },
+    {
+      "transaction": "TXN-0452",
+      "invoice": "INV-0351",
+      "reason": "Combined proposals exceed available balance for ['793780fc-1439-4f9f-a989-2a59d3b5ce30']"
+    },
+    {
+      "transaction": "TXN-0453",
+      "invoice": "INV-0351",
+      "reason": "Combined proposals exceed available balance for ['793780fc-1439-4f9f-a989-2a59d3b5ce30']"
+    },
+    {
+      "transaction": "TXN-0454",
+      "invoice": "INV-0352",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0455",
+      "invoice": "INV-0352",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0456",
+      "invoice": "INV-0352",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0457",
+      "invoice": "INV-0353",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0458",
+      "invoice": "INV-0353",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0459",
+      "invoice": "INV-0353",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0460",
+      "invoice": "INV-0354",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0461",
+      "invoice": "INV-0354",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0462",
+      "invoice": "INV-0354",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0463",
+      "invoice": "INV-0355",
+      "reason": "Combined proposals exceed available balance for ['6d0f2bf3-39e4-4b91-a618-dc3c6760a6ab']"
+    },
+    {
+      "transaction": "TXN-0464",
+      "invoice": "INV-0355",
+      "reason": "Combined proposals exceed available balance for ['6d0f2bf3-39e4-4b91-a618-dc3c6760a6ab']"
+    },
+    {
+      "transaction": "TXN-0465",
+      "invoice": "INV-0355",
+      "reason": "Combined proposals exceed available balance for ['6d0f2bf3-39e4-4b91-a618-dc3c6760a6ab']"
+    },
+    {
+      "transaction": "TXN-0466",
+      "invoice": "INV-0356",
+      "reason": "Combined proposals exceed available balance for ['bce7da64-215b-4b97-a601-405592f624be']"
+    },
+    {
+      "transaction": "TXN-0467",
+      "invoice": "INV-0356",
+      "reason": "Combined proposals exceed available balance for ['bce7da64-215b-4b97-a601-405592f624be']"
+    },
+    {
+      "transaction": "TXN-0468",
+      "invoice": "INV-0356",
+      "reason": "Combined proposals exceed available balance for ['bce7da64-215b-4b97-a601-405592f624be']"
+    },
+    {
+      "transaction": "TXN-0469",
+      "invoice": "INV-0357",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0470",
+      "invoice": "INV-0357",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0471",
+      "invoice": "INV-0357",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0472",
+      "invoice": "INV-0358",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0473",
+      "invoice": "INV-0358",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0474",
+      "invoice": "INV-0358",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0478",
+      "invoice": "INV-0360",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0479",
+      "invoice": "INV-0360",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0480",
+      "invoice": "INV-0360",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0487",
+      "invoice": "INV-0363",
+      "reason": "Combined proposals exceed available balance for ['ff12c726-8208-4bb2-9a6a-cc3dd290d965']"
+    },
+    {
+      "transaction": "TXN-0488",
+      "invoice": "INV-0363",
+      "reason": "Combined proposals exceed available balance for ['ff12c726-8208-4bb2-9a6a-cc3dd290d965']"
+    },
+    {
+      "transaction": "TXN-0489",
+      "invoice": "INV-0363",
+      "reason": "Combined proposals exceed available balance for ['ff12c726-8208-4bb2-9a6a-cc3dd290d965']"
+    },
+    {
+      "transaction": "TXN-0496",
+      "invoice": "INV-0366",
+      "reason": "Combined proposals exceed available balance for ['2147a0a6-c5d8-4d1e-9114-4486529bc5f4']"
+    },
+    {
+      "transaction": "TXN-0497",
+      "invoice": "INV-0366",
+      "reason": "Combined proposals exceed available balance for ['2147a0a6-c5d8-4d1e-9114-4486529bc5f4']"
+    },
+    {
+      "transaction": "TXN-0498",
+      "invoice": "INV-0366",
+      "reason": "Combined proposals exceed available balance for ['2147a0a6-c5d8-4d1e-9114-4486529bc5f4']"
+    },
+    {
+      "transaction": "TXN-0499",
+      "invoice": "INV-0367",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0500",
+      "invoice": "INV-0367",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0501",
+      "invoice": "INV-0367",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0502",
+      "invoice": "INV-0368",
+      "reason": "Combined proposals exceed available balance for ['50061120-fc12-4dd3-b3f6-e8db1c2c17c6']"
+    },
+    {
+      "transaction": "TXN-0503",
+      "invoice": "INV-0368",
+      "reason": "Combined proposals exceed available balance for ['50061120-fc12-4dd3-b3f6-e8db1c2c17c6']"
+    },
+    {
+      "transaction": "TXN-0504",
+      "invoice": "INV-0368",
+      "reason": "Combined proposals exceed available balance for ['50061120-fc12-4dd3-b3f6-e8db1c2c17c6']"
+    },
+    {
+      "transaction": "TXN-0505",
+      "invoice": "INV-0369",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0506",
+      "invoice": "INV-0369",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0507",
+      "invoice": "INV-0369",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0508",
+      "invoice": "INV-0370",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0509",
+      "invoice": "INV-0370",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0510",
+      "invoice": "INV-0370",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0511",
+      "invoice": "INV-0371",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0512",
+      "invoice": "INV-0371",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0513",
+      "invoice": "INV-0371",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0514",
+      "invoice": "INV-0372",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0515",
+      "invoice": "INV-0372",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0516",
+      "invoice": "INV-0372",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0517",
+      "invoice": "INV-0373",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0518",
+      "invoice": "INV-0373",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0519",
+      "invoice": "INV-0373",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0526",
+      "invoice": "INV-0376",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0527",
+      "invoice": "INV-0376",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0528",
+      "invoice": "INV-0376",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0532",
+      "invoice": "INV-0378",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0533",
+      "invoice": "INV-0378",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0534",
+      "invoice": "INV-0378",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0538",
+      "invoice": "INV-0380",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0539",
+      "invoice": "INV-0380",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0540",
+      "invoice": "INV-0380",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0544",
+      "invoice": "INV-0382",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0545",
+      "invoice": "INV-0382",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0546",
+      "invoice": "INV-0382",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0547",
+      "invoice": "INV-0383",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0548",
+      "invoice": "INV-0383",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0549",
+      "invoice": "INV-0383",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0556",
+      "invoice": "INV-0386",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0557",
+      "invoice": "INV-0386",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0558",
+      "invoice": "INV-0386",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0559",
+      "invoice": "INV-0387",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0560",
+      "invoice": "INV-0387",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0561",
+      "invoice": "INV-0387",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0562",
+      "invoice": "INV-0388",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0563",
+      "invoice": "INV-0388",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0564",
+      "invoice": "INV-0388",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0568",
+      "invoice": "INV-0390",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0569",
+      "invoice": "INV-0390",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0570",
+      "invoice": "INV-0390",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0571",
+      "invoice": "INV-0391",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0572",
+      "invoice": "INV-0391",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0573",
+      "invoice": "INV-0392",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0574",
+      "invoice": "INV-0392",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0575",
+      "invoice": "INV-0393",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0576",
+      "invoice": "INV-0393",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0577",
+      "invoice": "INV-0394",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0578",
+      "invoice": "INV-0394",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0579",
+      "invoice": "INV-0395",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0580",
+      "invoice": "INV-0395",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0581",
+      "invoice": "INV-0396",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0582",
+      "invoice": "INV-0396",
+      "reason": "Counterparty missing or differs; confirm identity"
+    },
+    {
+      "transaction": "TXN-0583",
+      "invoice": "INV-0397",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0584",
+      "invoice": "INV-0397",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0585",
+      "invoice": "INV-0398",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0586",
+      "invoice": "INV-0398",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0587",
+      "invoice": "INV-0399",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0588",
+      "invoice": "INV-0399",
+      "reason": "Material unresolved reference, bank relationship or record blocker in shared financial decision"
+    },
+    {
+      "transaction": "TXN-0611",
+      "invoice": "INV-0356",
+      "reason": "Combined proposals exceed available balance for ['bce7da64-215b-4b97-a601-405592f624be']"
+    },
+    {
+      "transaction": "TXN-0612",
+      "invoice": "INV-0360",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0613",
+      "invoice": "INV-0354",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0614",
+      "invoice": "INV-0366",
+      "reason": "Combined proposals exceed available balance for ['2147a0a6-c5d8-4d1e-9114-4486529bc5f4']"
+    },
+    {
+      "transaction": "TXN-0615",
+      "invoice": "INV-0351",
+      "reason": "Combined proposals exceed available balance for ['793780fc-1439-4f9f-a989-2a59d3b5ce30']"
+    },
+    {
+      "transaction": "TXN-0616",
+      "invoice": "INV-0355",
+      "reason": "Combined proposals exceed available balance for ['6d0f2bf3-39e4-4b91-a618-dc3c6760a6ab']"
+    },
+    {
+      "transaction": "TXN-0617",
+      "invoice": "INV-0353",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0618",
+      "invoice": "INV-0363",
+      "reason": "Combined proposals exceed available balance for ['ff12c726-8208-4bb2-9a6a-cc3dd290d965']"
+    },
+    {
+      "transaction": "TXN-0619",
+      "invoice": "INV-0369",
+      "reason": "Outside configured date window"
+    },
+    {
+      "transaction": "TXN-0620",
+      "invoice": "INV-0368",
+      "reason": "Combined proposals exceed available balance for ['50061120-fc12-4dd3-b3f6-e8db1c2c17c6']"
+    }
+  ],
+  "proposals": [
+    {
+      "transaction": "TXN-0610",
+      "invoice": "INV-0410",
+      "amount": "60000.00"
+    },
+    {
+      "transaction": "TXN-0609",
+      "invoice": "INV-0410",
+      "amount": "20000.00"
+    },
+    {
+      "transaction": "TXN-0608",
+      "invoice": "INV-0409",
+      "amount": "41250.00"
+    },
+    {
+      "transaction": "TXN-0607",
+      "invoice": "INV-0409",
+      "amount": "13750.00"
+    },
+    {
+      "transaction": "TXN-0606",
+      "invoice": "INV-0408",
+      "amount": "41250.00"
+    },
+    {
+      "transaction": "TXN-0605",
+      "invoice": "INV-0408",
+      "amount": "13750.00"
+    },
+    {
+      "transaction": "TXN-0604",
+      "invoice": "INV-0407",
+      "amount": "82500.00"
+    },
+    {
+      "transaction": "TXN-0603",
+      "invoice": "INV-0407",
+      "amount": "27500.00"
+    },
+    {
+      "transaction": "TXN-0602",
+      "invoice": "INV-0406",
+      "amount": "82500.00"
+    },
+    {
+      "transaction": "TXN-0601",
+      "invoice": "INV-0406",
+      "amount": "27500.00"
+    },
+    {
+      "transaction": "TXN-0600",
+      "invoice": "INV-0405",
+      "amount": "82500.00"
+    },
+    {
+      "transaction": "TXN-0599",
+      "invoice": "INV-0405",
+      "amount": "27500.00"
+    },
+    {
+      "transaction": "TXN-0598",
+      "invoice": "INV-0404",
+      "amount": "60000.00"
+    },
+    {
+      "transaction": "TXN-0597",
+      "invoice": "INV-0404",
+      "amount": "20000.00"
+    },
+    {
+      "transaction": "TXN-0596",
+      "invoice": "INV-0403",
+      "amount": "82500.00"
+    },
+    {
+      "transaction": "TXN-0595",
+      "invoice": "INV-0403",
+      "amount": "27500.00"
+    },
+    {
+      "transaction": "TXN-0594",
+      "invoice": "INV-0402",
+      "amount": "41250.00"
+    },
+    {
+      "transaction": "TXN-0593",
+      "invoice": "INV-0402",
+      "amount": "13750.00"
+    },
+    {
+      "transaction": "TXN-0592",
+      "invoice": "INV-0401",
+      "amount": "41250.00"
+    },
+    {
+      "transaction": "TXN-0591",
+      "invoice": "INV-0401",
+      "amount": "13750.00"
+    },
+    {
+      "transaction": "TXN-0590",
+      "invoice": "INV-0400",
+      "amount": "82500.00"
+    },
+    {
+      "transaction": "TXN-0589",
+      "invoice": "INV-0400",
+      "amount": "27500.00"
+    },
+    {
+      "transaction": "TXN-0567",
+      "invoice": "INV-0389",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0565",
+      "invoice": "INV-0389",
+      "amount": "19200.00"
+    },
+    {
+      "transaction": "TXN-0566",
+      "invoice": "INV-0389",
+      "amount": "28800.00"
+    },
+    {
+      "transaction": "TXN-0555",
+      "invoice": "INV-0385",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0553",
+      "invoice": "INV-0385",
+      "amount": "9600.00"
+    },
+    {
+      "transaction": "TXN-0554",
+      "invoice": "INV-0385",
+      "amount": "14400.00"
+    },
+    {
+      "transaction": "TXN-0552",
+      "invoice": "INV-0384",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0550",
+      "invoice": "INV-0384",
+      "amount": "19200.00"
+    },
+    {
+      "transaction": "TXN-0551",
+      "invoice": "INV-0384",
+      "amount": "28800.00"
+    },
+    {
+      "transaction": "TXN-0543",
+      "invoice": "INV-0381",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0541",
+      "invoice": "INV-0381",
+      "amount": "14400.00"
+    },
+    {
+      "transaction": "TXN-0542",
+      "invoice": "INV-0381",
+      "amount": "21600.00"
+    },
+    {
+      "transaction": "TXN-0537",
+      "invoice": "INV-0379",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0535",
+      "invoice": "INV-0379",
+      "amount": "19200.00"
+    },
+    {
+      "transaction": "TXN-0536",
+      "invoice": "INV-0379",
+      "amount": "28800.00"
+    },
+    {
+      "transaction": "TXN-0531",
+      "invoice": "INV-0377",
+      "amount": "67500.00"
+    },
+    {
+      "transaction": "TXN-0529",
+      "invoice": "INV-0377",
+      "amount": "27000.00"
+    },
+    {
+      "transaction": "TXN-0530",
+      "invoice": "INV-0377",
+      "amount": "40500.00"
+    },
+    {
+      "transaction": "TXN-0525",
+      "invoice": "INV-0375",
+      "amount": "67500.00"
+    },
+    {
+      "transaction": "TXN-0523",
+      "invoice": "INV-0375",
+      "amount": "27000.00"
+    },
+    {
+      "transaction": "TXN-0524",
+      "invoice": "INV-0375",
+      "amount": "40500.00"
+    },
+    {
+      "transaction": "TXN-0522",
+      "invoice": "INV-0374",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0520",
+      "invoice": "INV-0374",
+      "amount": "14400.00"
+    },
+    {
+      "transaction": "TXN-0521",
+      "invoice": "INV-0374",
+      "amount": "21600.00"
+    },
+    {
+      "transaction": "TXN-0495",
+      "invoice": "INV-0365",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0493",
+      "invoice": "INV-0365",
+      "amount": "14400.00"
+    },
+    {
+      "transaction": "TXN-0494",
+      "invoice": "INV-0365",
+      "amount": "21600.00"
+    },
+    {
+      "transaction": "TXN-0492",
+      "invoice": "INV-0364",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0490",
+      "invoice": "INV-0364",
+      "amount": "19200.00"
+    },
+    {
+      "transaction": "TXN-0491",
+      "invoice": "INV-0364",
+      "amount": "28800.00"
+    },
+    {
+      "transaction": "TXN-0486",
+      "invoice": "INV-0362",
+      "amount": "67500.00"
+    },
+    {
+      "transaction": "TXN-0484",
+      "invoice": "INV-0362",
+      "amount": "27000.00"
+    },
+    {
+      "transaction": "TXN-0485",
+      "invoice": "INV-0362",
+      "amount": "40500.00"
+    },
+    {
+      "transaction": "TXN-0483",
+      "invoice": "INV-0361",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0481",
+      "invoice": "INV-0361",
+      "amount": "9600.00"
+    },
+    {
+      "transaction": "TXN-0482",
+      "invoice": "INV-0361",
+      "amount": "14400.00"
+    },
+    {
+      "transaction": "TXN-0477",
+      "invoice": "INV-0359",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0475",
+      "invoice": "INV-0359",
+      "amount": "9600.00"
+    },
+    {
+      "transaction": "TXN-0476",
+      "invoice": "INV-0359",
+      "amount": "14400.00"
+    },
+    {
+      "transaction": "TXN-0329",
+      "invoice": "INV-0267",
+      "amount": "51000.00"
+    },
+    {
+      "transaction": "TXN-0329",
+      "invoice": "INV-0265",
+      "amount": "51000.00"
+    },
+    {
+      "transaction": "TXN-0329",
+      "invoice": "INV-0266",
+      "amount": "22000.00"
+    },
+    {
+      "transaction": "TXN-0328",
+      "invoice": "INV-0262",
+      "amount": "27500.00"
+    },
+    {
+      "transaction": "TXN-0328",
+      "invoice": "INV-0263",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0328",
+      "invoice": "INV-0264",
+      "amount": "35000.00"
+    },
+    {
+      "transaction": "TXN-0327",
+      "invoice": "INV-0260",
+      "amount": "51000.00"
+    },
+    {
+      "transaction": "TXN-0327",
+      "invoice": "INV-0259",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0327",
+      "invoice": "INV-0261",
+      "amount": "35000.00"
+    },
+    {
+      "transaction": "TXN-0325",
+      "invoice": "INV-0255",
+      "amount": "35000.00"
+    },
+    {
+      "transaction": "TXN-0325",
+      "invoice": "INV-0254",
+      "amount": "22000.00"
+    },
+    {
+      "transaction": "TXN-0325",
+      "invoice": "INV-0253",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0318",
+      "invoice": "INV-0233",
+      "amount": "51000.00"
+    },
+    {
+      "transaction": "TXN-0318",
+      "invoice": "INV-0232",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0318",
+      "invoice": "INV-0234",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0298",
+      "invoice": "INV-0174",
+      "amount": "35000.00"
+    },
+    {
+      "transaction": "TXN-0298",
+      "invoice": "INV-0172",
+      "amount": "22000.00"
+    },
+    {
+      "transaction": "TXN-0298",
+      "invoice": "INV-0173",
+      "amount": "51000.00"
+    },
+    {
+      "transaction": "TXN-0287",
+      "invoice": "INV-0149",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0285",
+      "invoice": "INV-0149",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0286",
+      "invoice": "INV-0149",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0272",
+      "invoice": "INV-0144",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0270",
+      "invoice": "INV-0144",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0271",
+      "invoice": "INV-0144",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0269",
+      "invoice": "INV-0143",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0267",
+      "invoice": "INV-0143",
+      "amount": "31500.00"
+    },
+    {
+      "transaction": "TXN-0268",
+      "invoice": "INV-0143",
+      "amount": "22500.00"
+    },
+    {
+      "transaction": "TXN-0266",
+      "invoice": "INV-0142",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0264",
+      "invoice": "INV-0142",
+      "amount": "31500.00"
+    },
+    {
+      "transaction": "TXN-0265",
+      "invoice": "INV-0142",
+      "amount": "22500.00"
+    },
+    {
+      "transaction": "TXN-0263",
+      "invoice": "INV-0141",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0261",
+      "invoice": "INV-0141",
+      "amount": "21000.00"
+    },
+    {
+      "transaction": "TXN-0262",
+      "invoice": "INV-0141",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0260",
+      "invoice": "INV-0140",
+      "amount": "60000.00"
+    },
+    {
+      "transaction": "TXN-0258",
+      "invoice": "INV-0140",
+      "amount": "52500.00"
+    },
+    {
+      "transaction": "TXN-0259",
+      "invoice": "INV-0140",
+      "amount": "37500.00"
+    },
+    {
+      "transaction": "TXN-0257",
+      "invoice": "INV-0139",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0255",
+      "invoice": "INV-0139",
+      "amount": "21000.00"
+    },
+    {
+      "transaction": "TXN-0256",
+      "invoice": "INV-0139",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0254",
+      "invoice": "INV-0138",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0252",
+      "invoice": "INV-0138",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0253",
+      "invoice": "INV-0138",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0245",
+      "invoice": "INV-0135",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0243",
+      "invoice": "INV-0135",
+      "amount": "21000.00"
+    },
+    {
+      "transaction": "TXN-0244",
+      "invoice": "INV-0135",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0242",
+      "invoice": "INV-0134",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0240",
+      "invoice": "INV-0134",
+      "amount": "31500.00"
+    },
+    {
+      "transaction": "TXN-0241",
+      "invoice": "INV-0134",
+      "amount": "22500.00"
+    },
+    {
+      "transaction": "TXN-0239",
+      "invoice": "INV-0133",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0237",
+      "invoice": "INV-0133",
+      "amount": "31500.00"
+    },
+    {
+      "transaction": "TXN-0238",
+      "invoice": "INV-0133",
+      "amount": "22500.00"
+    },
+    {
+      "transaction": "TXN-0236",
+      "invoice": "INV-0132",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0234",
+      "invoice": "INV-0132",
+      "amount": "31500.00"
+    },
+    {
+      "transaction": "TXN-0235",
+      "invoice": "INV-0132",
+      "amount": "22500.00"
+    },
+    {
+      "transaction": "TXN-0230",
+      "invoice": "INV-0130",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0228",
+      "invoice": "INV-0130",
+      "amount": "26250.00"
+    },
+    {
+      "transaction": "TXN-0229",
+      "invoice": "INV-0130",
+      "amount": "18750.00"
+    },
+    {
+      "transaction": "TXN-0197",
+      "invoice": "INV-0119",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0195",
+      "invoice": "INV-0119",
+      "amount": "26250.00"
+    },
+    {
+      "transaction": "TXN-0196",
+      "invoice": "INV-0119",
+      "amount": "18750.00"
+    },
+    {
+      "transaction": "TXN-0194",
+      "invoice": "INV-0118",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0192",
+      "invoice": "INV-0118",
+      "amount": "31500.00"
+    },
+    {
+      "transaction": "TXN-0193",
+      "invoice": "INV-0118",
+      "amount": "22500.00"
+    },
+    {
+      "transaction": "TXN-0185",
+      "invoice": "INV-0115",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0183",
+      "invoice": "INV-0115",
+      "amount": "26250.00"
+    },
+    {
+      "transaction": "TXN-0184",
+      "invoice": "INV-0115",
+      "amount": "18750.00"
+    },
+    {
+      "transaction": "TXN-0182",
+      "invoice": "INV-0114",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0180",
+      "invoice": "INV-0114",
+      "amount": "26250.00"
+    },
+    {
+      "transaction": "TXN-0181",
+      "invoice": "INV-0114",
+      "amount": "18750.00"
+    },
+    {
+      "transaction": "TXN-0179",
+      "invoice": "INV-0113",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0177",
+      "invoice": "INV-0113",
+      "amount": "21000.00"
+    },
+    {
+      "transaction": "TXN-0178",
+      "invoice": "INV-0113",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0176",
+      "invoice": "INV-0112",
+      "amount": "60000.00"
+    },
+    {
+      "transaction": "TXN-0174",
+      "invoice": "INV-0112",
+      "amount": "52500.00"
+    },
+    {
+      "transaction": "TXN-0175",
+      "invoice": "INV-0112",
+      "amount": "37500.00"
+    },
+    {
+      "transaction": "TXN-0167",
+      "invoice": "INV-0109",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0165",
+      "invoice": "INV-0109",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0166",
+      "invoice": "INV-0109",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0164",
+      "invoice": "INV-0108",
+      "amount": "60000.00"
+    },
+    {
+      "transaction": "TXN-0162",
+      "invoice": "INV-0108",
+      "amount": "52500.00"
+    },
+    {
+      "transaction": "TXN-0163",
+      "invoice": "INV-0108",
+      "amount": "37500.00"
+    },
+    {
+      "transaction": "TXN-0146",
+      "invoice": "INV-0102",
+      "amount": "60000.00"
+    },
+    {
+      "transaction": "TXN-0144",
+      "invoice": "INV-0102",
+      "amount": "52500.00"
+    },
+    {
+      "transaction": "TXN-0145",
+      "invoice": "INV-0102",
+      "amount": "37500.00"
+    },
+    {
+      "transaction": "TXN-0143",
+      "invoice": "INV-0101",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0141",
+      "invoice": "INV-0101",
+      "amount": "26250.00"
+    },
+    {
+      "transaction": "TXN-0142",
+      "invoice": "INV-0101",
+      "amount": "18750.00"
+    },
+    {
+      "transaction": "TXN-0137",
+      "invoice": "INV-0099",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0135",
+      "invoice": "INV-0099",
+      "amount": "31500.00"
+    },
+    {
+      "transaction": "TXN-0136",
+      "invoice": "INV-0099",
+      "amount": "22500.00"
+    },
+    {
+      "transaction": "TXN-0131",
+      "invoice": "INV-0097",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0129",
+      "invoice": "INV-0097",
+      "amount": "21000.00"
+    },
+    {
+      "transaction": "TXN-0130",
+      "invoice": "INV-0097",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0122",
+      "invoice": "INV-0094",
+      "amount": "60000.00"
+    },
+    {
+      "transaction": "TXN-0120",
+      "invoice": "INV-0094",
+      "amount": "52500.00"
+    },
+    {
+      "transaction": "TXN-0121",
+      "invoice": "INV-0094",
+      "amount": "37500.00"
+    },
+    {
+      "transaction": "TXN-0119",
+      "invoice": "INV-0093",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0117",
+      "invoice": "INV-0093",
+      "amount": "21000.00"
+    },
+    {
+      "transaction": "TXN-0118",
+      "invoice": "INV-0093",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0116",
+      "invoice": "INV-0092",
+      "amount": "60000.00"
+    },
+    {
+      "transaction": "TXN-0114",
+      "invoice": "INV-0092",
+      "amount": "52500.00"
+    },
+    {
+      "transaction": "TXN-0115",
+      "invoice": "INV-0092",
+      "amount": "37500.00"
+    },
+    {
+      "transaction": "TXN-0113",
+      "invoice": "INV-0091",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0111",
+      "invoice": "INV-0091",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0112",
+      "invoice": "INV-0091",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0110",
+      "invoice": "INV-0090",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0108",
+      "invoice": "INV-0090",
+      "amount": "26250.00"
+    },
+    {
+      "transaction": "TXN-0109",
+      "invoice": "INV-0090",
+      "amount": "18750.00"
+    },
+    {
+      "transaction": "TXN-0107",
+      "invoice": "INV-0089",
+      "amount": "36000.00"
+    },
+    {
+      "transaction": "TXN-0105",
+      "invoice": "INV-0089",
+      "amount": "31500.00"
+    },
+    {
+      "transaction": "TXN-0106",
+      "invoice": "INV-0089",
+      "amount": "22500.00"
+    },
+    {
+      "transaction": "TXN-0104",
+      "invoice": "INV-0088",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0102",
+      "invoice": "INV-0088",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0103",
+      "invoice": "INV-0088",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0101",
+      "invoice": "INV-0087",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0099",
+      "invoice": "INV-0087",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0100",
+      "invoice": "INV-0087",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0092",
+      "invoice": "INV-0084",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0090",
+      "invoice": "INV-0084",
+      "amount": "26250.00"
+    },
+    {
+      "transaction": "TXN-0091",
+      "invoice": "INV-0084",
+      "amount": "18750.00"
+    },
+    {
+      "transaction": "TXN-0089",
+      "invoice": "INV-0083",
+      "amount": "48000.00"
+    },
+    {
+      "transaction": "TXN-0087",
+      "invoice": "INV-0083",
+      "amount": "42000.00"
+    },
+    {
+      "transaction": "TXN-0088",
+      "invoice": "INV-0083",
+      "amount": "30000.00"
+    },
+    {
+      "transaction": "TXN-0086",
+      "invoice": "INV-0082",
+      "amount": "60000.00"
+    },
+    {
+      "transaction": "TXN-0084",
+      "invoice": "INV-0082",
+      "amount": "52500.00"
+    },
+    {
+      "transaction": "TXN-0085",
+      "invoice": "INV-0082",
+      "amount": "37500.00"
+    },
+    {
+      "transaction": "TXN-0083",
+      "invoice": "INV-0081",
+      "amount": "24000.00"
+    },
+    {
+      "transaction": "TXN-0081",
+      "invoice": "INV-0081",
+      "amount": "21000.00"
+    },
+    {
+      "transaction": "TXN-0082",
+      "invoice": "INV-0081",
+      "amount": "15000.00"
+    },
+    {
+      "transaction": "TXN-0080",
+      "invoice": "INV-0080",
+      "amount": "32082.00"
+    },
+    {
+      "transaction": "TXN-0079",
+      "invoice": "INV-0079",
+      "amount": "117542.00"
+    },
+    {
+      "transaction": "TXN-0077",
+      "invoice": "INV-0077",
+      "amount": "68072.00"
+    },
+    {
+      "transaction": "TXN-0073",
+      "invoice": "INV-0073",
+      "amount": "12517.00"
+    },
+    {
+      "transaction": "TXN-0072",
+      "invoice": "INV-0072",
+      "amount": "24541.00"
+    },
+    {
+      "transaction": "TXN-0069",
+      "invoice": "INV-0069",
+      "amount": "92561.00"
+    },
+    {
+      "transaction": "TXN-0067",
+      "invoice": "INV-0067",
+      "amount": "47586.00"
+    },
+    {
+      "transaction": "TXN-0064",
+      "invoice": "INV-0064",
+      "amount": "18007.00"
+    },
+    {
+      "transaction": "TXN-0063",
+      "invoice": "INV-0063",
+      "amount": "24565.00"
+    },
+    {
+      "transaction": "TXN-0062",
+      "invoice": "INV-0062",
+      "amount": "68032.00"
+    },
+    {
+      "transaction": "TXN-0061",
+      "invoice": "INV-0061",
+      "amount": "12581.00"
+    },
+    {
+      "transaction": "TXN-0060",
+      "invoice": "INV-0060",
+      "amount": "47516.00"
+    },
+    {
+      "transaction": "TXN-0058",
+      "invoice": "INV-0058",
+      "amount": "117593.00"
+    },
+    {
+      "transaction": "TXN-0039",
+      "invoice": "INV-0039",
+      "amount": "47512.00"
+    },
+    {
+      "transaction": "TXN-0037",
+      "invoice": "INV-0037",
+      "amount": "18052.00"
+    },
+    {
+      "transaction": "TXN-0034",
+      "invoice": "INV-0034",
+      "amount": "92593.00"
+    },
+    {
+      "transaction": "TXN-0033",
+      "invoice": "INV-0033",
+      "amount": "12566.00"
+    },
+    {
+      "transaction": "TXN-0032",
+      "invoice": "INV-0032",
+      "amount": "32094.00"
+    },
+    {
+      "transaction": "TXN-0031",
+      "invoice": "INV-0031",
+      "amount": "24523.00"
+    },
+    {
+      "transaction": "TXN-0030",
+      "invoice": "INV-0030",
+      "amount": "12542.00"
+    },
+    {
+      "transaction": "TXN-0023",
+      "invoice": "INV-0023",
+      "amount": "68079.00"
+    },
+    {
+      "transaction": "TXN-0022",
+      "invoice": "INV-0022",
+      "amount": "24599.00"
+    },
+    {
+      "transaction": "TXN-0021",
+      "invoice": "INV-0021",
+      "amount": "12590.00"
+    },
+    {
+      "transaction": "TXN-0018",
+      "invoice": "INV-0018",
+      "amount": "18096.00"
+    },
+    {
+      "transaction": "TXN-0011",
+      "invoice": "INV-0011",
+      "amount": "92540.00"
+    }
+  ]
+}

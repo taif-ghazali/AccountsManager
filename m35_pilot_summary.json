@@ -1,0 +1,115 @@
+{
+  "manifest_sha256": "bdcb250d1fd3a21cd61234571a60a3baf68daa75a08748ea4827ad2e4090a1b4",
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "scope": "Two approved synthetic requests; development fixture only.",
+  "requests": [
+    {
+      "request_sha256": "d8cc533c70d8a8397d31d461f81d028c74bd8b62b9e33767c8ec8658f5ffe160",
+      "targets": [
+        "TXN-0461",
+        "TXN-0462"
+      ],
+      "status": "orchestration_timeout",
+      "timeout_seconds": 30,
+      "actual_latency_seconds": null,
+      "provider_response": null,
+      "usage": null,
+      "cost": null,
+      "classification": "failed; not an abstention; no measurable model outcome",
+      "note": "The provider thread had not finished when results were saved; delivery and billing are unknown."
+    },
+    {
+      "request_sha256": "5c750f79ad94e4c42fd5cb2d8d399f82022d4893c82db9c799e665d4d420bc5f",
+      "targets": [
+        "TXN-0463",
+        "TXN-0464",
+        "TXN-0465",
+        "TXN-0616"
+      ],
+      "status": "provider_abstention",
+      "http_status": 200,
+      "actual_latency_seconds": 108.70300000000134,
+      "provider_response": {
+        "proposals": []
+      },
+      "usage": {
+        "prompt_tokens": 4452,
+        "completion_tokens": 3917,
+        "total_tokens": 8369,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 3908,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "cost": 0,
+      "pilot_schema_validation": "passed",
+      "existing_proposal_validation": "passed on empty proposals",
+      "financial_validation": "not applicable; no proposed allocations",
+      "ground_truth_expected_pairs": [
+        {
+          "transaction": "TXN-0463",
+          "invoice": "INV-0355",
+          "amount": "9600.0"
+        },
+        {
+          "transaction": "TXN-0464",
+          "invoice": "INV-0355",
+          "amount": "14400.0"
+        },
+        {
+          "transaction": "TXN-0465",
+          "invoice": "INV-0355",
+          "amount": "24000.0"
+        },
+        {
+          "transaction": "TXN-0616",
+          "invoice": "INV-0355",
+          "amount": "12000.0"
+        }
+      ],
+      "accepted_proposals": [],
+      "rejected_proposals": [],
+      "abstained": true
+    }
+  ],
+  "metrics": {
+    "completed_requests": 1,
+    "failed_requests": 1,
+    "abstained_completed_requests": 1,
+    "abstention_rate_completed_requests": 1.0,
+    "accepted_pairs": 0,
+    "rejected_pairs": 0,
+    "correct_pairs": 0,
+    "incorrect_pairs": 0,
+    "proposal_precision": null,
+    "expected_pairs_for_completed_request": 4,
+    "recall_for_completed_request": 0.0,
+    "total_cost": null,
+    "total_cost_reason": "Provider cost for the timed-out request is unknown."
+  },
+  "ledger_changes_after_import": 0,
+  "limitations": [
+    "The timed-out request has no observable response or token usage.",
+    "Two shared-capacity contexts are not representative; partial-advice and conflicting-instruction cases remain untested.",
+    "The development fixture is not an independent evaluation."
+  ],
+  "raw_artifacts": [
+    "m35_pilot_results.json",
+    "m35_second_call.json"
+  ]
+}

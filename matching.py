@@ -64,19 +64,27 @@ def payment_context(invoice, bank, amount):
 def inspect(db, invoice_batch, bank_batch, lookback=30, lookahead=180):
     if not isinstance(lookback, int) or not isinstance(lookahead, int) or lookback < 0 or lookahead < 0:
         raise ValueError('Date windows must be non-negative whole days.')
+    from allocation_balances import balances
     invoices = records(db, invoice_batch, 'invoice')
     banks = records(db, bank_batch, 'bank')
-    allocated = {row[0] for row in db.execute("SELECT invoice_record_id FROM allocation WHERE state IN ('proposed','confirmed') UNION SELECT bank_record_id FROM allocation WHERE state IN ('proposed','confirmed')")}
+    invoice_balances = {item['id']: item for item in balances(db, invoice_batch)}
+    bank_balances = {item['id']: item for item in balances(db, bank_batch)}
+    active_pairs = {(row[0], row[1]) for row in db.execute(
+        "SELECT invoice_record_id, bank_record_id FROM allocation WHERE state IN ('proposed','confirmed')")}
     ineligible = []
     eligible = {'invoice': [], 'bank': []}
-    for kind, rows in [('invoice', invoices), ('bank', banks)]:
+    for kind, rows, bal_map in [('invoice', invoices, invoice_balances), ('bank', banks, bank_balances)]:
         for row in rows:
             n = json.loads(row['normalized'])
             reasons = []
             if not row['accepted']:
                 reasons.append('Import validation failed')
-            if row['id'] in allocated:
-                reasons.append('Already allocated')
+            bal = bal_map.get(row['id'])
+            if bal is not None:
+                if not bal['valid']:
+                    reasons.append('Balance is invalid')
+                elif bal['remaining'] <= 0:
+                    reasons.append('Already allocated')
             if not n.get('currency'):
                 reasons.append('Currency missing')
             if kind == 'invoice':
@@ -114,7 +122,12 @@ def inspect(db, invoice_batch, bank_batch, lookback=30, lookahead=180):
                     date.fromisoformat(date_value)
                 except (ValueError, TypeError):
                     reasons.append('Date invalid')
-            item = {'id': row['id'], 'row': row['row_number'], 'data': n, 'amount': amount}
+            item = {'id': row['id'], 'row': row['row_number'], 'data': n, 'amount': amount,
+                    'remaining': bal['remaining'] if bal is not None else amount,
+                    'allocated': bal['allocated'] if bal is not None else Decimal(0),
+                    'settlement_status': bal['settlement_status'] if bal is not None else 'unsettled'}
+            if bal is not None and bal['valid'] and bal['remaining'] > 0 and amount is not None:
+                item['amount'] = -bal['remaining'] if amount < 0 else bal['remaining']
             if reasons:
                 ineligible.append({'type': kind, 'id': row['id'], 'row': row['row_number'], 'reasons': reasons})
             else:
@@ -124,6 +137,8 @@ def inspect(db, invoice_batch, bank_batch, lookback=30, lookahead=180):
     for invoice in eligible['invoice']:
         i = invoice['data']
         for bank in eligible['bank']:
+            if (invoice['id'], bank['id']) in active_pairs:
+                continue
             b = bank['data']
             if invoice['amount'] != bank['amount'].copy_abs() or i['currency'] != b['currency']:
                 continue
@@ -233,6 +248,36 @@ def deallocate(db, allocation_id, record_id):
         raise
 
 
+def manual_deallocate(db, allocation_id, record_id):
+    """Authorize and audit a reviewer-initiated reversal atomically."""
+    from review_authorization import require_reviewer
+    actor = require_reviewer()
+    if db.in_transaction:
+        raise ValueError('Finish the current transaction before deallocating.')
+    try:
+        db.execute('BEGIN IMMEDIATE')
+        now = datetime.now(timezone.utc).isoformat()
+        reverse_allocation_in_transaction(db, allocation_id, record_id, now)
+        rows = db.execute('''SELECT i.batch_id AS invoice_batch, b.batch_id AS bank_batch FROM allocation a
+                             JOIN record i ON i.id=a.invoice_record_id JOIN record b ON b.id=a.bank_record_id
+                             WHERE a.id=?''', (allocation_id,)).fetchone()
+        event = json.dumps({'event':'Reviewer reversed allocation','allocation_id':allocation_id,'actor':actor})
+        for batch in {rows['invoice_batch'], rows['bank_batch']}:
+            db.execute('INSERT INTO audit VALUES (?,?,?,?)', (str(uuid.uuid4()), batch, now, event))
+        db.commit()
+    except BaseException:
+        db.rollback()
+        raise
+
+
+def manual_confirm_allocation(db, invoice_id, bank_id, amount, lookback=30, lookahead=180):
+    """Authorize an explicit reviewer-selected allocation."""
+    from review_authorization import require_reviewer
+    actor = require_reviewer()
+    return confirm_allocation(db, invoice_id, bank_id, amount, lookback, lookahead,
+                              evidence_override={'method':'reviewer_manual', 'actor':actor})
+
+
 def evidence_only_review(reasons):
     """Recognize reviews caused solely by the superseded evidence verifier."""
     try:
@@ -248,6 +293,11 @@ def evidence_only_review(reasons):
 
 def confirm_allocation(db, invoice_id, bank_id, amount, lookback=30, lookahead=180, *, allow_outside_window=False, evidence_override=None, review_id=None, supersede_evidence_reviews=False, decision_scope='legacy', _group_transaction=False):
     """Confirm one user-selected allocation, validating it again under a write lock."""
+    reviewer = None
+    if review_id:
+        from review_authorization import require_reviewer
+        reviewer = require_reviewer()
+        evidence_override = {**(evidence_override or {}), 'actor': reviewer}
     if db.in_transaction != _group_transaction:
         raise ValueError('Finish the current transaction before allocating.')
     if type(lookback) is not int or type(lookahead) is not int or min(lookback, lookahead) < 0:
@@ -344,7 +394,7 @@ def confirm_allocation(db, invoice_id, bank_id, amount, lookback=30, lookahead=1
                 db.execute('INSERT INTO audit VALUES (?,?,?,?)', (str(uuid.uuid4()), batch, now, event))
         if review_id:
             db.execute("UPDATE allocation_review SET status='approved' WHERE id=?", (review_id,))
-            event = json.dumps({'event': 'Allocation review approved', 'review_id': review_id, 'allocation_id': allocation_id, 'amount': str(value)})
+            event = json.dumps({'event': 'Allocation review approved', 'review_id': review_id, 'allocation_id': allocation_id, 'amount': str(value), 'actor': reviewer})
             for batch in {row['batch_id'] for row in rows}:
                 db.execute('INSERT INTO audit VALUES (?,?,?,?)', (str(uuid.uuid4()), batch, now, event))
         if not _group_transaction:

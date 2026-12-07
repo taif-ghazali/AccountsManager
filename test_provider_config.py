@@ -39,6 +39,29 @@ class ProviderConfigTests(unittest.TestCase):
              patch('ai_mapping.parse_completion', return_value={'mapping': {}}):
             detect_columns(['Mystery'], [['value']], 'bank', 'example-key', 'model', 'Sheet', provider='openrouter')
         self.assertEqual(completion.call_args.args[0].full_url, 'https://openrouter.ai/api/v1/chat/completions')
+        self.assertIn('response_format', json.loads(completion.call_args.args[0].data))
+
+    def test_free_nemotron_mapping_omits_response_format_and_keeps_validation(self):
+        valid = {'fields': [{'field': 'transaction_date', 'column': 1, 'confidence': 'high', 'reason': 'Date column'},
+                            {'field': 'signed_amount', 'column': 2, 'confidence': 'high', 'reason': 'Amount column'}],
+                 'extras': [], 'issues': [], 'currency_hint': None, 'date_hints': []}
+        body = {'id': 'r', 'model': 'nvidia/nemotron-3-ultra-550b-a55b:free',
+                'choices': [{'finish_reason': 'stop', 'message': {'content': json.dumps(valid)}}]}
+        with patch('ai_mapping.deterministic_analysis', return_value=None), \
+             patch('ai_mapping.request_completion', return_value=body) as completion:
+            result = detect_columns(['Mystery Date', 'Mystery Val'], [['2026-01-01', '100']], 'bank',
+                                    'example-key', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'Sheet', provider='openrouter')
+        sent = json.loads(completion.call_args.args[0].data)
+        self.assertNotIn('response_format', sent)
+        self.assertEqual(result['mapping'], {'transaction_date': '1: Mystery Date', 'signed_amount': '2: Mystery Val'})
+        # Groq and other models still receive response_format, and invalid Nemotron responses are still rejected.
+        bad = {'id': 'r', 'model': 'nvidia/nemotron-3-ultra-550b-a55b:free',
+               'choices': [{'finish_reason': 'stop', 'message': {'content': '{"fields":[]}'}}]}
+        with patch('ai_mapping.deterministic_analysis', return_value=None), \
+             patch('ai_mapping.request_completion', return_value=bad):
+            with self.assertRaises(ValueError):
+                detect_columns(['Mystery Date', 'Mystery Val'], [['2026-01-01', '100']], 'bank',
+                               'example-key', 'nvidia/nemotron-3-ultra-550b-a55b:free', 'Sheet', provider='openrouter')
 
 
 if __name__ == '__main__':

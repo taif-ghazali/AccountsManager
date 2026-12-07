@@ -1,40 +1,133 @@
-This is a very strong assessment. I agree with the central architectural qualification: the Knowledge Graph should initially be a derived, evidence-bearing projection over our existing relational ledger, not a new canonical financial store.
+# LedgerLens Final Polish: UI/UX & Presentation
 
-I want to proceed with this direction.
+## Objective
 
-A few additional considerations should be incorporated into the design:
+The core LedgerLens application is functionally complete. All five final engineering tasks have been implemented, and the complete test suite passes (552 tests).
 
-1. **Negative knowledge:** The graph should eventually represent rejected relationships, known conflicts, confirmed non-matches and other blocking evidence. We don't want the AI repeatedly proposing relationships that LedgerLens has already investigated and rejected.
+We are now conducting one final, strictly UI/UX-focused improvement pass to make LedgerLens look and feel like a polished, credible financial software product.
 
-2. **Reusable knowledge:** Longer term, verified customer identities, aliases, historical reference relationships and other evidence-backed knowledge should be reusable across reconciliation runs and imports. These assertions must remain traceable, correctable and subject to validity rules.
+The objective is to improve presentation, visual hierarchy, usability and consistency without changing the underlying functionality.
 
-3. **Explainability:** Every proposed or established relationship should be explainable through its supporting evidence, provenance, discovery mechanism and decision history.
+## 1. First: Audit the Existing Interface
 
-4. **Global consistency:** Preserve your proposed rule that graph partitioning never guarantees financial independence. Commit-time validation and transactional boundaries remain authoritative.
+Inspect the entire Streamlit application.
 
-5. **Benchmark integrity:** Keep deterministic-stub, live-AI and hybrid evaluations separate. We must not mistake an offline benchmark for actual model performance.
+Evaluate:
+- Overall visual identity and consistency.
+- Sidebar navigation and layout.
+- Dashboard and workbench presentation.
+- Invoice and bank transaction tables.
+- Import and column-mapping experience.
+- Reconciliation results and candidate matches.
+- Manual review and approval workflows.
+- Status indicators, warnings and error messages.
+- Spacing, typography, alignment and component hierarchy.
 
-### Implementation authorization
+Identify the most noticeable visual shortcomings.
 
-I approve the proposed architectural direction.
+Do not immediately start rewriting components. Understand the existing application first.
 
-Proceed with Milestone 1: Read-only Graph Projection.
+## 2. Establish a Consistent Visual Identity
 
-Then proceed to Milestone 2: Shadow Partition Planner, provided Milestone 1 passes its tests.
+Give LedgerLens a professional financial-software aesthetic.
 
-For these first two milestones:
+Design direction:
+- Clean, modern financial SaaS interface.
+- Restrained colour palette.
+- Clear typography and visual hierarchy.
+- Consistent spacing and alignment.
+- Subtle borders and separation between sections.
+- Consistent status colours for successful, pending, rejected and review-required states.
+- Professional tables and data presentation.
 
-- Do not modify allocation behaviour.
-- Do not introduce a persistent graph database.
-- Do not duplicate authoritative financial records or balances.
-- Do not introduce new AI requests.
-- Do not change Fresh/Continue semantics.
-- Preserve existing audit, evidence, reversal and decision-history behaviour.
+Avoid:
+- Excessive gradients.
+- Unnecessary animations.
+- Decorative clutter.
+- Oversized headings.
+- Excessive cards and containers.
+- Generic AI-generated dashboard aesthetics.
 
-The graph must be reproducible from the existing ledger and discovery mechanisms.
+The application should look credible in a professional product demonstration.
 
-The shadow planner should expose its proposed groups, dependencies, blockers, estimated request sizes and reasons for refusing to partition certain records.
+## 3. Improve the Main User Experience
 
-Before moving to staged AI orchestration, report the implementation, test results, limitations and any unresolved architectural decisions.
+Prioritise these areas:
 
-Let's build this incrementally. Correctness first, then scalability.
+**Dashboard**
+- Make the application's purpose immediately obvious.
+- Present reconciliation progress and important metrics clearly.
+- Improve the visual distinction between resolved transactions and items requiring attention.
+
+**Import experience**
+- Make importing invoices and bank statements intuitive.
+- Clearly communicate import status, detected columns and mapping requirements.
+- Improve the presentation of validation errors.
+
+**Reconciliation workbench**
+- Make transaction matching results easier to understand.
+- Clearly distinguish deterministic matches, AI-assisted suggestions and items requiring human review.
+- Present outstanding balances and allocation relationships clearly.
+- Improve table readability.
+
+**Review and approval**
+- Make manual review actions visually obvious.
+- Clearly distinguish approve, reject, confirm and reverse actions.
+- Display relevant evidence and financial information without overwhelming the user.
+- Preserve appropriate confirmation steps for consequential actions.
+
+## 4. Technical Constraints
+
+These constraints are NON-NEGOTIABLE.
+
+- Do not modify the reconciliation engine.
+- Do not modify allocation logic.
+- Do not modify authentication or authorization.
+- Do not modify database schemas or persistence logic.
+- Do not modify AI provider configuration or prompts.
+- Do not change business rules or financial calculations.
+- Do not introduce new features.
+- Do not introduce unnecessary dependencies.
+- Do not refactor unrelated modules.
+
+Prefer existing Streamlit capabilities, CSS and existing components.
+
+Any modifications must be limited to presentation and UI interaction.
+
+All existing functionality must remain intact.
+
+## 5. Execution Strategy
+
+1. Inspect the current UI and identify the highest-impact improvements.
+2. Implement a cohesive visual redesign with minimal changes.
+3. Test all existing workflows after the modifications.
+4. Run the complete test suite.
+5. Launch the application and inspect the actual rendered interface.
+6. Fix any visual regressions or functional issues introduced by the redesign.
+
+Do not stop at changing CSS without inspecting the rendered application.
+
+## 6. Final Deliverables
+
+Report:
+
+- Before/after UI improvements.
+- Screenshots of the major application screens.
+- Exact files changed.
+- Confirmation that no business logic was modified.
+- Complete test-suite results.
+- Any remaining visual limitations.
+
+## Definition of Done
+
+A new user should be able to open LedgerLens and immediately perceive it as a polished, coherent financial reconciliation application.
+
+The interface should be suitable for:
+- GitHub portfolio presentation.
+- Internship interviews.
+- A short product demonstration.
+- Screenshots in project documentation.
+
+**This is the final polish pass. Do not turn it into another development milestone.**
+
+Once completed, freeze the application. No further feature development.

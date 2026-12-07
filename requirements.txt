@@ -1,2 +1,2 @@
 openpyxl==3.1.5
-streamlit>=1.40,<2
+streamlit[auth]>=1.45,<2

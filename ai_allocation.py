@@ -9,12 +9,12 @@ from decimal import Decimal, InvalidOperation
 from ai_mapping import request_completion, unique_json_object
 from allocation_balances import balances
 from allocation_intelligence import _audit
-from matching import confirm_allocation, confirm_allocation_group, evidence_only_review, records
+from matching import confirm_allocation_group, evidence_only_review, records
 from server_config import ai_config, completion_url
 import uuid
 from time import perf_counter
 from reference_discovery import ReferenceIndex, reference_fields
-from bank_relationships import bank_relationship_state
+from bank_relationships import relationship_states
 from remittance_distribution import parse_distribution, inspect_evidence
 from customer_identity import identity_key
 from allocation_eligibility import assess_edge, plan_financial_group, assess_distribution_evidence, automatic_approval
@@ -44,7 +44,11 @@ source evidence. Reference candidates are deterministic hints, not proof; cite s
 Counterparty conflicts, ambiguous distributions, currency conflicts, suspected duplicates,
 or dates outside the window require review. Reject invalid amounts and incompatible
 directions. Remittance advice is supporting context, not authoritative allocation instructions. Automatic requires high confidence and strong corroborating evidence.
-Do not allocate based on a weak name or amount alone. Include no speculative proposals.'''
+Compare exact and fuzzy claims against both source records and competing payments; a
+fuzzy candidate is not proof. If a plausible relationship lacks the invoice reference
+in the transaction, request review and cite distinct evidence from both selected records.
+Do not allocate based on a weak name or amount alone. Include no speculative proposals.
+Your response is a proposal only; deterministic checks decide whether it can be committed.'''
 
 
 def current_scope(db, invoice_batch, bank_batch):
@@ -75,14 +79,19 @@ def build_context(db, invoice_batch, bank_batch, lookback, lookahead, scope_id=N
         WHERE ar.invoice_batch=? AND ar.bank_batch=? AND COALESCE(s.scope_id,'legacy')=?''', (invoice_batch, bank_batch, scope_id))]
     started = perf_counter()
     index = ReferenceIndex(context['invoices'])
+    relationship_map = relationship_states(db)
     for bank in context['transactions']:
-        bank['bank_relationships'] = bank_relationship_state(db, bank['record_id'])
+        bank['bank_relationships'] = relationship_map.get(bank['record_id'], {'relationships': [], 'blockers': ['Bank record unavailable']})
         bank['reference_candidates'] = index.discover(bank)
         bank['unrecognized_references'] = index.unrecognized(bank)
         bank['evidence_consistency'] = inspect_evidence(bank, index)
         bank['explicit_distribution'] = parse_distribution(bank)
     context['discovery_seconds'] = perf_counter() - started
     return context
+
+
+class RequestTooLarge(ValueError):
+    """The complete candidate context cannot safely fit the configured request limit."""
 
 
 def request_payload(context, model, *, max_content_chars=500000):
@@ -141,7 +150,7 @@ def request_payload(context, model, *, max_content_chars=500000):
     compact['active_allocations'] = list(active.values())
     content = json.dumps(compact, ensure_ascii=False, separators=(',', ':'))
     if max_content_chars is not None and len(content) > max_content_chars:
-        raise ValueError('The selected datasets exceed the supported AI request size; choose smaller imports. Relationships were not split across requests.')
+        raise RequestTooLarge('The selected datasets exceed the supported AI request size; choose smaller imports. Relationships were not split across requests.')
     payload = {'model': model, 'temperature': 0, 'max_completion_tokens': 16384,
                'messages': [{'role': 'system', 'content': PROMPT},
                             {'role': 'user', 'content': content}],
@@ -159,10 +168,27 @@ class ModelResponseError(ValueError):
         self.response = response
 
 
+def compact_request_payload(context, model, *, max_content_chars=500000):
+    """Build the same source-reference contract for partitioned and single requests."""
+    from staged_orchestration import COMPACT_PROMPT, _source_evidence_catalog
+    payload = request_payload(context, model, max_content_chars=None)
+    content = json.loads(payload['messages'][1]['content'])
+    content['evidence_sources'] = [{'id':key, 'record_id':item['record_id'], 'field':item['field']}
+                                   for key,item in _source_evidence_catalog(context).items()]
+    encoded = json.dumps(content, ensure_ascii=False, separators=(',', ':'))
+    if max_content_chars is not None and len(encoded) > max_content_chars:
+        raise RequestTooLarge('The selected datasets exceed the supported AI request size; choose smaller imports. Relationships were not split across requests.')
+    payload['messages'][0]['content'] = COMPACT_PROMPT
+    payload['messages'][1]['content'] = encoded
+    return payload
+
+
 def model_proposals(context, api_key, model, provider='groq'):
     if not api_key or not model:
         raise ValueError(f'AI allocation is unavailable: configure the {provider} API key and model.')
-    payload = request_payload(context, model)
+    payload = compact_request_payload(context, model)
+    if provider == 'openrouter' and model.endswith(':free'):
+        payload['provider'] = {'allow_fallbacks': False}
     request = urllib.request.Request(completion_url(provider),
         data=json.dumps(payload).encode(), headers={'Authorization': 'Bearer ' + api_key, 'Content-Type': 'application/json', 'User-Agent': 'LedgerLens/0.1'})
     body = request_completion(request)
@@ -179,7 +205,17 @@ def model_proposals(context, api_key, model, provider='groq'):
         raise
     except (KeyError, IndexError, TypeError, ValueError) as error:
         raise ModelResponseError('AI response was empty, malformed JSON, or had an invalid response envelope.', body) from error
-    return result['proposals'], {'model': body.get('model', model), 'response_id': body.get('id'), 'raw_response': body}
+    from staged_orchestration import _expand_compact_response
+    proposals = []
+    for item in result['proposals']:
+        try:
+            proposals.extend(_expand_compact_response({'proposals':[item]}, context, evidence_refs=True))
+        except (ValueError, TypeError) as error:
+            # Keep malformed items isolated so independent valid relationships survive.
+            proposals.append({'_compact_error': str(error), '_raw_proposal': item,
+                              'bank_record_id': item.get('bank_record_id') if isinstance(item, dict) else None})
+    return proposals, {'model': body.get('model', model), 'response_id': body.get('id'), 'raw_response': body,
+                                 'usage': body.get('usage', {})}
 
 
 def validate_proposals(proposals, context):
@@ -189,12 +225,23 @@ def validate_proposals(proposals, context):
     seen, proposal_ids = set(), set()
     accepted, diagnostics = [], []
     fields = {'invoice_record_id', 'bank_record_id', 'reference', 'amount', 'relationship_type', 'evidence', 'explanation', 'confidence', 'inconsistencies', 'recommendation'}
-    optional = {'proposal_id', 'group_id'}
+    optional = {'proposal_id', 'group_id', 'model_proposal_id', 'model_group_id', 'evidence_refs', 'abstention'}
     for index, p in enumerate(proposals):
         def reject(stage, reason):
             diagnostics.append({'index': index, 'stage': stage, 'result': 'rejected', 'reason': reason, 'proposal': p})
         if not isinstance(p, dict):
             reject('schema', 'Proposal must be an object')
+            continue
+        if '_compact_error' in p:
+            raw = p.get('_raw_proposal')
+            raw = raw if isinstance(raw, dict) else {}
+            inv, bank = raw.get('invoice_record_id'), raw.get('bank_record_id')
+            if isinstance(bank, str) and bank not in banks:
+                reject('record_id', f"Invalid bank_record_id {bank!r}; permitted bank IDs: {sorted(banks)}")
+            elif isinstance(inv, str) and inv not in invoices:
+                reject('record_id', f"Invalid invoice_record_id {inv!r}; permitted invoice IDs: {sorted(invoices)}")
+            else:
+                reject('schema', p['_compact_error'])
             continue
         missing, extra = fields - p.keys(), p.keys() - fields - optional
         if missing or extra:
@@ -203,6 +250,12 @@ def validate_proposals(proposals, context):
         if ('proposal_id' in p and (not isinstance(p['proposal_id'], str) or not p['proposal_id'].strip()) or
                 'group_id' in p and p['group_id'] is not None and (not isinstance(p['group_id'], str) or not p['group_id'].strip())):
             reject('schema', 'Invalid proposal or group identifier')
+            continue
+        if (any(k in p and (not isinstance(p[k], str) or not p[k].strip()) for k in ('model_proposal_id', 'model_group_id')) or
+            ('evidence_refs' in p and (not isinstance(p['evidence_refs'], list) or any(not isinstance(x,str) or not x.strip() for x in p['evidence_refs']))) or
+            ('abstention' in p and (p['abstention'] is not True or p.get('recommendation') != 'review' or
+                                     (p.get('invoice_record_id') is not None and p.get('bank_record_id') is not None)))):
+            reject('schema', 'Invalid proposal provenance or abstention')
             continue
         if p.get('proposal_id') in proposal_ids:
             reject('schema', f"Duplicate proposal_id {p['proposal_id']!r}")
@@ -336,18 +389,18 @@ def uses_remittance_advice(proposal, bank):
             return True
     return False
 
-def _review_unresolved_routes(db, invoice_batch, bank_batch, scope_id, run_id, routes, context, proposals):
+def _review_unresolved_routes(db, invoice_batch, bank_batch, scope_id, run_id, routes, context, proposals, *, oversized_fallback=False, force_review_banks=frozenset()):
     """Keep ambiguous omitted transactions visible even if the model says nothing."""
     proposed = {p.get('bank_record_id') for p in proposals if isinstance(p, dict)}
     review = []
     for bank in context['transactions']:
         bank_id = bank['record_id']
-        if bank_id not in (routes['fallback_banks'] | routes['unmatched_banks']) or bank_id in proposed:
+        if bank_id not in (routes['fallback_banks'] | routes['unmatched_banks']) or (bank_id in proposed and bank_id not in force_review_banks):
             continue
         candidates = bank.get('reference_candidates', [])
         strong = {c['invoice_record_id'] for c in candidates if c['match'] in ('exact', 'normalized')}
         problems = list(bank.get('evidence_consistency', {}).get('problems', []))
-        if bank_id not in routes['held_banks'] and len(strong) <= 1 and not problems and not bank.get('unrecognized_references') and not any(c['collision'] for c in candidates):
+        if bank_id not in force_review_banks and bank_id not in routes['held_banks'] and len(strong) <= 1 and not problems and not bank.get('unrecognized_references') and not any(c['collision'] for c in candidates):
             continue
         reference = 'Unresolved payment · ' + str(bank['normalized'].get('transaction_id') or bank_id)
         previous = db.execute("""SELECT ar.status FROM allocation_review ar LEFT JOIN ai_review_scope s ON s.review_id=ar.id
@@ -363,7 +416,10 @@ def _review_unresolved_routes(db, invoice_batch, bank_batch, scope_id, run_id, r
             if existing:
                 reference += ' · ' + run_id
             review_id = str(uuid.uuid4())
-            reasons = ['Unresolved or conflicting payment references require review', *problems]
+            reason = ('Partitioned AI fallback did not resolve this payment; review required'
+                      if oversized_fallback and bank_id in routes['fallback_banks']
+                      else 'Unresolved or conflicting payment references require review')
+            reasons = [reason, *problems]
             db.execute('INSERT INTO allocation_review VALUES (?,?,?,?,?,?,?,?,?)',
                        (review_id, invoice_batch, bank_batch, None, bank_id, reference, None, json.dumps(reasons), 'pending'))
             db.execute('INSERT INTO ai_review_scope VALUES (?,?,?)', (review_id, scope_id, run_id))
@@ -374,7 +430,7 @@ def _review_unresolved_routes(db, invoice_batch, bank_batch, scope_id, run_id, r
     return review
 
 
-def run(db, invoice_batch, bank_batch, lookback=30, lookahead=180, *, mode='continue', deterministic=False):
+def run(db, invoice_batch, bank_batch, lookback=30, lookahead=180, *, mode='continue', deterministic=False, review_ai=True):
     total_started = perf_counter()
     if type(lookback) is not int or type(lookahead) is not int or min(lookback, lookahead) < 0:
         raise ValueError('Date windows must be non-negative whole days.')
@@ -394,7 +450,18 @@ def run(db, invoice_batch, bank_batch, lookback=30, lookahead=180, *, mode='cont
     routing_seconds = perf_counter() - routing_started
     preparation_started = perf_counter()
     provider, key, model = ai_config()
-    prepared_request = request_payload(model_context, model)
+    oversized_fallback = False
+    try:
+        prepared_request = compact_request_payload(model_context, model)
+    except RequestTooLarge:
+        if routes is None:
+            raise
+        # Do not split a connected set of candidates or discard its context.
+        # Deterministic components can still be committed after validation;
+        # every unsent fallback payment is kept for human review.
+        oversized_fallback = True
+        prepared_request = {'status': 'not_sent', 'reason': 'Candidate context exceeds request limit',
+                            'fallback_transactions': len(routes['fallback_banks'])}
     request_preparation_seconds = perf_counter() - preparation_started
     db.execute('INSERT INTO ai_allocation_run VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)',
         (run_id, invoice_batch, bank_batch, datetime.now(timezone.utc).isoformat(), provider, model, 'running',
@@ -403,12 +470,28 @@ def run(db, invoice_batch, bank_batch, lookback=30, lookahead=180, *, mode='cont
     db.commit()
     stage = 'provider'
     try:
+        deterministic_allocations = []
+        deterministic_persistence_seconds = 0.0
+        if routes and routes['edges']:
+            for edge in routes['edges']:
+                edge['evidence'].update({'run_id': run_id, 'reconciliation_scope': scope_id})
+            persistence_started = perf_counter()
+            deterministic_allocations = confirm_allocation_group(db, routes['edges'], lookback, lookahead, decision_scope=scope_id)
+            deterministic_persistence_seconds = perf_counter() - persistence_started
+        provider_failure = None
         inference_started = perf_counter()
-        if routes is not None and not routes['fallback_banks']:
+        if routes is not None and (not routes['fallback_banks'] or oversized_fallback):
             proposals, meta = [], {'model': model, 'response_id': None}
             inference_seconds = 0.0
         else:
-            proposals, meta = model_proposals(model_context, key, model, provider)
+            try:
+                proposals, meta = model_proposals(model_context, key, model, provider)
+            except Exception as error:
+                if routes is None:
+                    raise
+                provider_failure = str(error)
+                proposals, meta = [], {'model': model, 'response_id': None, 'usage': {'error': provider_failure}}
+                routes['held_banks'] = routes['held_banks'] | routes['fallback_banks']
             inference_seconds = perf_counter() - inference_started
         stage = 'schema'
         db.execute('UPDATE ai_allocation_run SET response_json=?, proposals_json=? WHERE id=?',
@@ -425,31 +508,79 @@ def run(db, invoice_batch, bank_batch, lookback=30, lookahead=180, *, mode='cont
         db.execute('UPDATE ai_allocation_run SET validation_json=? WHERE id=?', (json.dumps(diagnostics, ensure_ascii=False), run_id))
         db.commit()
         apply_started = perf_counter()
-        deterministic_allocations = []
-        deterministic_persistence_seconds = 0.0
-        if routes and routes['edges']:
-            for edge in routes['edges']:
-                edge['evidence'].update({'run_id': run_id, 'reconciliation_scope': scope_id})
-            persistence_started = perf_counter()
-            deterministic_allocations = confirm_allocation_group(db, routes['edges'], lookback, lookahead, decision_scope=scope_id)
-            deterministic_persistence_seconds = perf_counter() - persistence_started
+        partition_metrics = {}
+        partition_sent_banks = set()
+        force_review_banks = set()
+        if oversized_fallback:
+            force_review_banks = set(routes['fallback_banks'])
+            try:
+                from staged_orchestration import configured_provider, orchestrate
+                live_provider, partition_model = configured_provider()
+                report = orchestrate(db, invoice_batch, bank_batch, provider=live_provider,
+                                     model=partition_model, lookback=lookback, lookahead=lookahead,
+                                     scope_id=scope_id, max_provider_calls=8,
+                                     allowed_transaction_ids=routes['fallback_banks'], compact_output=True)
+                for outcome in report['outcomes']:
+                    item = outcome.get('proposal')
+                    if isinstance(item, dict) and item.get('abstention') is True:
+                        _audit(db, (invoice_batch, bank_batch), {'event':'AI abstained', 'run_id':run_id,
+                            'reconciliation_scope':scope_id, 'proposal':item})
+                db.commit()
+                import copy
+                partition_metrics = copy.deepcopy(getattr(live_provider, 'metrics', {}))
+                partition_metrics.update({'calls': report.get('provider_attempts', 0),
+                    'failed': report.get('provider_failures', 0), 'timeouts': report.get('provider_timeouts', 0),
+                    'observed_wait_seconds': report.get('provider_wait_seconds', 0.0),
+                    'requests': report.get('request_measurements', [])})
+                partition_sent_banks = set(report.get('provider_bank_ids', [])) & routes['fallback_banks']
+                unsafe = set()
+                for outcome in report['outcomes']:
+                    if outcome['outcome'] in ('blocked', 'needs_review', 'rejected') or outcome.get('review_reasons'):
+                        unsafe.update(outcome.get('record_ids', []))
+                        if isinstance(outcome.get('proposal'), dict):
+                            unsafe.add(outcome['proposal'].get('bank_record_id'))
+                proposals = [o['proposal'] for o in report['outcomes']
+                             if isinstance(o.get('proposal'), dict) and (o['outcome'] == 'validated' or
+                                 (o['outcome'] == 'needs_review' and o.get('stage') == 'validation'
+                                  and o.get('reason') == 'Invoice reference is absent from the transaction'
+                                  and o.get('proposal', {}).get('recommendation') == 'review'))
+                             and isinstance(o['proposal'].get('proposal_id'), str)
+                             and o['proposal']['proposal_id'].strip()
+                             and o['proposal'].get('bank_record_id') in routes['fallback_banks']]
+                routes['held_banks'] = routes['held_banks'] | (unsafe & routes['fallback_banks'])
+                invoices, banks, eligible, diagnostics = validate_proposals(proposals, model_context)
+                force_review_banks -= {p['bank_record_id'] for p in eligible}
+                db.execute('UPDATE ai_allocation_run SET proposals_json=?, validation_json=? WHERE id=?',
+                           (json.dumps(proposals, ensure_ascii=False), json.dumps(diagnostics, ensure_ascii=False), run_id))
+                db.commit()
+            except Exception as error:
+                partition_metrics = {'error': str(error)}
+                routes['held_banks'] = routes['held_banks'] | routes['fallback_banks']
+            meta['usage'] = partition_metrics
         # Check duplicate transaction IDs against the entire selected import,
         # even though the provider only sees the unresolved subset.
         all_banks = {r['record_id']: r for r in context['transactions'] if r['accepted'] and r['balance'] and r['balance']['valid']}
-        result = _apply_proposals(db, invoice_batch, bank_batch, lookback, lookahead, eligible, meta, invoices, all_banks, run_id, diagnostics, scope_id, require_reference_for_auto=deterministic, held_banks=routes['held_banks'] if routes else set())
+        result = _apply_proposals(db, invoice_batch, bank_batch, lookback, lookahead, eligible, meta, invoices, all_banks, run_id, diagnostics, scope_id, review_ai=review_ai, require_reference_for_auto=deterministic, held_banks=routes['held_banks'] if routes else set())
         if routes is not None:
+            if oversized_fallback:
+                handled = {p.get('bank_record_id') for p in result['review'] if isinstance(p, dict)}
+                if result['executed']:
+                    placeholders = ','.join('?' for _ in result['executed'])
+                    handled.update(row['bank_record_id'] for row in db.execute(
+                        f'SELECT bank_record_id FROM allocation WHERE id IN ({placeholders})', result['executed']))
+                force_review_banks = set(routes['fallback_banks']) - handled
             if deterministic_allocations:
                 stored = db.execute('SELECT outcomes_json FROM ai_allocation_run WHERE id=?', (run_id,)).fetchone()
                 outcomes = json.loads(stored['outcomes_json'])
                 for edge, allocation_id in zip(routes['edges'], deterministic_allocations):
                     outcomes.append({'invoice_record_id': edge['invoice_id'], 'bank_record_id': edge['bank_id'],
-                                     'state': 'confirmed', 'reason': 'Deterministic reference validation passed',
+                                     'state': 'confirmed', 'decision': 'AUTO_ACCEPT', 'reason': 'Deterministic reference validation passed',
                                      'source': 'deterministic', 'allocation_id': allocation_id})
                 db.execute('UPDATE ai_allocation_run SET outcomes_json=? WHERE id=?', (json.dumps(outcomes), run_id))
                 _audit(db, (invoice_batch, bank_batch), {'event':'Deterministic allocations confirmed', 'run_id':run_id,
                        'reconciliation_scope':scope_id, 'allocations':deterministic_allocations})
                 db.commit()
-            result['review'].extend(_review_unresolved_routes(db, invoice_batch, bank_batch, scope_id, run_id, routes, context, proposals))
+            result['review'].extend(_review_unresolved_routes(db, invoice_batch, bank_batch, scope_id, run_id, routes, context, proposals, oversized_fallback=oversized_fallback, force_review_banks=force_review_banks))
             result['executed'] = deterministic_allocations + result['executed']
             result['deterministic_allocations'] = deterministic_allocations
             reviewed_banks = {p.get('bank_record_id') for p in result['review']}
@@ -474,18 +605,26 @@ def run(db, invoice_batch, bank_batch, lookback=30, lookahead=180, *, mode='cont
                     method, state = 'Not routed', 'Ineligible or already settled'
                 result['routing_details'].append({'Transaction': record['normalized'].get('transaction_id') or bank_id,
                                                   'Route': method, 'Outcome': state})
+            sent_banks = (partition_sent_banks if oversized_fallback
+                          else (routes['fallback_banks'] if key or not provider_failure else set()))
             result['routing'] = {'total_transactions': routes['total_transactions'],
                                  'transactions_considered': routes['processed'],
                                  'ineligible_or_closed': routes['total_transactions'] - routes['processed'],
                                  'resolved_without_ai': len(routes['resolved_banks']),
-                                 'sent_to_ai': len(routes['fallback_banks']),
+                                 'sent_to_ai': len(sent_banks),
+                                 'fallback_transactions': len(routes['fallback_banks']),
                                  'unmatched_without_ai': len(routes['unmatched_banks'] - reviewed_banks),
                                  'manual_review_transactions': len(reviewed_banks),
-                                 'ai_without_proposal': len(routes['fallback_banks'] - proposed_banks),
-                                 'ai_calls': int(bool(routes['fallback_banks']))}
+                                 'ai_without_proposal': len(sent_banks - proposed_banks),
+                                 'ai_calls': partition_metrics.get('calls', 0) if oversized_fallback else int(bool(sent_banks)),
+                                 'provider_failure': provider_failure,
+                                 'fallback_request_too_large': oversized_fallback}
 
         apply_seconds = perf_counter() - apply_started
         result['proposals'] = proposals
+        result['usage'] = meta.get('usage', {})
+        if result['usage']:
+            _audit(db, (invoice_batch, bank_batch), {'event': 'AI provider usage', 'run_id': run_id, 'usage': result['usage']})
         result['timings'] = {'discovery_seconds': context['discovery_seconds'], 'request_preparation_seconds': request_preparation_seconds,
                              'inference_request_seconds': inference_seconds, 'validation_and_persistence_seconds': apply_seconds,
                              'deterministic_routing_seconds': routing_seconds, 'deterministic_persistence_seconds': deterministic_persistence_seconds if deterministic else 0.0, 'total_seconds': perf_counter() - total_started}
@@ -509,10 +648,11 @@ def run(db, invoice_batch, bank_batch, lookback=30, lookahead=180, *, mode='cont
         raise
 
 
-def _apply_proposals(db, invoice_batch, bank_batch, lookback, lookahead, proposals, meta, invoices, banks, run_id, diagnostics, scope_id, *, require_reference_for_auto=False, held_banks=frozenset()):
+def _apply_proposals(db, invoice_batch, bank_batch, lookback, lookahead, proposals, meta, invoices, banks, run_id, diagnostics, scope_id, *, review_ai=True, require_reference_for_auto=False, held_banks=frozenset()):
     result = {'executed': [], 'review': [], 'rejected': [], 'proposals': proposals, 'model': meta['model'],
               'response_id': meta.get('response_id'), 'run_id': run_id}
-    outcomes = [{'state': d['result'], 'reason': d['reason'], 'stage': d['stage'], 'proposal': d['proposal']}
+    outcomes = [{'state': d['result'], 'reason': d['reason'], 'stage': d['stage'], 'proposal': d['proposal'],
+                 **({'decision': 'UNMATCHED'} if d['result'] == 'unmatched' else {})}
                 for d in diagnostics if d['result'] != 'passed']
     result['rejected'].extend(d for d in diagnostics if d['result'] == 'rejected')
     result['unmatched'] = [d for d in diagnostics if d['result'] == 'unmatched']
@@ -520,8 +660,11 @@ def _apply_proposals(db, invoice_batch, bank_batch, lookback, lookahead, proposa
     db.commit()
 
     def log(p, state, reason, allocation_id=None):
-        outcomes.append({'invoice_record_id': p.get('invoice_record_id'), 'bank_record_id': p.get('bank_record_id'),
-                         'state': state, 'reason': reason, 'allocation_id': allocation_id})
+        outcome = {'invoice_record_id': p.get('invoice_record_id'), 'bank_record_id': p.get('bank_record_id'),
+                   'state': state, 'reason': reason, 'allocation_id': allocation_id}
+        if state in ('confirmed', 'review'):
+            outcome['decision'] = 'AUTO_ACCEPT' if state == 'confirmed' else 'HUMAN_REVIEW'
+        outcomes.append(outcome)
         db.execute('UPDATE ai_allocation_run SET outcomes_json=? WHERE id=?', (json.dumps(outcomes, ensure_ascii=False), run_id))
         db.commit()
     # Connected components keep multi-payment/multi-invoice groups atomic. Only
@@ -630,6 +773,14 @@ def _apply_proposals(db, invoice_batch, bank_batch, lookback, lookahead, proposa
             result['rejected'].append(p)
             log(p, 'rejected', fatal)
             continue
+        if inv:
+            instructions = [x for x in bank.get('evidence_consistency', {}).get('instructions', [])
+                            if x.get('invoice_record_id') == inv['record_id'] and x.get('amount') is not None]
+            if not instructions:
+                payment_remaining = Decimal(bank['balance']['remaining'])
+                invoice_remaining = Decimal(inv['balance']['remaining'])
+                if Decimal(p['amount']) not in (payment_remaining, min(payment_remaining, invoice_remaining)):
+                    reasons.append('Proposed amount is not supported by an explicit payment instruction or remaining balances')
         if p['recommendation'] != 'automatic' or p['confidence'] != 'high':
             reasons.append('AI recommends review or has less than high confidence')
         pending = db.execute('''SELECT ar.reasons FROM allocation_review ar LEFT JOIN ai_review_scope s ON s.review_id=ar.id
@@ -669,21 +820,15 @@ def _apply_proposals(db, invoice_batch, bank_batch, lookback, lookahead, proposa
                     current = next((x for x in balances(db, invoice_batch) if x['id'] == inv['record_id']), None)
                     if current and current['valid']:
                         amount = min(amount, current['remaining'])
-                allocation = confirm_allocation(db, inv['record_id'], bank['record_id'], amount, lookback, lookahead,
-                    evidence_override={'method': 'ai_allocation', 'model': meta['model'], 'response_id': meta['response_id'], 'run_id': run_id,
-                                       'reconciliation_scope': scope_id, 'proposal': p, 'allocated_amount': str(amount)},
-                    supersede_evidence_reviews=True, decision_scope=scope_id)
+                allocation, = confirm_allocation_group(db, [{'invoice_id': inv['record_id'], 'bank_id': bank['record_id'],
+                    'amount': str(amount), 'evidence': {'method': 'ai_allocation', 'model': meta['model'],
+                    'response_id': meta.get('response_id'), 'run_id': run_id, 'reconciliation_scope': scope_id,
+                    'proposal': p, 'allocated_amount': str(amount)}}], lookback, lookahead, decision_scope=scope_id)
                 result['executed'].append(allocation)
                 log(p, 'confirmed', 'Financial validation passed', allocation)
                 continue
             except ValueError as error:
-                if str(error) in ('A dependent transaction has an unresolved review.',
-                                  'A transaction-level unresolved review prevents automatic allocation.'):
-                    reasons.append(str(error))
-                else:
-                    result['rejected'].append({'proposal': p, 'reason': str(error)})
-                    log(p, 'rejected', str(error))
-                    continue
+                reasons.append('Automatic commit validation: ' + str(error))
         reason_details = [*reasons, 'AI explanation: ' + p['explanation'], 'AI evidence: ' + '; '.join(p['evidence'])]
         if pending:
             # Preserve the existing decision and avoid creating duplicate reviews

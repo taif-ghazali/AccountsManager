@@ -1,0 +1,3742 @@
+{
+  "benchmark": "ledgerlens-staged-deterministic-v1",
+  "path": "legacy",
+  "state": "confirmed allocations in an in-memory ledger; offline empty provider",
+  "configuration": {
+    "lookback_days": 30,
+    "lookahead_days": 180,
+    "max_request_chars": 100000,
+    "provider": "offline empty stub",
+    "import_mapping": "benchmark_shadow._import",
+    "mode": "empty in-memory ledger"
+  },
+  "input_sha256": {
+    "invoices.csv": "ffa2610975818732927949aa5bc2a599fa4c3a7d5818609fac4635f49069507b",
+    "bank_transactions.csv": "5369f1c415d00f452473eec7a8efcff2a529035f98b731ebc2e12878690c50a3",
+    "ground_truth_allocations.csv": "38da33396252c81c4a6b05def5b4247cdd45d8a2b48b674294a83e90ca68f390"
+  },
+  "git_head": "90eea8efc72ea862d32dbb7b6a7322354e748401",
+  "python": "3.12.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "dependency_versions": {
+    "openpyxl": "3.1.5",
+    "streamlit": "1.65.0",
+    "pandas": "2.2.2"
+  },
+  "source_sha256": {
+    "aggregate_reasoning.py": "fb2cabb25aa002dba569bfe01dcc3276271a6afbe9107fe541f8f9dc7d3db162",
+    "ai_allocation.py": "4ca9cc29dcf0654fabb31bf76b933d1c12a8c9e4d91cf993483f6bf06d672fc6",
+    "ai_mapping.py": "f7cd5521f2b09d1eddd369966f37e260485385d3e8b291bf82b19ed6c12e167e",
+    "allocation_balances.py": "3cd6c9b9ef5a9e83fef43084da35c4604a83cc7695f62457544b71a4a1dc942b",
+    "allocation_eligibility.py": "ac66a7dab59d01836d5ccd3580a01c86dafac1c046e37852e82b7fba84aadd55",
+    "allocation_intelligence.py": "e554b8b5eda6d498515edb03a5d755689cf4e914e1fdcb6308ec0a22be82e49b",
+    "analyze_routing.py": "5aee0f6b5b76c1aca24b59cae72e1301e30af3ef551d96a51f52e70ac79df482",
+    "app.py": "a0385a8c415616537d9264d84f7dc229787b977645538ef497b5a31163e19d13",
+    "bank_relationships.py": "ac0ff51eebf7b612ef8b373de13e2aba58b73d5bc9b23167a173e0f56bb36252",
+    "bank_validation.py": "bc893b19a81d558ed135e72af04c5d827fef2ff71a3e984694f8675576772478",
+    "batch_export.py": "0002187e09a9ceee4b19c529ab0ca0415d9b7340e4c620fce9a1e423d05be218",
+    "benchmark.py": "a68796f0a9dbb2d8baddb3c76fb08bd3832612cbdff6c569c2af141a42cbce52",
+    "benchmark_claim_quality.py": "c95671ef3fb4212097955334df190b6b76fe3ae37382f84ac0c96fa9fe11812d",
+    "benchmark_deterministic.py": "fb9bd7ee37a962c69d648e4789a7243b59e625a1e7de400823e4aa41f4171f24",
+    "benchmark_free_providers.py": "1b82ca611a03ca1afc28ff53104e1623e5d35c4422ffd7e6d7a9581c0b79d677",
+    "benchmark_live.py": "79ed46f4e80b63619859f2ae1274d9ea37726ab0ded05c5551e9e8df9a2eb67e",
+    "benchmark_m33.py": "5a80eed27c888e6f86fc53836db5385bb65915e7d1514d88528c4e01791201f8",
+    "benchmark_orchestration.py": "7b01f801611e680c66e0b7b98a54cf425e434829e56f3fe26f1c8f1a70e1caa0",
+    "benchmark_provider_efficiency.py": "8ffd3118b2c2ad6c20714925bd09460f4903db5fbdfbd5abc4ef45ca2762d0f2",
+    "benchmark_shadow.py": "cc4b37600b29fdc2b9f9f0f1ad5222f9b1a6d064b0ba6dc116feaf1fdb3f2083",
+    "canonical_benchmark.py": "5846a44932bcc63bce92312e98874a56dfed3e06061522b5309c9b606519a268",
+    "csv_ingestion.py": "5a6ee8c63832138b2ad654c4d698d612d10e56f61d151bc4e8d0f17b9c146cc1",
+    "currency_detection.py": "63d869d44db4db8a9dc42326abc604f743729ff105f57b9bc058b26449b40ac9",
+    "customer_identity.py": "e4c656c82a993f042cfe0e5c4486f0dac5289c4cababadfe1f2a63e1a27420e9",
+    "demo_staged_orchestration.py": "0017e7d9457348d9f9ab6ce4d565be82e74496a30af9adcd3db94e31e8a8516a",
+    "deterministic_routing.py": "e99b856759b43c1d20c6cb850bb93d6d8cde4f9caf81efa55d2c50c115dc5a05",
+    "development_reset.py": "d2d8dd6d57144c146f3ce30285c633522c28bb49b6044daf28edde29141edadf",
+    "import_history_ui.py": "3525f0c18c33ac663abd7d253cdfaad93f855398256e28d1b497e6ae527b44b0",
+    "knowledge_graph.py": "7ca388aaf9e85d6e893db23294ff31d7187d8fe2df0b3a022e7ac023dc427708",
+    "ledger.py": "b9d07b56fb77cb379139052ceb5e120bdfe923697af56f9dbc79b85da12ebe6c",
+    "m35_pilot.py": "bff7614874baf7ed72af641d8e02985004918172033ad17217afbf908ea0ddd5",
+    "m4_commit.py": "af81c2f70b1d6f74b3d1fb19fedc564af391a2e06e5af92aebc83b9d05c82f6a",
+    "mapping.py": "59ed68e2df79091a40d20625a7d345332314f5195471ff9a9efd3df0186f0d18",
+    "matching.py": "86bd77d1c677ff2fde200ce1cde7846b1e0e094910e44820bed7cc500694501c",
+    "normalization.py": "ab4937e305445070372f8c7497beef88e6b442e5df69ac9f92ae9720f32e2951",
+    "offline_mvp_temp.py": "2e7fbcf067bc0ca9cdfc21b4c7f909bc11d4512bc4fe5775e38bf69d0b9c8ebc",
+    "presentation.py": "f7e02b8de0e40573193cef8e9928e2939e10ff21ba83dc7cc3cea79df8a45c4e",
+    "proposal_review.py": "1a8a301b756945182e0f56ea6f82076d6340f95015e170101d5c5ad5758e8b90",
+    "reconciliation.py": "4c3bf9cbd6e5eddcc024892d8bcf048751fcd7da9e84b3b3667abcdee75e0528",
+    "record_schema.py": "1edcd01d54468850cac8083636e1917120b028bd7504107d804966c693a1ae43",
+    "reference_discovery.py": "92e66f3ce336afaa6eb58ee2a5fcf50f424f9fc48cc03a8db9f96daa0d33d6f5",
+    "remittance_distribution.py": "63703a0037e5fcbfc0e27feb4383bfe12341d5d41cfd00ca7aa7236328fa18f6",
+    "review_authorization.py": "2a23a5387cbbc8e0d5d82ac9729978eb8bd471bae17f46649b75d8eee62a1ade",
+    "server_config.py": "f55216bff642475481f1a1b84ea5a10fb4675a7b7146ec7cef797f12c4c3091b",
+    "shadow_partition.py": "173df5ba08d777d97223f41e2788047e4c5cf5a686e8a7b86513879555a8824b",
+    "staged_orchestration.py": "5156c1f5678d387263c3b3153e02d09b1296a9bb1d7d7a8f8cfe2bb8aa589e3c",
+    "stress_evaluation.py": "50fcc3a08db72a0352312321dd0e4bbcbdc5efd55d993ba67efd796d08a23f45",
+    "stress_pilot.py": "2c57ee4f074209a77b1e985112b693927ade6d4be80b6a1125522c1774a32bbc",
+    "workbench.py": "9f1ee9556fb983756b6c01d0b2159b5d5a7ef2733ee72b18aa702a3ff040fa61"
+  },
+  "metrics": {
+    "expected": 730,
+    "predictions": 356,
+    "correct": 356,
+    "false_positives": 0,
+    "false_negatives": 374,
+    "precision": 1.0,
+    "recall": 0.4876712328767123,
+    "duplicate_relationships": 0,
+    "incorrect": [],
+    "missed": [
+      {
+        "transaction_id": "TXN-0016",
+        "invoice_id": "INV-0016",
+        "expected_amount": "18091.0"
+      },
+      {
+        "transaction_id": "TXN-0028",
+        "invoice_id": "INV-0028",
+        "expected_amount": "92574.0"
+      },
+      {
+        "transaction_id": "TXN-0045",
+        "invoice_id": "INV-0045",
+        "expected_amount": "24588.0"
+      },
+      {
+        "transaction_id": "TXN-0056",
+        "invoice_id": "INV-0056",
+        "expected_amount": "117554.0"
+      },
+      {
+        "transaction_id": "TXN-0076",
+        "invoice_id": "INV-0076",
+        "expected_amount": "117528.0"
+      },
+      {
+        "transaction_id": "TXN-0153",
+        "invoice_id": "INV-0105",
+        "expected_amount": "26250.0"
+      },
+      {
+        "transaction_id": "TXN-0154",
+        "invoice_id": "INV-0105",
+        "expected_amount": "18750.0"
+      },
+      {
+        "transaction_id": "TXN-0155",
+        "invoice_id": "INV-0105",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0219",
+        "invoice_id": "INV-0127",
+        "expected_amount": "52500.0"
+      },
+      {
+        "transaction_id": "TXN-0220",
+        "invoice_id": "INV-0127",
+        "expected_amount": "37500.0"
+      },
+      {
+        "transaction_id": "TXN-0221",
+        "invoice_id": "INV-0127",
+        "expected_amount": "60000.0"
+      },
+      {
+        "transaction_id": "TXN-0288",
+        "invoice_id": "INV-0150",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0289",
+        "invoice_id": "INV-0150",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0290",
+        "invoice_id": "INV-0150",
+        "expected_amount": "48000.0"
+      },
+      {
+        "transaction_id": "TXN-0291",
+        "invoice_id": "INV-0151",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0291",
+        "invoice_id": "INV-0152",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0291",
+        "invoice_id": "INV-0153",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0292",
+        "invoice_id": "INV-0154",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0292",
+        "invoice_id": "INV-0155",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0292",
+        "invoice_id": "INV-0156",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0293",
+        "invoice_id": "INV-0157",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0293",
+        "invoice_id": "INV-0158",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0293",
+        "invoice_id": "INV-0159",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0294",
+        "invoice_id": "INV-0160",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0294",
+        "invoice_id": "INV-0161",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0294",
+        "invoice_id": "INV-0162",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0295",
+        "invoice_id": "INV-0163",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0295",
+        "invoice_id": "INV-0164",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0295",
+        "invoice_id": "INV-0165",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0296",
+        "invoice_id": "INV-0166",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0296",
+        "invoice_id": "INV-0167",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0296",
+        "invoice_id": "INV-0168",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0297",
+        "invoice_id": "INV-0169",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0297",
+        "invoice_id": "INV-0170",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0297",
+        "invoice_id": "INV-0171",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0298",
+        "invoice_id": "INV-0172",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0298",
+        "invoice_id": "INV-0173",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0298",
+        "invoice_id": "INV-0174",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0299",
+        "invoice_id": "INV-0175",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0299",
+        "invoice_id": "INV-0176",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0299",
+        "invoice_id": "INV-0177",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0300",
+        "invoice_id": "INV-0178",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0300",
+        "invoice_id": "INV-0179",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0300",
+        "invoice_id": "INV-0180",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0301",
+        "invoice_id": "INV-0181",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0301",
+        "invoice_id": "INV-0182",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0301",
+        "invoice_id": "INV-0183",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0302",
+        "invoice_id": "INV-0184",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0302",
+        "invoice_id": "INV-0185",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0302",
+        "invoice_id": "INV-0186",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0303",
+        "invoice_id": "INV-0187",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0303",
+        "invoice_id": "INV-0188",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0303",
+        "invoice_id": "INV-0189",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0304",
+        "invoice_id": "INV-0190",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0304",
+        "invoice_id": "INV-0191",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0304",
+        "invoice_id": "INV-0192",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0305",
+        "invoice_id": "INV-0193",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0305",
+        "invoice_id": "INV-0194",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0305",
+        "invoice_id": "INV-0195",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0306",
+        "invoice_id": "INV-0196",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0306",
+        "invoice_id": "INV-0197",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0306",
+        "invoice_id": "INV-0198",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0307",
+        "invoice_id": "INV-0199",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0307",
+        "invoice_id": "INV-0200",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0307",
+        "invoice_id": "INV-0201",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0308",
+        "invoice_id": "INV-0202",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0308",
+        "invoice_id": "INV-0203",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0308",
+        "invoice_id": "INV-0204",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0309",
+        "invoice_id": "INV-0205",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0309",
+        "invoice_id": "INV-0206",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0309",
+        "invoice_id": "INV-0207",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0310",
+        "invoice_id": "INV-0208",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0310",
+        "invoice_id": "INV-0209",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0310",
+        "invoice_id": "INV-0210",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0311",
+        "invoice_id": "INV-0211",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0311",
+        "invoice_id": "INV-0212",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0311",
+        "invoice_id": "INV-0213",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0312",
+        "invoice_id": "INV-0214",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0312",
+        "invoice_id": "INV-0215",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0312",
+        "invoice_id": "INV-0216",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0313",
+        "invoice_id": "INV-0217",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0313",
+        "invoice_id": "INV-0218",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0313",
+        "invoice_id": "INV-0219",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0314",
+        "invoice_id": "INV-0220",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0314",
+        "invoice_id": "INV-0221",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0314",
+        "invoice_id": "INV-0222",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0315",
+        "invoice_id": "INV-0223",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0315",
+        "invoice_id": "INV-0224",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0315",
+        "invoice_id": "INV-0225",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0316",
+        "invoice_id": "INV-0226",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0316",
+        "invoice_id": "INV-0227",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0316",
+        "invoice_id": "INV-0228",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0317",
+        "invoice_id": "INV-0229",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0317",
+        "invoice_id": "INV-0230",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0317",
+        "invoice_id": "INV-0231",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0318",
+        "invoice_id": "INV-0232",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0318",
+        "invoice_id": "INV-0233",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0318",
+        "invoice_id": "INV-0234",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0319",
+        "invoice_id": "INV-0235",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0319",
+        "invoice_id": "INV-0236",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0319",
+        "invoice_id": "INV-0237",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0320",
+        "invoice_id": "INV-0238",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0320",
+        "invoice_id": "INV-0239",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0320",
+        "invoice_id": "INV-0240",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0321",
+        "invoice_id": "INV-0241",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0321",
+        "invoice_id": "INV-0242",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0321",
+        "invoice_id": "INV-0243",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0322",
+        "invoice_id": "INV-0244",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0322",
+        "invoice_id": "INV-0245",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0322",
+        "invoice_id": "INV-0246",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0323",
+        "invoice_id": "INV-0247",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0323",
+        "invoice_id": "INV-0248",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0323",
+        "invoice_id": "INV-0249",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0324",
+        "invoice_id": "INV-0250",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0324",
+        "invoice_id": "INV-0251",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0324",
+        "invoice_id": "INV-0252",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0325",
+        "invoice_id": "INV-0253",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0325",
+        "invoice_id": "INV-0254",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0325",
+        "invoice_id": "INV-0255",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0326",
+        "invoice_id": "INV-0256",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0326",
+        "invoice_id": "INV-0257",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0326",
+        "invoice_id": "INV-0258",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0327",
+        "invoice_id": "INV-0259",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0327",
+        "invoice_id": "INV-0260",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0327",
+        "invoice_id": "INV-0261",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0328",
+        "invoice_id": "INV-0262",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0328",
+        "invoice_id": "INV-0263",
+        "expected_amount": "15000.0"
+      },
+      {
+        "transaction_id": "TXN-0328",
+        "invoice_id": "INV-0264",
+        "expected_amount": "35000.0"
+      },
+      {
+        "transaction_id": "TXN-0329",
+        "invoice_id": "INV-0265",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0329",
+        "invoice_id": "INV-0266",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0329",
+        "invoice_id": "INV-0267",
+        "expected_amount": "51000.0"
+      },
+      {
+        "transaction_id": "TXN-0330",
+        "invoice_id": "INV-0268",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0330",
+        "invoice_id": "INV-0269",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0330",
+        "invoice_id": "INV-0270",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0331",
+        "invoice_id": "INV-0271",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0332",
+        "invoice_id": "INV-0271",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0332",
+        "invoice_id": "INV-0272",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0333",
+        "invoice_id": "INV-0272",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0334",
+        "invoice_id": "INV-0273",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0335",
+        "invoice_id": "INV-0273",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0335",
+        "invoice_id": "INV-0274",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0336",
+        "invoice_id": "INV-0274",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0337",
+        "invoice_id": "INV-0275",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0338",
+        "invoice_id": "INV-0275",
+        "expected_amount": "16000.0"
+      },
+      {
+        "transaction_id": "TXN-0338",
+        "invoice_id": "INV-0276",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0339",
+        "invoice_id": "INV-0276",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0340",
+        "invoice_id": "INV-0277",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0341",
+        "invoice_id": "INV-0277",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0341",
+        "invoice_id": "INV-0278",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0342",
+        "invoice_id": "INV-0278",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0343",
+        "invoice_id": "INV-0279",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0344",
+        "invoice_id": "INV-0279",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0344",
+        "invoice_id": "INV-0280",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0345",
+        "invoice_id": "INV-0280",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0346",
+        "invoice_id": "INV-0281",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0347",
+        "invoice_id": "INV-0281",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0347",
+        "invoice_id": "INV-0282",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0348",
+        "invoice_id": "INV-0282",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0349",
+        "invoice_id": "INV-0283",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0350",
+        "invoice_id": "INV-0283",
+        "expected_amount": "16000.0"
+      },
+      {
+        "transaction_id": "TXN-0350",
+        "invoice_id": "INV-0284",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0351",
+        "invoice_id": "INV-0284",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0352",
+        "invoice_id": "INV-0285",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0353",
+        "invoice_id": "INV-0285",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0353",
+        "invoice_id": "INV-0286",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0354",
+        "invoice_id": "INV-0286",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0355",
+        "invoice_id": "INV-0287",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0356",
+        "invoice_id": "INV-0287",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0356",
+        "invoice_id": "INV-0288",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0357",
+        "invoice_id": "INV-0288",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0358",
+        "invoice_id": "INV-0289",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0359",
+        "invoice_id": "INV-0289",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0359",
+        "invoice_id": "INV-0290",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0360",
+        "invoice_id": "INV-0290",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0361",
+        "invoice_id": "INV-0291",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0362",
+        "invoice_id": "INV-0291",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0362",
+        "invoice_id": "INV-0292",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0363",
+        "invoice_id": "INV-0292",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0364",
+        "invoice_id": "INV-0293",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0365",
+        "invoice_id": "INV-0293",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0365",
+        "invoice_id": "INV-0294",
+        "expected_amount": "14000.0"
+      },
+      {
+        "transaction_id": "TXN-0366",
+        "invoice_id": "INV-0294",
+        "expected_amount": "21000.0"
+      },
+      {
+        "transaction_id": "TXN-0367",
+        "invoice_id": "INV-0295",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0368",
+        "invoice_id": "INV-0295",
+        "expected_amount": "16000.0"
+      },
+      {
+        "transaction_id": "TXN-0368",
+        "invoice_id": "INV-0296",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0369",
+        "invoice_id": "INV-0296",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0370",
+        "invoice_id": "INV-0297",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0371",
+        "invoice_id": "INV-0297",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0371",
+        "invoice_id": "INV-0298",
+        "expected_amount": "14000.0"
+      },
+      {
+        "transaction_id": "TXN-0372",
+        "invoice_id": "INV-0298",
+        "expected_amount": "21000.0"
+      },
+      {
+        "transaction_id": "TXN-0373",
+        "invoice_id": "INV-0299",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0374",
+        "invoice_id": "INV-0299",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0374",
+        "invoice_id": "INV-0300",
+        "expected_amount": "14000.0"
+      },
+      {
+        "transaction_id": "TXN-0375",
+        "invoice_id": "INV-0300",
+        "expected_amount": "21000.0"
+      },
+      {
+        "transaction_id": "TXN-0376",
+        "invoice_id": "INV-0301",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0377",
+        "invoice_id": "INV-0301",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0377",
+        "invoice_id": "INV-0302",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0378",
+        "invoice_id": "INV-0302",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0379",
+        "invoice_id": "INV-0303",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0380",
+        "invoice_id": "INV-0303",
+        "expected_amount": "16000.0"
+      },
+      {
+        "transaction_id": "TXN-0380",
+        "invoice_id": "INV-0304",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0381",
+        "invoice_id": "INV-0304",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0382",
+        "invoice_id": "INV-0305",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0383",
+        "invoice_id": "INV-0305",
+        "expected_amount": "16000.0"
+      },
+      {
+        "transaction_id": "TXN-0383",
+        "invoice_id": "INV-0306",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0384",
+        "invoice_id": "INV-0306",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0385",
+        "invoice_id": "INV-0307",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0386",
+        "invoice_id": "INV-0307",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0386",
+        "invoice_id": "INV-0308",
+        "expected_amount": "14000.0"
+      },
+      {
+        "transaction_id": "TXN-0387",
+        "invoice_id": "INV-0308",
+        "expected_amount": "21000.0"
+      },
+      {
+        "transaction_id": "TXN-0388",
+        "invoice_id": "INV-0309",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0389",
+        "invoice_id": "INV-0309",
+        "expected_amount": "16000.0"
+      },
+      {
+        "transaction_id": "TXN-0389",
+        "invoice_id": "INV-0310",
+        "expected_amount": "14000.0"
+      },
+      {
+        "transaction_id": "TXN-0390",
+        "invoice_id": "INV-0310",
+        "expected_amount": "21000.0"
+      },
+      {
+        "transaction_id": "TXN-0391",
+        "invoice_id": "INV-0311",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0392",
+        "invoice_id": "INV-0311",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0392",
+        "invoice_id": "INV-0312",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0393",
+        "invoice_id": "INV-0312",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0394",
+        "invoice_id": "INV-0313",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0395",
+        "invoice_id": "INV-0313",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0395",
+        "invoice_id": "INV-0314",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0396",
+        "invoice_id": "INV-0314",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0397",
+        "invoice_id": "INV-0315",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0398",
+        "invoice_id": "INV-0315",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0398",
+        "invoice_id": "INV-0316",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0399",
+        "invoice_id": "INV-0316",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0400",
+        "invoice_id": "INV-0317",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0401",
+        "invoice_id": "INV-0317",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0401",
+        "invoice_id": "INV-0318",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0402",
+        "invoice_id": "INV-0318",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0403",
+        "invoice_id": "INV-0319",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0404",
+        "invoice_id": "INV-0319",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0404",
+        "invoice_id": "INV-0320",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0405",
+        "invoice_id": "INV-0320",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0406",
+        "invoice_id": "INV-0321",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0407",
+        "invoice_id": "INV-0321",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0407",
+        "invoice_id": "INV-0322",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0408",
+        "invoice_id": "INV-0322",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0409",
+        "invoice_id": "INV-0323",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0410",
+        "invoice_id": "INV-0323",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0410",
+        "invoice_id": "INV-0324",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0411",
+        "invoice_id": "INV-0324",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0412",
+        "invoice_id": "INV-0325",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0413",
+        "invoice_id": "INV-0325",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0413",
+        "invoice_id": "INV-0326",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0414",
+        "invoice_id": "INV-0326",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0415",
+        "invoice_id": "INV-0327",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0416",
+        "invoice_id": "INV-0327",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0416",
+        "invoice_id": "INV-0328",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0417",
+        "invoice_id": "INV-0328",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0418",
+        "invoice_id": "INV-0329",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0419",
+        "invoice_id": "INV-0329",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0419",
+        "invoice_id": "INV-0330",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0420",
+        "invoice_id": "INV-0330",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0421",
+        "invoice_id": "INV-0331",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0422",
+        "invoice_id": "INV-0331",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0422",
+        "invoice_id": "INV-0332",
+        "expected_amount": "14000.0"
+      },
+      {
+        "transaction_id": "TXN-0423",
+        "invoice_id": "INV-0332",
+        "expected_amount": "21000.0"
+      },
+      {
+        "transaction_id": "TXN-0424",
+        "invoice_id": "INV-0333",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0425",
+        "invoice_id": "INV-0333",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0425",
+        "invoice_id": "INV-0334",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0426",
+        "invoice_id": "INV-0334",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0427",
+        "invoice_id": "INV-0335",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0428",
+        "invoice_id": "INV-0335",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0428",
+        "invoice_id": "INV-0336",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0429",
+        "invoice_id": "INV-0336",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0430",
+        "invoice_id": "INV-0337",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0431",
+        "invoice_id": "INV-0337",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0431",
+        "invoice_id": "INV-0338",
+        "expected_amount": "14000.0"
+      },
+      {
+        "transaction_id": "TXN-0432",
+        "invoice_id": "INV-0338",
+        "expected_amount": "21000.0"
+      },
+      {
+        "transaction_id": "TXN-0433",
+        "invoice_id": "INV-0339",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0434",
+        "invoice_id": "INV-0339",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0434",
+        "invoice_id": "INV-0340",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0435",
+        "invoice_id": "INV-0340",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0436",
+        "invoice_id": "INV-0341",
+        "expected_amount": "30000.0"
+      },
+      {
+        "transaction_id": "TXN-0437",
+        "invoice_id": "INV-0341",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0437",
+        "invoice_id": "INV-0342",
+        "expected_amount": "22000.0"
+      },
+      {
+        "transaction_id": "TXN-0438",
+        "invoice_id": "INV-0342",
+        "expected_amount": "33000.0"
+      },
+      {
+        "transaction_id": "TXN-0439",
+        "invoice_id": "INV-0343",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0440",
+        "invoice_id": "INV-0343",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0440",
+        "invoice_id": "INV-0344",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0441",
+        "invoice_id": "INV-0344",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0442",
+        "invoice_id": "INV-0345",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0443",
+        "invoice_id": "INV-0345",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0443",
+        "invoice_id": "INV-0346",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0444",
+        "invoice_id": "INV-0346",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0445",
+        "invoice_id": "INV-0347",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0446",
+        "invoice_id": "INV-0347",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0446",
+        "invoice_id": "INV-0348",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0447",
+        "invoice_id": "INV-0348",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0448",
+        "invoice_id": "INV-0349",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0449",
+        "invoice_id": "INV-0349",
+        "expected_amount": "16000.0"
+      },
+      {
+        "transaction_id": "TXN-0449",
+        "invoice_id": "INV-0350",
+        "expected_amount": "28000.0"
+      },
+      {
+        "transaction_id": "TXN-0450",
+        "invoice_id": "INV-0350",
+        "expected_amount": "42000.0"
+      },
+      {
+        "transaction_id": "TXN-0451",
+        "invoice_id": "INV-0351",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0452",
+        "invoice_id": "INV-0351",
+        "expected_amount": "21600.0"
+      },
+      {
+        "transaction_id": "TXN-0453",
+        "invoice_id": "INV-0351",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0457",
+        "invoice_id": "INV-0353",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0458",
+        "invoice_id": "INV-0353",
+        "expected_amount": "40500.0"
+      },
+      {
+        "transaction_id": "TXN-0459",
+        "invoice_id": "INV-0353",
+        "expected_amount": "67500.0"
+      },
+      {
+        "transaction_id": "TXN-0460",
+        "invoice_id": "INV-0354",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0461",
+        "invoice_id": "INV-0354",
+        "expected_amount": "40500.0"
+      },
+      {
+        "transaction_id": "TXN-0462",
+        "invoice_id": "INV-0354",
+        "expected_amount": "67500.0"
+      },
+      {
+        "transaction_id": "TXN-0463",
+        "invoice_id": "INV-0355",
+        "expected_amount": "9600.0"
+      },
+      {
+        "transaction_id": "TXN-0464",
+        "invoice_id": "INV-0355",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0465",
+        "invoice_id": "INV-0355",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0466",
+        "invoice_id": "INV-0356",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0467",
+        "invoice_id": "INV-0356",
+        "expected_amount": "21600.0"
+      },
+      {
+        "transaction_id": "TXN-0468",
+        "invoice_id": "INV-0356",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0469",
+        "invoice_id": "INV-0357",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0470",
+        "invoice_id": "INV-0357",
+        "expected_amount": "40500.0"
+      },
+      {
+        "transaction_id": "TXN-0471",
+        "invoice_id": "INV-0357",
+        "expected_amount": "67500.0"
+      },
+      {
+        "transaction_id": "TXN-0478",
+        "invoice_id": "INV-0360",
+        "expected_amount": "19200.0"
+      },
+      {
+        "transaction_id": "TXN-0479",
+        "invoice_id": "INV-0360",
+        "expected_amount": "28800.0"
+      },
+      {
+        "transaction_id": "TXN-0480",
+        "invoice_id": "INV-0360",
+        "expected_amount": "48000.0"
+      },
+      {
+        "transaction_id": "TXN-0487",
+        "invoice_id": "INV-0363",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0488",
+        "invoice_id": "INV-0363",
+        "expected_amount": "21600.0"
+      },
+      {
+        "transaction_id": "TXN-0489",
+        "invoice_id": "INV-0363",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0496",
+        "invoice_id": "INV-0366",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0497",
+        "invoice_id": "INV-0366",
+        "expected_amount": "40500.0"
+      },
+      {
+        "transaction_id": "TXN-0498",
+        "invoice_id": "INV-0366",
+        "expected_amount": "67500.0"
+      },
+      {
+        "transaction_id": "TXN-0499",
+        "invoice_id": "INV-0367",
+        "expected_amount": "19200.0"
+      },
+      {
+        "transaction_id": "TXN-0500",
+        "invoice_id": "INV-0367",
+        "expected_amount": "28800.0"
+      },
+      {
+        "transaction_id": "TXN-0501",
+        "invoice_id": "INV-0367",
+        "expected_amount": "48000.0"
+      },
+      {
+        "transaction_id": "TXN-0502",
+        "invoice_id": "INV-0368",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0503",
+        "invoice_id": "INV-0368",
+        "expected_amount": "21600.0"
+      },
+      {
+        "transaction_id": "TXN-0504",
+        "invoice_id": "INV-0368",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0505",
+        "invoice_id": "INV-0369",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0506",
+        "invoice_id": "INV-0369",
+        "expected_amount": "21600.0"
+      },
+      {
+        "transaction_id": "TXN-0507",
+        "invoice_id": "INV-0369",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0508",
+        "invoice_id": "INV-0370",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0509",
+        "invoice_id": "INV-0370",
+        "expected_amount": "40500.0"
+      },
+      {
+        "transaction_id": "TXN-0510",
+        "invoice_id": "INV-0370",
+        "expected_amount": "67500.0"
+      },
+      {
+        "transaction_id": "TXN-0511",
+        "invoice_id": "INV-0371",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0512",
+        "invoice_id": "INV-0371",
+        "expected_amount": "40500.0"
+      },
+      {
+        "transaction_id": "TXN-0513",
+        "invoice_id": "INV-0371",
+        "expected_amount": "67500.0"
+      },
+      {
+        "transaction_id": "TXN-0517",
+        "invoice_id": "INV-0373",
+        "expected_amount": "19200.0"
+      },
+      {
+        "transaction_id": "TXN-0518",
+        "invoice_id": "INV-0373",
+        "expected_amount": "28800.0"
+      },
+      {
+        "transaction_id": "TXN-0519",
+        "invoice_id": "INV-0373",
+        "expected_amount": "48000.0"
+      },
+      {
+        "transaction_id": "TXN-0526",
+        "invoice_id": "INV-0376",
+        "expected_amount": "9600.0"
+      },
+      {
+        "transaction_id": "TXN-0527",
+        "invoice_id": "INV-0376",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0528",
+        "invoice_id": "INV-0376",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0538",
+        "invoice_id": "INV-0380",
+        "expected_amount": "9600.0"
+      },
+      {
+        "transaction_id": "TXN-0539",
+        "invoice_id": "INV-0380",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0540",
+        "invoice_id": "INV-0380",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0544",
+        "invoice_id": "INV-0382",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0545",
+        "invoice_id": "INV-0382",
+        "expected_amount": "40500.0"
+      },
+      {
+        "transaction_id": "TXN-0546",
+        "invoice_id": "INV-0382",
+        "expected_amount": "67500.0"
+      },
+      {
+        "transaction_id": "TXN-0547",
+        "invoice_id": "INV-0383",
+        "expected_amount": "27000.0"
+      },
+      {
+        "transaction_id": "TXN-0548",
+        "invoice_id": "INV-0383",
+        "expected_amount": "40500.0"
+      },
+      {
+        "transaction_id": "TXN-0549",
+        "invoice_id": "INV-0383",
+        "expected_amount": "67500.0"
+      },
+      {
+        "transaction_id": "TXN-0556",
+        "invoice_id": "INV-0386",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0557",
+        "invoice_id": "INV-0386",
+        "expected_amount": "21600.0"
+      },
+      {
+        "transaction_id": "TXN-0558",
+        "invoice_id": "INV-0386",
+        "expected_amount": "36000.0"
+      },
+      {
+        "transaction_id": "TXN-0559",
+        "invoice_id": "INV-0387",
+        "expected_amount": "19200.0"
+      },
+      {
+        "transaction_id": "TXN-0560",
+        "invoice_id": "INV-0387",
+        "expected_amount": "28800.0"
+      },
+      {
+        "transaction_id": "TXN-0561",
+        "invoice_id": "INV-0387",
+        "expected_amount": "48000.0"
+      },
+      {
+        "transaction_id": "TXN-0562",
+        "invoice_id": "INV-0388",
+        "expected_amount": "9600.0"
+      },
+      {
+        "transaction_id": "TXN-0563",
+        "invoice_id": "INV-0388",
+        "expected_amount": "14400.0"
+      },
+      {
+        "transaction_id": "TXN-0564",
+        "invoice_id": "INV-0388",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0573",
+        "invoice_id": "INV-0392",
+        "expected_amount": "20000.0"
+      },
+      {
+        "transaction_id": "TXN-0574",
+        "invoice_id": "INV-0392",
+        "expected_amount": "60000.0"
+      },
+      {
+        "transaction_id": "TXN-0581",
+        "invoice_id": "INV-0396",
+        "expected_amount": "27500.0"
+      },
+      {
+        "transaction_id": "TXN-0582",
+        "invoice_id": "INV-0396",
+        "expected_amount": "82500.0"
+      },
+      {
+        "transaction_id": "TXN-0611",
+        "invoice_id": "INV-0356",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0612",
+        "invoice_id": "INV-0360",
+        "expected_amount": "24000.0"
+      },
+      {
+        "transaction_id": "TXN-0613",
+        "invoice_id": "INV-0354",
+        "expected_amount": "33750.0"
+      },
+      {
+        "transaction_id": "TXN-0614",
+        "invoice_id": "INV-0366",
+        "expected_amount": "33750.0"
+      },
+      {
+        "transaction_id": "TXN-0615",
+        "invoice_id": "INV-0351",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0616",
+        "invoice_id": "INV-0355",
+        "expected_amount": "12000.0"
+      },
+      {
+        "transaction_id": "TXN-0617",
+        "invoice_id": "INV-0353",
+        "expected_amount": "33750.0"
+      },
+      {
+        "transaction_id": "TXN-0618",
+        "invoice_id": "INV-0363",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0619",
+        "invoice_id": "INV-0369",
+        "expected_amount": "18000.0"
+      },
+      {
+        "transaction_id": "TXN-0620",
+        "invoice_id": "INV-0368",
+        "expected_amount": "18000.0"
+      }
+    ]
+  },
+  "predictions": [
+    {
+      "transaction_id": "TXN-0011",
+      "invoice_id": "INV-0011",
+      "amount": "92540.00"
+    },
+    {
+      "transaction_id": "TXN-0012",
+      "invoice_id": "INV-0012",
+      "amount": "18085.00"
+    },
+    {
+      "transaction_id": "TXN-0013",
+      "invoice_id": "INV-0013",
+      "amount": "24573.00"
+    },
+    {
+      "transaction_id": "TXN-0014",
+      "invoice_id": "INV-0014",
+      "amount": "47530.00"
+    },
+    {
+      "transaction_id": "TXN-0015",
+      "invoice_id": "INV-0015",
+      "amount": "32015.00"
+    },
+    {
+      "transaction_id": "TXN-0017",
+      "invoice_id": "INV-0017",
+      "amount": "32057.00"
+    },
+    {
+      "transaction_id": "TXN-0018",
+      "invoice_id": "INV-0018",
+      "amount": "18096.00"
+    },
+    {
+      "transaction_id": "TXN-0019",
+      "invoice_id": "INV-0019",
+      "amount": "68068.00"
+    },
+    {
+      "transaction_id": "TXN-0020",
+      "invoice_id": "INV-0020",
+      "amount": "18059.00"
+    },
+    {
+      "transaction_id": "TXN-0021",
+      "invoice_id": "INV-0021",
+      "amount": "12590.00"
+    },
+    {
+      "transaction_id": "TXN-0022",
+      "invoice_id": "INV-0022",
+      "amount": "24599.00"
+    },
+    {
+      "transaction_id": "TXN-0023",
+      "invoice_id": "INV-0023",
+      "amount": "68079.00"
+    },
+    {
+      "transaction_id": "TXN-0024",
+      "invoice_id": "INV-0024",
+      "amount": "47577.00"
+    },
+    {
+      "transaction_id": "TXN-0025",
+      "invoice_id": "INV-0025",
+      "amount": "32016.00"
+    },
+    {
+      "transaction_id": "TXN-0026",
+      "invoice_id": "INV-0026",
+      "amount": "68047.00"
+    },
+    {
+      "transaction_id": "TXN-0027",
+      "invoice_id": "INV-0027",
+      "amount": "18094.00"
+    },
+    {
+      "transaction_id": "TXN-0029",
+      "invoice_id": "INV-0029",
+      "amount": "117535.00"
+    },
+    {
+      "transaction_id": "TXN-0030",
+      "invoice_id": "INV-0030",
+      "amount": "12542.00"
+    },
+    {
+      "transaction_id": "TXN-0031",
+      "invoice_id": "INV-0031",
+      "amount": "24523.00"
+    },
+    {
+      "transaction_id": "TXN-0032",
+      "invoice_id": "INV-0032",
+      "amount": "32094.00"
+    },
+    {
+      "transaction_id": "TXN-0033",
+      "invoice_id": "INV-0033",
+      "amount": "12566.00"
+    },
+    {
+      "transaction_id": "TXN-0034",
+      "invoice_id": "INV-0034",
+      "amount": "92593.00"
+    },
+    {
+      "transaction_id": "TXN-0035",
+      "invoice_id": "INV-0035",
+      "amount": "18061.00"
+    },
+    {
+      "transaction_id": "TXN-0036",
+      "invoice_id": "INV-0036",
+      "amount": "18033.00"
+    },
+    {
+      "transaction_id": "TXN-0037",
+      "invoice_id": "INV-0037",
+      "amount": "18052.00"
+    },
+    {
+      "transaction_id": "TXN-0038",
+      "invoice_id": "INV-0038",
+      "amount": "68094.00"
+    },
+    {
+      "transaction_id": "TXN-0039",
+      "invoice_id": "INV-0039",
+      "amount": "47512.00"
+    },
+    {
+      "transaction_id": "TXN-0040",
+      "invoice_id": "INV-0040",
+      "amount": "68089.00"
+    },
+    {
+      "transaction_id": "TXN-0041",
+      "invoice_id": "INV-0041",
+      "amount": "12522.00"
+    },
+    {
+      "transaction_id": "TXN-0042",
+      "invoice_id": "INV-0042",
+      "amount": "68030.00"
+    },
+    {
+      "transaction_id": "TXN-0043",
+      "invoice_id": "INV-0043",
+      "amount": "32070.00"
+    },
+    {
+      "transaction_id": "TXN-0044",
+      "invoice_id": "INV-0044",
+      "amount": "92510.00"
+    },
+    {
+      "transaction_id": "TXN-0046",
+      "invoice_id": "INV-0046",
+      "amount": "32004.00"
+    },
+    {
+      "transaction_id": "TXN-0047",
+      "invoice_id": "INV-0047",
+      "amount": "18019.00"
+    },
+    {
+      "transaction_id": "TXN-0048",
+      "invoice_id": "INV-0048",
+      "amount": "117595.00"
+    },
+    {
+      "transaction_id": "TXN-0049",
+      "invoice_id": "INV-0049",
+      "amount": "32048.00"
+    },
+    {
+      "transaction_id": "TXN-0050",
+      "invoice_id": "INV-0050",
+      "amount": "32005.00"
+    },
+    {
+      "transaction_id": "TXN-0051",
+      "invoice_id": "INV-0051",
+      "amount": "32093.00"
+    },
+    {
+      "transaction_id": "TXN-0052",
+      "invoice_id": "INV-0052",
+      "amount": "117598.00"
+    },
+    {
+      "transaction_id": "TXN-0053",
+      "invoice_id": "INV-0053",
+      "amount": "12533.00"
+    },
+    {
+      "transaction_id": "TXN-0054",
+      "invoice_id": "INV-0054",
+      "amount": "24560.00"
+    },
+    {
+      "transaction_id": "TXN-0055",
+      "invoice_id": "INV-0055",
+      "amount": "12557.00"
+    },
+    {
+      "transaction_id": "TXN-0057",
+      "invoice_id": "INV-0057",
+      "amount": "47506.00"
+    },
+    {
+      "transaction_id": "TXN-0058",
+      "invoice_id": "INV-0058",
+      "amount": "117593.00"
+    },
+    {
+      "transaction_id": "TXN-0059",
+      "invoice_id": "INV-0059",
+      "amount": "12512.00"
+    },
+    {
+      "transaction_id": "TXN-0060",
+      "invoice_id": "INV-0060",
+      "amount": "47516.00"
+    },
+    {
+      "transaction_id": "TXN-0061",
+      "invoice_id": "INV-0061",
+      "amount": "12581.00"
+    },
+    {
+      "transaction_id": "TXN-0062",
+      "invoice_id": "INV-0062",
+      "amount": "68032.00"
+    },
+    {
+      "transaction_id": "TXN-0063",
+      "invoice_id": "INV-0063",
+      "amount": "24565.00"
+    },
+    {
+      "transaction_id": "TXN-0064",
+      "invoice_id": "INV-0064",
+      "amount": "18007.00"
+    },
+    {
+      "transaction_id": "TXN-0065",
+      "invoice_id": "INV-0065",
+      "amount": "68070.00"
+    },
+    {
+      "transaction_id": "TXN-0066",
+      "invoice_id": "INV-0066",
+      "amount": "47584.00"
+    },
+    {
+      "transaction_id": "TXN-0067",
+      "invoice_id": "INV-0067",
+      "amount": "47586.00"
+    },
+    {
+      "transaction_id": "TXN-0068",
+      "invoice_id": "INV-0068",
+      "amount": "32008.00"
+    },
+    {
+      "transaction_id": "TXN-0069",
+      "invoice_id": "INV-0069",
+      "amount": "92561.00"
+    },
+    {
+      "transaction_id": "TXN-0070",
+      "invoice_id": "INV-0070",
+      "amount": "92566.00"
+    },
+    {
+      "transaction_id": "TXN-0071",
+      "invoice_id": "INV-0071",
+      "amount": "47545.00"
+    },
+    {
+      "transaction_id": "TXN-0072",
+      "invoice_id": "INV-0072",
+      "amount": "24541.00"
+    },
+    {
+      "transaction_id": "TXN-0073",
+      "invoice_id": "INV-0073",
+      "amount": "12517.00"
+    },
+    {
+      "transaction_id": "TXN-0074",
+      "invoice_id": "INV-0074",
+      "amount": "117525.00"
+    },
+    {
+      "transaction_id": "TXN-0075",
+      "invoice_id": "INV-0075",
+      "amount": "47553.00"
+    },
+    {
+      "transaction_id": "TXN-0077",
+      "invoice_id": "INV-0077",
+      "amount": "68072.00"
+    },
+    {
+      "transaction_id": "TXN-0078",
+      "invoice_id": "INV-0078",
+      "amount": "47506.00"
+    },
+    {
+      "transaction_id": "TXN-0079",
+      "invoice_id": "INV-0079",
+      "amount": "117542.00"
+    },
+    {
+      "transaction_id": "TXN-0080",
+      "invoice_id": "INV-0080",
+      "amount": "32082.00"
+    },
+    {
+      "transaction_id": "TXN-0081",
+      "invoice_id": "INV-0081",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0082",
+      "invoice_id": "INV-0081",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0083",
+      "invoice_id": "INV-0081",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0084",
+      "invoice_id": "INV-0082",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0085",
+      "invoice_id": "INV-0082",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0086",
+      "invoice_id": "INV-0082",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0087",
+      "invoice_id": "INV-0083",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0088",
+      "invoice_id": "INV-0083",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0089",
+      "invoice_id": "INV-0083",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0090",
+      "invoice_id": "INV-0084",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0091",
+      "invoice_id": "INV-0084",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0092",
+      "invoice_id": "INV-0084",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0093",
+      "invoice_id": "INV-0085",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0094",
+      "invoice_id": "INV-0085",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0095",
+      "invoice_id": "INV-0085",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0096",
+      "invoice_id": "INV-0086",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0097",
+      "invoice_id": "INV-0086",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0098",
+      "invoice_id": "INV-0086",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0099",
+      "invoice_id": "INV-0087",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0100",
+      "invoice_id": "INV-0087",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0101",
+      "invoice_id": "INV-0087",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0102",
+      "invoice_id": "INV-0088",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0103",
+      "invoice_id": "INV-0088",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0104",
+      "invoice_id": "INV-0088",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0105",
+      "invoice_id": "INV-0089",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0106",
+      "invoice_id": "INV-0089",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0107",
+      "invoice_id": "INV-0089",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0108",
+      "invoice_id": "INV-0090",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0109",
+      "invoice_id": "INV-0090",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0110",
+      "invoice_id": "INV-0090",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0111",
+      "invoice_id": "INV-0091",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0112",
+      "invoice_id": "INV-0091",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0113",
+      "invoice_id": "INV-0091",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0114",
+      "invoice_id": "INV-0092",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0115",
+      "invoice_id": "INV-0092",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0116",
+      "invoice_id": "INV-0092",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0117",
+      "invoice_id": "INV-0093",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0118",
+      "invoice_id": "INV-0093",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0119",
+      "invoice_id": "INV-0093",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0120",
+      "invoice_id": "INV-0094",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0121",
+      "invoice_id": "INV-0094",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0122",
+      "invoice_id": "INV-0094",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0123",
+      "invoice_id": "INV-0095",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0124",
+      "invoice_id": "INV-0095",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0125",
+      "invoice_id": "INV-0095",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0126",
+      "invoice_id": "INV-0096",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0127",
+      "invoice_id": "INV-0096",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0128",
+      "invoice_id": "INV-0096",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0129",
+      "invoice_id": "INV-0097",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0130",
+      "invoice_id": "INV-0097",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0131",
+      "invoice_id": "INV-0097",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0132",
+      "invoice_id": "INV-0098",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0133",
+      "invoice_id": "INV-0098",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0134",
+      "invoice_id": "INV-0098",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0135",
+      "invoice_id": "INV-0099",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0136",
+      "invoice_id": "INV-0099",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0137",
+      "invoice_id": "INV-0099",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0138",
+      "invoice_id": "INV-0100",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0139",
+      "invoice_id": "INV-0100",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0140",
+      "invoice_id": "INV-0100",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0141",
+      "invoice_id": "INV-0101",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0142",
+      "invoice_id": "INV-0101",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0143",
+      "invoice_id": "INV-0101",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0144",
+      "invoice_id": "INV-0102",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0145",
+      "invoice_id": "INV-0102",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0146",
+      "invoice_id": "INV-0102",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0147",
+      "invoice_id": "INV-0103",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0148",
+      "invoice_id": "INV-0103",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0149",
+      "invoice_id": "INV-0103",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0150",
+      "invoice_id": "INV-0104",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0151",
+      "invoice_id": "INV-0104",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0152",
+      "invoice_id": "INV-0104",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0156",
+      "invoice_id": "INV-0106",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0157",
+      "invoice_id": "INV-0106",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0158",
+      "invoice_id": "INV-0106",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0159",
+      "invoice_id": "INV-0107",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0160",
+      "invoice_id": "INV-0107",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0161",
+      "invoice_id": "INV-0107",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0162",
+      "invoice_id": "INV-0108",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0163",
+      "invoice_id": "INV-0108",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0164",
+      "invoice_id": "INV-0108",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0165",
+      "invoice_id": "INV-0109",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0166",
+      "invoice_id": "INV-0109",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0167",
+      "invoice_id": "INV-0109",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0168",
+      "invoice_id": "INV-0110",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0169",
+      "invoice_id": "INV-0110",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0170",
+      "invoice_id": "INV-0110",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0171",
+      "invoice_id": "INV-0111",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0172",
+      "invoice_id": "INV-0111",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0173",
+      "invoice_id": "INV-0111",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0174",
+      "invoice_id": "INV-0112",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0175",
+      "invoice_id": "INV-0112",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0176",
+      "invoice_id": "INV-0112",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0177",
+      "invoice_id": "INV-0113",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0178",
+      "invoice_id": "INV-0113",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0179",
+      "invoice_id": "INV-0113",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0180",
+      "invoice_id": "INV-0114",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0181",
+      "invoice_id": "INV-0114",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0182",
+      "invoice_id": "INV-0114",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0183",
+      "invoice_id": "INV-0115",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0184",
+      "invoice_id": "INV-0115",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0185",
+      "invoice_id": "INV-0115",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0186",
+      "invoice_id": "INV-0116",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0187",
+      "invoice_id": "INV-0116",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0188",
+      "invoice_id": "INV-0116",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0189",
+      "invoice_id": "INV-0117",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0190",
+      "invoice_id": "INV-0117",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0191",
+      "invoice_id": "INV-0117",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0192",
+      "invoice_id": "INV-0118",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0193",
+      "invoice_id": "INV-0118",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0194",
+      "invoice_id": "INV-0118",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0195",
+      "invoice_id": "INV-0119",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0196",
+      "invoice_id": "INV-0119",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0197",
+      "invoice_id": "INV-0119",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0198",
+      "invoice_id": "INV-0120",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0199",
+      "invoice_id": "INV-0120",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0200",
+      "invoice_id": "INV-0120",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0201",
+      "invoice_id": "INV-0121",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0202",
+      "invoice_id": "INV-0121",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0203",
+      "invoice_id": "INV-0121",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0204",
+      "invoice_id": "INV-0122",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0205",
+      "invoice_id": "INV-0122",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0206",
+      "invoice_id": "INV-0122",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0207",
+      "invoice_id": "INV-0123",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0208",
+      "invoice_id": "INV-0123",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0209",
+      "invoice_id": "INV-0123",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0210",
+      "invoice_id": "INV-0124",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0211",
+      "invoice_id": "INV-0124",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0212",
+      "invoice_id": "INV-0124",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0213",
+      "invoice_id": "INV-0125",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0214",
+      "invoice_id": "INV-0125",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0215",
+      "invoice_id": "INV-0125",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0216",
+      "invoice_id": "INV-0126",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0217",
+      "invoice_id": "INV-0126",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0218",
+      "invoice_id": "INV-0126",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0222",
+      "invoice_id": "INV-0128",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0223",
+      "invoice_id": "INV-0128",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0224",
+      "invoice_id": "INV-0128",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0225",
+      "invoice_id": "INV-0129",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0226",
+      "invoice_id": "INV-0129",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0227",
+      "invoice_id": "INV-0129",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0228",
+      "invoice_id": "INV-0130",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0229",
+      "invoice_id": "INV-0130",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0230",
+      "invoice_id": "INV-0130",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0231",
+      "invoice_id": "INV-0131",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0232",
+      "invoice_id": "INV-0131",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0233",
+      "invoice_id": "INV-0131",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0234",
+      "invoice_id": "INV-0132",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0235",
+      "invoice_id": "INV-0132",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0236",
+      "invoice_id": "INV-0132",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0237",
+      "invoice_id": "INV-0133",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0238",
+      "invoice_id": "INV-0133",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0239",
+      "invoice_id": "INV-0133",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0240",
+      "invoice_id": "INV-0134",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0241",
+      "invoice_id": "INV-0134",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0242",
+      "invoice_id": "INV-0134",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0243",
+      "invoice_id": "INV-0135",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0244",
+      "invoice_id": "INV-0135",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0245",
+      "invoice_id": "INV-0135",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0246",
+      "invoice_id": "INV-0136",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0247",
+      "invoice_id": "INV-0136",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0248",
+      "invoice_id": "INV-0136",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0249",
+      "invoice_id": "INV-0137",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0250",
+      "invoice_id": "INV-0137",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0251",
+      "invoice_id": "INV-0137",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0252",
+      "invoice_id": "INV-0138",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0253",
+      "invoice_id": "INV-0138",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0254",
+      "invoice_id": "INV-0138",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0255",
+      "invoice_id": "INV-0139",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0256",
+      "invoice_id": "INV-0139",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0257",
+      "invoice_id": "INV-0139",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0258",
+      "invoice_id": "INV-0140",
+      "amount": "52500.00"
+    },
+    {
+      "transaction_id": "TXN-0259",
+      "invoice_id": "INV-0140",
+      "amount": "37500.00"
+    },
+    {
+      "transaction_id": "TXN-0260",
+      "invoice_id": "INV-0140",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0261",
+      "invoice_id": "INV-0141",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0262",
+      "invoice_id": "INV-0141",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0263",
+      "invoice_id": "INV-0141",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0264",
+      "invoice_id": "INV-0142",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0265",
+      "invoice_id": "INV-0142",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0266",
+      "invoice_id": "INV-0142",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0267",
+      "invoice_id": "INV-0143",
+      "amount": "31500.00"
+    },
+    {
+      "transaction_id": "TXN-0268",
+      "invoice_id": "INV-0143",
+      "amount": "22500.00"
+    },
+    {
+      "transaction_id": "TXN-0269",
+      "invoice_id": "INV-0143",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0270",
+      "invoice_id": "INV-0144",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0271",
+      "invoice_id": "INV-0144",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0272",
+      "invoice_id": "INV-0144",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0273",
+      "invoice_id": "INV-0145",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0274",
+      "invoice_id": "INV-0145",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0275",
+      "invoice_id": "INV-0145",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0276",
+      "invoice_id": "INV-0146",
+      "amount": "21000.00"
+    },
+    {
+      "transaction_id": "TXN-0277",
+      "invoice_id": "INV-0146",
+      "amount": "15000.00"
+    },
+    {
+      "transaction_id": "TXN-0278",
+      "invoice_id": "INV-0146",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0279",
+      "invoice_id": "INV-0147",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0280",
+      "invoice_id": "INV-0147",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0281",
+      "invoice_id": "INV-0147",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0282",
+      "invoice_id": "INV-0148",
+      "amount": "26250.00"
+    },
+    {
+      "transaction_id": "TXN-0283",
+      "invoice_id": "INV-0148",
+      "amount": "18750.00"
+    },
+    {
+      "transaction_id": "TXN-0284",
+      "invoice_id": "INV-0148",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0285",
+      "invoice_id": "INV-0149",
+      "amount": "42000.00"
+    },
+    {
+      "transaction_id": "TXN-0286",
+      "invoice_id": "INV-0149",
+      "amount": "30000.00"
+    },
+    {
+      "transaction_id": "TXN-0287",
+      "invoice_id": "INV-0149",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0454",
+      "invoice_id": "INV-0352",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0455",
+      "invoice_id": "INV-0352",
+      "amount": "21600.00"
+    },
+    {
+      "transaction_id": "TXN-0456",
+      "invoice_id": "INV-0352",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0472",
+      "invoice_id": "INV-0358",
+      "amount": "9600.00"
+    },
+    {
+      "transaction_id": "TXN-0473",
+      "invoice_id": "INV-0358",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0474",
+      "invoice_id": "INV-0358",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0475",
+      "invoice_id": "INV-0359",
+      "amount": "9600.00"
+    },
+    {
+      "transaction_id": "TXN-0476",
+      "invoice_id": "INV-0359",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0477",
+      "invoice_id": "INV-0359",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0481",
+      "invoice_id": "INV-0361",
+      "amount": "9600.00"
+    },
+    {
+      "transaction_id": "TXN-0482",
+      "invoice_id": "INV-0361",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0483",
+      "invoice_id": "INV-0361",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0484",
+      "invoice_id": "INV-0362",
+      "amount": "27000.00"
+    },
+    {
+      "transaction_id": "TXN-0485",
+      "invoice_id": "INV-0362",
+      "amount": "40500.00"
+    },
+    {
+      "transaction_id": "TXN-0486",
+      "invoice_id": "INV-0362",
+      "amount": "67500.00"
+    },
+    {
+      "transaction_id": "TXN-0490",
+      "invoice_id": "INV-0364",
+      "amount": "19200.00"
+    },
+    {
+      "transaction_id": "TXN-0491",
+      "invoice_id": "INV-0364",
+      "amount": "28800.00"
+    },
+    {
+      "transaction_id": "TXN-0492",
+      "invoice_id": "INV-0364",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0493",
+      "invoice_id": "INV-0365",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0494",
+      "invoice_id": "INV-0365",
+      "amount": "21600.00"
+    },
+    {
+      "transaction_id": "TXN-0495",
+      "invoice_id": "INV-0365",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0514",
+      "invoice_id": "INV-0372",
+      "amount": "27000.00"
+    },
+    {
+      "transaction_id": "TXN-0515",
+      "invoice_id": "INV-0372",
+      "amount": "40500.00"
+    },
+    {
+      "transaction_id": "TXN-0516",
+      "invoice_id": "INV-0372",
+      "amount": "67500.00"
+    },
+    {
+      "transaction_id": "TXN-0520",
+      "invoice_id": "INV-0374",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0521",
+      "invoice_id": "INV-0374",
+      "amount": "21600.00"
+    },
+    {
+      "transaction_id": "TXN-0522",
+      "invoice_id": "INV-0374",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0523",
+      "invoice_id": "INV-0375",
+      "amount": "27000.00"
+    },
+    {
+      "transaction_id": "TXN-0524",
+      "invoice_id": "INV-0375",
+      "amount": "40500.00"
+    },
+    {
+      "transaction_id": "TXN-0525",
+      "invoice_id": "INV-0375",
+      "amount": "67500.00"
+    },
+    {
+      "transaction_id": "TXN-0529",
+      "invoice_id": "INV-0377",
+      "amount": "27000.00"
+    },
+    {
+      "transaction_id": "TXN-0530",
+      "invoice_id": "INV-0377",
+      "amount": "40500.00"
+    },
+    {
+      "transaction_id": "TXN-0531",
+      "invoice_id": "INV-0377",
+      "amount": "67500.00"
+    },
+    {
+      "transaction_id": "TXN-0532",
+      "invoice_id": "INV-0378",
+      "amount": "9600.00"
+    },
+    {
+      "transaction_id": "TXN-0533",
+      "invoice_id": "INV-0378",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0534",
+      "invoice_id": "INV-0378",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0535",
+      "invoice_id": "INV-0379",
+      "amount": "19200.00"
+    },
+    {
+      "transaction_id": "TXN-0536",
+      "invoice_id": "INV-0379",
+      "amount": "28800.00"
+    },
+    {
+      "transaction_id": "TXN-0537",
+      "invoice_id": "INV-0379",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0541",
+      "invoice_id": "INV-0381",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0542",
+      "invoice_id": "INV-0381",
+      "amount": "21600.00"
+    },
+    {
+      "transaction_id": "TXN-0543",
+      "invoice_id": "INV-0381",
+      "amount": "36000.00"
+    },
+    {
+      "transaction_id": "TXN-0550",
+      "invoice_id": "INV-0384",
+      "amount": "19200.00"
+    },
+    {
+      "transaction_id": "TXN-0551",
+      "invoice_id": "INV-0384",
+      "amount": "28800.00"
+    },
+    {
+      "transaction_id": "TXN-0552",
+      "invoice_id": "INV-0384",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0553",
+      "invoice_id": "INV-0385",
+      "amount": "9600.00"
+    },
+    {
+      "transaction_id": "TXN-0554",
+      "invoice_id": "INV-0385",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0555",
+      "invoice_id": "INV-0385",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0565",
+      "invoice_id": "INV-0389",
+      "amount": "19200.00"
+    },
+    {
+      "transaction_id": "TXN-0566",
+      "invoice_id": "INV-0389",
+      "amount": "28800.00"
+    },
+    {
+      "transaction_id": "TXN-0567",
+      "invoice_id": "INV-0389",
+      "amount": "48000.00"
+    },
+    {
+      "transaction_id": "TXN-0568",
+      "invoice_id": "INV-0390",
+      "amount": "9600.00"
+    },
+    {
+      "transaction_id": "TXN-0569",
+      "invoice_id": "INV-0390",
+      "amount": "14400.00"
+    },
+    {
+      "transaction_id": "TXN-0570",
+      "invoice_id": "INV-0390",
+      "amount": "24000.00"
+    },
+    {
+      "transaction_id": "TXN-0571",
+      "invoice_id": "INV-0391",
+      "amount": "27500.00"
+    },
+    {
+      "transaction_id": "TXN-0572",
+      "invoice_id": "INV-0391",
+      "amount": "82500.00"
+    },
+    {
+      "transaction_id": "TXN-0575",
+      "invoice_id": "INV-0393",
+      "amount": "27500.00"
+    },
+    {
+      "transaction_id": "TXN-0576",
+      "invoice_id": "INV-0393",
+      "amount": "82500.00"
+    },
+    {
+      "transaction_id": "TXN-0577",
+      "invoice_id": "INV-0394",
+      "amount": "27500.00"
+    },
+    {
+      "transaction_id": "TXN-0578",
+      "invoice_id": "INV-0394",
+      "amount": "82500.00"
+    },
+    {
+      "transaction_id": "TXN-0579",
+      "invoice_id": "INV-0395",
+      "amount": "13750.00"
+    },
+    {
+      "transaction_id": "TXN-0580",
+      "invoice_id": "INV-0395",
+      "amount": "41250.00"
+    },
+    {
+      "transaction_id": "TXN-0583",
+      "invoice_id": "INV-0397",
+      "amount": "27500.00"
+    },
+    {
+      "transaction_id": "TXN-0584",
+      "invoice_id": "INV-0397",
+      "amount": "82500.00"
+    },
+    {
+      "transaction_id": "TXN-0585",
+      "invoice_id": "INV-0398",
+      "amount": "13750.00"
+    },
+    {
+      "transaction_id": "TXN-0586",
+      "invoice_id": "INV-0398",
+      "amount": "41250.00"
+    },
+    {
+      "transaction_id": "TXN-0587",
+      "invoice_id": "INV-0399",
+      "amount": "13750.00"
+    },
+    {
+      "transaction_id": "TXN-0588",
+      "invoice_id": "INV-0399",
+      "amount": "41250.00"
+    },
+    {
+      "transaction_id": "TXN-0589",
+      "invoice_id": "INV-0400",
+      "amount": "27500.00"
+    },
+    {
+      "transaction_id": "TXN-0590",
+      "invoice_id": "INV-0400",
+      "amount": "82500.00"
+    },
+    {
+      "transaction_id": "TXN-0591",
+      "invoice_id": "INV-0401",
+      "amount": "13750.00"
+    },
+    {
+      "transaction_id": "TXN-0592",
+      "invoice_id": "INV-0401",
+      "amount": "41250.00"
+    },
+    {
+      "transaction_id": "TXN-0593",
+      "invoice_id": "INV-0402",
+      "amount": "13750.00"
+    },
+    {
+      "transaction_id": "TXN-0594",
+      "invoice_id": "INV-0402",
+      "amount": "41250.00"
+    },
+    {
+      "transaction_id": "TXN-0595",
+      "invoice_id": "INV-0403",
+      "amount": "27500.00"
+    },
+    {
+      "transaction_id": "TXN-0596",
+      "invoice_id": "INV-0403",
+      "amount": "82500.00"
+    },
+    {
+      "transaction_id": "TXN-0597",
+      "invoice_id": "INV-0404",
+      "amount": "20000.00"
+    },
+    {
+      "transaction_id": "TXN-0598",
+      "invoice_id": "INV-0404",
+      "amount": "60000.00"
+    },
+    {
+      "transaction_id": "TXN-0599",
+      "invoice_id": "INV-0405",
+      "amount": "27500.00"
+    },
+    {
+      "transaction_id": "TXN-0600",
+      "invoice_id": "INV-0405",
+      "amount": "82500.00"
+    },
+    {
+      "transaction_id": "TXN-0601",
+      "invoice_id": "INV-0406",
+      "amount": "27500.00"
+    },
+    {
+      "transaction_id": "TXN-0602",
+      "invoice_id": "INV-0406",
+      "amount": "82500.00"
+    },
+    {
+      "transaction_id": "TXN-0603",
+      "invoice_id": "INV-0407",
+      "amount": "27500.00"
+    },
+    {
+      "transaction_id": "TXN-0604",
+      "invoice_id": "INV-0407",
+      "amount": "82500.00"
+    },
+    {
+      "transaction_id": "TXN-0605",
+      "invoice_id": "INV-0408",
+      "amount": "13750.00"
+    },
+    {
+      "transaction_id": "TXN-0606",
+      "invoice_id": "INV-0408",
+      "amount": "41250.00"
+    },
+    {
+      "transaction_id": "TXN-0607",
+      "invoice_id": "INV-0409",
+      "amount": "13750.00"
+    },
+    {
+      "transaction_id": "TXN-0608",
+      "invoice_id": "INV-0409",
+      "amount": "41250.00"
+    },
+    {
+      "transaction_id": "TXN-0609",
+      "invoice_id": "INV-0410",
+      "amount": "20000.00"
+    },
+    {
+      "transaction_id": "TXN-0610",
+      "invoice_id": "INV-0410",
+      "amount": "60000.00"
+    }
+  ]
+}

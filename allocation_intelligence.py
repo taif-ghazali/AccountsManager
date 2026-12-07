@@ -127,6 +127,8 @@ def run(db, invoice_batch, bank_batch, lookback=30, lookahead=180):
 
 
 def decide(db, review_id, decision, amount=None, lookback=30, lookahead=180):
+    from review_authorization import require_reviewer
+    actor = require_reviewer()
     row = db.execute("SELECT * FROM allocation_review WHERE id=? AND status='pending'", (review_id,)).fetchone()
     if not row or decision not in ('approved', 'rejected'):
         raise ValueError('Review is no longer pending or the decision is invalid.')
@@ -146,7 +148,7 @@ def decide(db, review_id, decision, amount=None, lookback=30, lookahead=180):
                     AND run.proposals_json IS NOT NULL ORDER BY sc.rowid DESC LIMIT 1),'legacy')''', (review_id,))
         if cursor.rowcount != 1:
             raise ValueError('Review is no longer pending.')
-        _audit(db, (row['invoice_batch'], row['bank_batch']), {'event': 'Allocation review rejected', 'review_id': review_id})
+        _audit(db, (row['invoice_batch'], row['bank_batch']), {'event': 'Allocation review rejected', 'review_id': review_id, 'actor': actor})
         db.commit()
     except BaseException:
         db.rollback()
@@ -155,6 +157,8 @@ def decide(db, review_id, decision, amount=None, lookback=30, lookahead=180):
 
 def withdraw_rejection(db, review_id):
     """Withdraw a user's rejection for this pair, preserving all decisions in audit."""
+    from review_authorization import require_reviewer
+    actor = require_reviewer()
     if db.in_transaction:
         raise ValueError('Finish the current transaction before withdrawing a rejection.')
     try:
@@ -181,6 +185,7 @@ def withdraw_rejection(db, review_id):
             db.execute("UPDATE allocation_review SET status='withdrawn' WHERE id=? AND status='rejected'", (item,))
         _audit(db, (row['invoice_batch'], row['bank_batch']),
                {'event': 'Allocation rejection withdrawn', 'review_ids': ids,
+                'actor': actor,
                 'invoice_record_id': row['invoice_record_id'], 'bank_record_id': row['bank_record_id'],
                 'reference': row['reference']})
         db.commit()

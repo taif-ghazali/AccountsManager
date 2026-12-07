@@ -1,5 +1,6 @@
 import json
 import unittest
+from unittest.mock import patch
 from decimal import Decimal
 from allocation_balances import balances
 from allocation_intelligence import decide, run
@@ -9,6 +10,11 @@ from matching import deallocate
 
 class AllocationIntelligenceTests(unittest.TestCase):
     def setUp(self):
+        # Existing decision tests exercise an authorized reviewer session.
+        env = patch.dict('os.environ', {'LEDGERLENS_REVIEWERS':'[{"iss":"https://issuer.test","sub":"reviewer-1"}]'})
+        env.start(); self.addCleanup(env.stop)
+        session = patch('review_authorization._session_claims', return_value={'iss':'https://issuer.test','sub':'reviewer-1'})
+        session.start(); self.addCleanup(session.stop)
         self.db = connect(':memory:')
         self.addCleanup(self.db.close)
 

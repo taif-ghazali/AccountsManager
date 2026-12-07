@@ -732,12 +732,17 @@ def detect_columns(headers, rows, kind, api_key, model, sheet, filename='', shee
     encoded_sample = json.dumps(sample, default=str, ensure_ascii=False, separators=(',', ':'))
     if len(encoded_sample) > 100000:
         raise ValueError('The selected sample is too wide or contains unusually long cells. Select a smaller table.')
+    schema = interpretation_schema(
+        analysis_schema(len(headers)) if kind == 'auto' else mapping_schema(kind, len(headers)),
+        len(headers))
+    system_prompt = PROMPT + (CLASSIFICATION_PROMPT if kind == 'auto' else '') + (' The fixed_mappings are already established; suggest only unresolved_fields and do not reuse their source columns.' if partial is not None else '')
     payload = {'model': model, 'temperature': 0, 'max_completion_tokens': min(16384, 4096 + len(headers) * 64),
-               'messages': [{'role': 'system', 'content': PROMPT + (CLASSIFICATION_PROMPT if kind == 'auto' else '') + (' The fixed_mappings are already established; suggest only unresolved_fields and do not reuse their source columns.' if partial is not None else '')}, {'role': 'user', 'content': encoded_sample}],
+               'messages': [{'role': 'system', 'content': system_prompt}, {'role': 'user', 'content': encoded_sample}],
                'response_format': {'type': 'json_schema', 'json_schema': {'name': 'column_mapping', 'strict': True,
-                                   'schema': interpretation_schema(
-                                       analysis_schema(len(headers)) if kind == 'auto' else mapping_schema(kind, len(headers)),
-                                       len(headers))}}}
+                                   'schema': schema}}}
+    if provider == 'openrouter' and model == 'nvidia/nemotron-3-ultra-550b-a55b:free':
+        payload.pop('response_format')
+        payload['messages'][0]['content'] += ' Return only JSON matching this schema: ' + json.dumps(schema, separators=(',', ':'))
     request = urllib.request.Request(completion_url(provider),
         data=json.dumps(payload).encode(), headers={'Authorization': f'Bearer {api_key.strip()}', 'Content-Type': 'application/json', 'User-Agent': 'LedgerLens/0.1'})
     for attempt in range(2):

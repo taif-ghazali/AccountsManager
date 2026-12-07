@@ -1,0 +1,8 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.7, pytest-7.4.4, pluggy-1.0.0 -- C:\Users\Taif Al Ghazali\anaconda3\python.exe
+cachedir: .pytest_cache
+rootdir: D:\CUDA and more\AccountManger
+plugins: anyio-4.2.0
+collecting ... collected 1 item
+
+test_m4_commit.py::test_persistent_workbench_and_concurrent_retry 

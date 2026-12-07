@@ -1,0 +1,368 @@
+{
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "truth_pairs": 730,
+  "candidate_recalled": 730,
+  "shadow_proposal_recalled": 0,
+  "shadow_proposals": 0,
+  "shadow_usage": {
+    "calls": 1,
+    "failed": 1,
+    "latency_seconds": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "partitions": [],
+    "errors": [],
+    "timeouts": 1,
+    "observed_wait_seconds": 20.0
+  },
+  "shadow_requests": [
+    {
+      "record_ids": [
+        "0502936f-788a-482b-ad56-6a85fb2f63ef",
+        "3da76e33-fcd2-4e8b-955f-f5496bf53088",
+        "69ea35cb-21a9-43b4-8218-b2bca01e8384",
+        "de930992-2c78-46f9-bee2-aee8a0432365"
+      ],
+      "request_characters": 5999,
+      "invoice_count": 1,
+      "transaction_count": 3,
+      "candidate_relationships": 3,
+      "graph_relationships": 3,
+      "duplicate_invoice_records": 0,
+      "duplicate_transaction_records": 0,
+      "estimated_tokens_chars_div_4": 1500,
+      "context_seconds": 0.0,
+      "status": "failed",
+      "retries": 0,
+      "error_type": "TimeoutError",
+      "error": "Provider did not respond before the deadline",
+      "wait_seconds": 20.0
+    },
+    {
+      "record_ids": [
+        "0549be18-6f33-40ff-b762-e50f78dbcbff",
+        "226b2a66-575f-4f6e-98ee-ef85629f3ec2",
+        "541fd85f-7c4d-4c27-9734-17c7f47c2e88",
+        "8044f29e-7469-4a79-b91b-3930d76d3a92",
+        "c8610a67-39e8-44d2-9c12-7852a199de31"
+      ],
+      "request_characters": 7332,
+      "invoice_count": 1,
+      "transaction_count": 4,
+      "candidate_relationships": 4,
+      "graph_relationships": 4,
+      "duplicate_invoice_records": 0,
+      "duplicate_transaction_records": 0,
+      "estimated_tokens_chars_div_4": 1833,
+      "context_seconds": 0.015000000013969839,
+      "status": "not_sent",
+      "retries": 0
+    },
+    {
+      "record_ids": [
+        "05ce1b2a-f700-42a3-88cd-2f0362878189",
+        "5a150562-b768-4835-b1d0-170cb2ac8754",
+        "b4c2b52b-add5-4933-8023-a72078e81049",
+        "bcc5c621-51b3-4fa8-98f2-28d2b9a0a365"
+      ],
+      "request_characters": 6100,
+      "invoice_count": 1,
+      "transaction_count": 3,
+      "candidate_relationships": 3,
+      "graph_relationships": 3,
+      "duplicate_invoice_records": 0,
+      "duplicate_transaction_records": 0,
+      "estimated_tokens_chars_div_4": 1525,
+      "context_seconds": 0.0,
+      "status": "not_sent",
+      "retries": 0
+    },
+    {
+      "record_ids": [
+        "2e98e970-29cd-4a8b-a056-93376bf58b1d",
+        "83508ba1-146b-483e-b499-26dca64298fa",
+        "917bcdbe-a129-4644-85f7-14a3d4aa861a",
+        "a0e13772-194d-42ab-813d-3af4f5e4df38",
+        "dd423777-cf4a-4d77-8212-b36a88e1344d"
+      ],
+      "request_characters": 7395,
+      "invoice_count": 1,
+      "transaction_count": 4,
+      "candidate_relationships": 4,
+      "graph_relationships": 4,
+      "duplicate_invoice_records": 0,
+      "duplicate_transaction_records": 0,
+      "estimated_tokens_chars_div_4": 1849,
+      "context_seconds": 0.0,
+      "status": "not_sent",
+      "retries": 0
+    },
+    {
+      "record_ids": [
+        "424c7e90-0d47-4559-8dcb-905651141849",
+        "511964d3-ea95-47c1-8771-2ccc69a84201",
+        "6cc8c2ef-3d24-4c1f-bc4e-3ee9a8ddb630",
+        "87a1098f-f024-4562-a0e3-be87cb9a567d"
+      ],
+      "request_characters": 6069,
+      "invoice_count": 1,
+      "transaction_count": 3,
+      "candidate_relationships": 3,
+      "graph_relationships": 3,
+      "duplicate_invoice_records": 0,
+      "duplicate_transaction_records": 0,
+      "estimated_tokens_chars_div_4": 1518,
+      "context_seconds": 0.0,
+      "status": "not_sent",
+      "retries": 0
+    },
+    {
+      "record_ids": [
+        "47edb7ec-5cc9-4cd3-b5f8-b0bb1c305928",
+        "ae131d77-f930-4a89-ab28-77ab4804d3ff",
+        "b221a651-78dc-4b0e-95d7-947e29a22b2b",
+        "e3273d1b-4170-4759-9c3b-a1c0920f30f5"
+      ],
+      "request_characters": 6102,
+      "invoice_count": 1,
+      "transaction_count": 3,
+      "candidate_relationships": 3,
+      "graph_relationships": 3,
+      "duplicate_invoice_records": 0,
+      "duplicate_transaction_records": 0,
+      "estimated_tokens_chars_div_4": 1526,
+      "context_seconds": 0.0,
+      "status": "not_sent",
+      "retries": 0
+    },
+    {
+      "record_ids": [
+        "57c7bd4f-b61a-4fdd-afb7-85fbe30a580e",
+        "5d460415-34ca-4ae7-ad00-9c2bac94287a",
+        "8d542b65-51a5-4223-815c-34e24e41b828",
+        "c49d52fc-9c1e-44c6-a0ed-2e8e3fe0e507",
+        "fa037973-74db-4978-8dc2-e561def855ce"
+      ],
+      "request_characters": 7436,
+      "invoice_count": 1,
+      "transaction_count": 4,
+      "candidate_relationships": 4,
+      "graph_relationships": 4,
+      "duplicate_invoice_records": 0,
+      "duplicate_transaction_records": 0,
+      "estimated_tokens_chars_div_4": 1859,
+      "context_seconds": 0.0,
+      "status": "not_sent",
+      "retries": 0
+    },
+    {
+      "record_ids": [
+        "c27fe4f4-d19c-4e89-ac5b-c2047df39ef1",
+        "e8b4a79b-4c03-45d5-9ec5-2dc4d73bd4b9"
+      ],
+      "request_characters": 3342,
+      "invoice_count": 1,
+      "transaction_count": 1,
+      "candidate_relationships": 0,
+      "graph_relationships": 1,
+      "duplicate_invoice_records": 0,
+      "duplicate_transaction_records": 0,
+      "estimated_tokens_chars_div_4": 836,
+      "context_seconds": 0.0,
+      "status": "not_sent",
+      "retries": 0
+    }
+  ],
+  "shadow_seconds": 29.54700000002049,
+  "committed_correct": 356,
+  "committed_incorrect": 0,
+  "missed_expected": 374,
+  "review_transactions": 344,
+  "allocated_transactions": 356,
+  "routing": {
+    "total_transactions": 700,
+    "transactions_considered": 700,
+    "ineligible_or_closed": 0,
+    "resolved_without_ai": 356,
+    "sent_to_ai": 3,
+    "fallback_transactions": 344,
+    "unmatched_without_ai": 0,
+    "manual_review_transactions": 344,
+    "ai_without_proposal": 3,
+    "ai_calls": 1,
+    "provider_failure": null,
+    "fallback_request_too_large": true
+  },
+  "hybrid_usage": {
+    "calls": 1,
+    "failed": 1,
+    "latency_seconds": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "partitions": [],
+    "errors": [],
+    "timeouts": 1,
+    "observed_wait_seconds": 30.01600000000326,
+    "requests": [
+      {
+        "record_ids": [
+          "0502936f-788a-482b-ad56-6a85fb2f63ef",
+          "3da76e33-fcd2-4e8b-955f-f5496bf53088",
+          "69ea35cb-21a9-43b4-8218-b2bca01e8384",
+          "de930992-2c78-46f9-bee2-aee8a0432365"
+        ],
+        "request_characters": 5999,
+        "invoice_count": 1,
+        "transaction_count": 3,
+        "candidate_relationships": 3,
+        "graph_relationships": 3,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1500,
+        "context_seconds": 0.0,
+        "status": "failed",
+        "retries": 0,
+        "error_type": "TimeoutError",
+        "error": "Provider did not respond before the deadline",
+        "wait_seconds": 30.01600000000326
+      },
+      {
+        "record_ids": [
+          "0549be18-6f33-40ff-b762-e50f78dbcbff",
+          "226b2a66-575f-4f6e-98ee-ef85629f3ec2",
+          "541fd85f-7c4d-4c27-9734-17c7f47c2e88",
+          "8044f29e-7469-4a79-b91b-3930d76d3a92",
+          "c8610a67-39e8-44d2-9c12-7852a199de31"
+        ],
+        "request_characters": 7332,
+        "invoice_count": 1,
+        "transaction_count": 4,
+        "candidate_relationships": 4,
+        "graph_relationships": 4,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1833,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "05ce1b2a-f700-42a3-88cd-2f0362878189",
+          "5a150562-b768-4835-b1d0-170cb2ac8754",
+          "b4c2b52b-add5-4933-8023-a72078e81049",
+          "bcc5c621-51b3-4fa8-98f2-28d2b9a0a365"
+        ],
+        "request_characters": 6100,
+        "invoice_count": 1,
+        "transaction_count": 3,
+        "candidate_relationships": 3,
+        "graph_relationships": 3,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1525,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "2e98e970-29cd-4a8b-a056-93376bf58b1d",
+          "83508ba1-146b-483e-b499-26dca64298fa",
+          "917bcdbe-a129-4644-85f7-14a3d4aa861a",
+          "a0e13772-194d-42ab-813d-3af4f5e4df38",
+          "dd423777-cf4a-4d77-8212-b36a88e1344d"
+        ],
+        "request_characters": 7395,
+        "invoice_count": 1,
+        "transaction_count": 4,
+        "candidate_relationships": 4,
+        "graph_relationships": 4,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1849,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "424c7e90-0d47-4559-8dcb-905651141849",
+          "511964d3-ea95-47c1-8771-2ccc69a84201",
+          "6cc8c2ef-3d24-4c1f-bc4e-3ee9a8ddb630",
+          "87a1098f-f024-4562-a0e3-be87cb9a567d"
+        ],
+        "request_characters": 6069,
+        "invoice_count": 1,
+        "transaction_count": 3,
+        "candidate_relationships": 3,
+        "graph_relationships": 3,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1518,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "47edb7ec-5cc9-4cd3-b5f8-b0bb1c305928",
+          "ae131d77-f930-4a89-ab28-77ab4804d3ff",
+          "b221a651-78dc-4b0e-95d7-947e29a22b2b",
+          "e3273d1b-4170-4759-9c3b-a1c0920f30f5"
+        ],
+        "request_characters": 6102,
+        "invoice_count": 1,
+        "transaction_count": 3,
+        "candidate_relationships": 3,
+        "graph_relationships": 3,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1526,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "57c7bd4f-b61a-4fdd-afb7-85fbe30a580e",
+          "5d460415-34ca-4ae7-ad00-9c2bac94287a",
+          "8d542b65-51a5-4223-815c-34e24e41b828",
+          "c49d52fc-9c1e-44c6-a0ed-2e8e3fe0e507",
+          "fa037973-74db-4978-8dc2-e561def855ce"
+        ],
+        "request_characters": 7436,
+        "invoice_count": 1,
+        "transaction_count": 4,
+        "candidate_relationships": 4,
+        "graph_relationships": 4,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1859,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "c27fe4f4-d19c-4e89-ac5b-c2047df39ef1",
+          "e8b4a79b-4c03-45d5-9ec5-2dc4d73bd4b9"
+        ],
+        "request_characters": 3342,
+        "invoice_count": 1,
+        "transaction_count": 1,
+        "candidate_relationships": 0,
+        "graph_relationships": 1,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 836,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      }
+    ]
+  },
+  "hybrid_seconds": 96.09400000004098
+}

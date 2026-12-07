@@ -1,0 +1,8 @@
+[
+  {
+    "case": "exact",
+    "latency_seconds": 0.5470000000204891,
+    "error_type": "HTTPError",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

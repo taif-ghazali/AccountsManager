@@ -2,12 +2,13 @@
 import json
 import streamlit as st
 from ledger import bank_batch_warnings
-from matching import allocations, confirm_allocation, deallocate, inspect
+from matching import allocations, manual_confirm_allocation, manual_deallocate, inspect
 from allocation_balances import balances
 from ai_allocation import run as run_allocation_intelligence, current_scope
 from allocation_intelligence import decide as decide_allocation, withdraw_rejection
 from server_config import ai_config
 from customer_identity import add_alias, revoke_alias
+from presentation import render_page_header, render_reconciliation_kpis
 
 SETTLEMENT_BADGES = {'settled': '🟢 Settled', 'partially settled': '🟡 Partially settled',
                      'unsettled': '🔴 Unsettled', 'needs investigation': '⚪ Needs investigation'}
@@ -59,18 +60,43 @@ def created_allocation_rows(db, allocation_ids, invoice_batch, bank_batch):
 
 
 def show_workbench(db):
-    st.header('Reconciliation Workbench')
-    st.write('Import and normalize both datasets on the Imports page, then select them here.')
+    from review_authorization import require_reviewer, ReviewAuthorizationError, oidc_configured
+    try:
+        actor = require_reviewer()
+        reviewer_authorized = True
+    except ReviewAuthorizationError:
+        actor = None
+        reviewer_authorized = False
+    render_page_header(
+        'Reconciliation Workbench',
+        'Reconcile imported invoices against bank transactions, review exceptions, and manage allocations.',
+        'Reviewer active' if reviewer_authorized else 'Read-only view',
+        'ok' if reviewer_authorized else 'warn',
+    )
+    if reviewer_authorized:
+        if actor == 'local:reviewer':
+            st.caption('Reviewer mode: local demo (`LEDGERLENS_LOCAL_REVIEWER=1`).')
+    else:
+        if oidc_configured():
+            st.info('Sign in with an authorized reviewer account to approve, reject or manually change allocations.')
+            if not getattr(st.user, 'is_logged_in', False) and st.button('Sign in as reviewer'):
+                try:
+                    st.login()
+                except Exception as error:
+                    st.error(str(error))
+        else:
+            st.info('Reviewer actions are locked. Set `LEDGERLENS_LOCAL_REVIEWER=1` for local demo mode, or configure OIDC reviewer authentication.')
     batches = db.execute("SELECT id, filename, sheet, created, kind FROM batch WHERE workspace_id='local' ORDER BY created DESC").fetchall()
-    def choose(kind, label):
+    def choose(kind, label, container):
         options = {row['id']: row for row in batches if row['kind'] == kind}
         key = 'workbench-' + kind + '-batch'
         if st.session_state.get(key) not in options:
             st.session_state[key] = None
-        return st.selectbox(label, [None, *options], key=key, format_func=lambda key: 'Select an import' if key is None else
-                            f"{options[key]['filename']} · {options[key]['sheet']} · {options[key]['created'][:19]}")
-    invoice_batch = choose('invoice', 'Invoice register')
-    bank_batch = choose('bank', 'Bank statement')
+        return container.selectbox(label, [None, *options], key=key, format_func=lambda key: 'Select an import' if key is None else
+                                   f"{options[key]['filename']} · {options[key]['sheet']} · {options[key]['created'][:19]}")
+    sel_col1, sel_col2 = st.columns(2)
+    invoice_batch = choose('invoice', 'Invoice register', sel_col1)
+    bank_batch = choose('bank', 'Bank statement', sel_col2)
     if not invoice_batch or not bank_batch:
         return
     st.subheader('Dataset status')
@@ -89,8 +115,9 @@ def show_workbench(db):
             for warning in bank_batch_warnings(db, batch):
                 st.warning(warning['message'])
     st.caption('Use Imports and select the batch in Import history to inspect or correct a row.')
-    lookback = st.number_input('Days before invoice date', min_value=0, max_value=36500, value=30)
-    lookahead = st.number_input('Days after invoice date', min_value=0, max_value=36500, value=180)
+    w_col1, w_col2 = st.columns(2)
+    lookback = w_col1.number_input('Days before invoice date', min_value=0, max_value=36500, value=30)
+    lookahead = w_col2.number_input('Days after invoice date', min_value=0, max_value=36500, value=180)
     with st.expander('Customer aliases'):
         st.caption('Add an alias only after confirming both names identify the same customer.')
         with st.form('customer-alias-form', clear_on_submit=True):
@@ -113,46 +140,54 @@ def show_workbench(db):
                         st.rerun()
                     except ValueError as error:
                         st.error(str(error))
-    st.subheader('AI payment allocation')
-    st.caption('Verified references can be allocated deterministically. Unresolved cases use the configured AI provider; exceptions remain available for review.')
-    provider, api_key, configured_model = ai_config()
-    st.caption(f'AI fallback: {provider} · {configured_model} · ' + ('credential configured' if api_key else 'credential missing'))
-    if provider == 'openrouter' and configured_model == 'nvidia/nemotron-3-ultra-550b-a55b:free':
-        st.warning('NVIDIA asks users not to submit confidential or personal data to this free endpoint. Review the provider terms before sending financial records. https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free')
-    deterministic = st.checkbox('Experimental deterministic routing', value=True,
-        help='Use verified references first, then send unresolved candidates to NVIDIA Nemotron. Turn this off to use the AI-only workflow.')
-    nvidia_ready = provider == 'openrouter' and configured_model.lower().startswith('nvidia/nemotron') and bool(api_key)
-    if deterministic and not nvidia_ready:
-        st.warning('Experimental routing requires OpenRouter with an NVIDIA Nemotron model and an API key. Configure AI_PROVIDER, OPENROUTER_MODEL and OPENROUTER_API_KEY, or turn off experimental routing.')
-    cols = st.columns(2)
-    continue_run = cols[0].button('Continue reconciliation', disabled=deterministic and not nvidia_ready)
-    fresh_run = cols[1].button('Start fresh reconciliation', disabled=deterministic and not nvidia_ready)
-    st.caption('Continue preserves applicable reconciliation decisions. Fresh starts from current balances with a separate decision-history scope. Both modes use the same eligibility and validation rules: qualifying proposals are allocated automatically and exceptions remain available for review.')
-    if continue_run or fresh_run:
-        try:
-            outcome = run_allocation_intelligence(db, invoice_batch, bank_batch, lookback, lookahead, mode='fresh' if fresh_run else 'continue', deterministic=deterministic)
-            if outcome.get('routing') is not None:
-                routing = outcome['routing']
-                st.subheader('Reconciliation results')
-                columns = st.columns(3)
-                columns[0].metric('Deterministically resolved transactions', routing['resolved_without_ai'])
-                columns[1].metric('Transactions sent to AI fallback', routing['sent_to_ai'])
-                columns[2].metric('Transactions requiring review', routing['manual_review_transactions'])
-                columns = st.columns(3)
-                columns[0].metric('Unmatched: no candidate', routing['unmatched_without_ai'])
-                columns[1].metric('AI returned no proposal', routing['ai_without_proposal'])
-                columns[2].metric('Allocation relationships created', len(outcome['executed']))
-                st.caption('No AI proposal does not necessarily mean unmatched; review the unresolved transactions and run diagnostics.')
-                with st.expander('Transaction routing details', expanded=True):
-                    st.dataframe(outcome.get('routing_details', []))
-                if outcome['executed']:
-                    st.write('Allocations created in this run')
-                    st.dataframe(created_allocation_rows(db, outcome['executed'], invoice_batch, bank_batch))
-            st.success(f"Confirmed {len(outcome['executed'])} allocations; {len(outcome['review'])} proposals require review; {len(outcome['rejected'])} rejected.")
-            with st.expander('AI proposals and reasoning'):
-                st.json({'model': outcome['model'], 'proposals': outcome['proposals']})
-        except ValueError as error:
-            st.error(str(error))
+    from m4_commit import synthetic_mode
+    if synthetic_mode():
+        from proposal_review import show_review
+        show_review(db, invoice_batch, bank_batch, lookback, lookahead)
+    else:
+        st.subheader('AI payment allocation')
+        st.caption('Verified references can be allocated deterministically. Unresolved cases use the configured AI provider; exceptions remain available for review.')
+        provider, api_key, configured_model = ai_config()
+        st.caption(f'AI fallback: {provider} · {configured_model} · ' + ('credential configured' if api_key else 'credential missing'))
+        if provider == 'openrouter' and configured_model == 'nvidia/nemotron-3-ultra-550b-a55b:free':
+            st.warning('NVIDIA asks users not to submit confidential or personal data to this free endpoint. Review the provider terms before sending financial records. https://openrouter.ai/nvidia/nemotron-3-ultra-550b-a55b:free')
+        deterministic = st.checkbox('Deterministic reference routing', value=True,
+            help='Resolve verified references locally first, then optionally send unresolved candidates to the configured AI provider. Turn this off to use the AI-only workflow.')
+        if deterministic and not api_key:
+            st.info('No AI API key is configured. Deterministic reconciliation will run locally and route unresolved transactions to human review.')
+        elif not deterministic and not api_key:
+            st.warning('AI-only reconciliation requires a configured AI provider and API key.')
+        cols = st.columns(2)
+        continue_run = cols[0].button('Continue reconciliation', type='primary', disabled=not deterministic and not api_key)
+        fresh_run = cols[1].button('Start fresh reconciliation', disabled=not deterministic and not api_key)
+        st.caption('Continue preserves applicable reconciliation decisions. Fresh starts from current balances with a separate decision-history scope. Both modes validate proposals before accepting them; ambiguous cases require review.')
+        if continue_run or fresh_run:
+            try:
+                outcome = run_allocation_intelligence(db, invoice_batch, bank_batch, lookback, lookahead, mode='fresh' if fresh_run else 'continue', deterministic=deterministic, review_ai=True)
+                if outcome.get('routing') is not None:
+                    routing = outcome['routing']
+                    st.subheader('Reconciliation results')
+                    columns = st.columns(3)
+                    columns[0].metric('Deterministically resolved transactions', routing['resolved_without_ai'])
+                    columns[1].metric('Transactions sent to AI fallback', routing['sent_to_ai'])
+                    columns[2].metric('Transactions requiring review', routing['manual_review_transactions'])
+                    columns = st.columns(3)
+                    columns[0].metric('Unmatched: no candidate', routing['unmatched_without_ai'])
+                    columns[1].metric('AI returned no proposal', routing['ai_without_proposal'])
+                    columns[2].metric('Allocation relationships created', len(outcome['executed']))
+                    if routing.get('provider_failure'):
+                        st.info(f"AI fallback skipped ({routing['provider_failure']}). Unresolved transactions were placed in review.")
+                    st.caption('No AI proposal does not necessarily mean unmatched; review the unresolved transactions and run diagnostics.')
+                    with st.expander('Transaction routing details', expanded=True):
+                        st.dataframe(outcome.get('routing_details', []))
+                    if outcome['executed']:
+                        st.write('Allocations created in this run')
+                        st.dataframe(created_allocation_rows(db, outcome['executed'], invoice_batch, bank_batch))
+                st.success(f"Confirmed {len(outcome['executed'])} allocations; {len(outcome['review'])} proposals require review; {len(outcome['rejected'])} rejected.")
+                with st.expander('AI proposals and reasoning'):
+                    st.json({'model': outcome['model'], 'proposals': outcome['proposals']})
+            except ValueError as error:
+                st.error(str(error))
     runs = db.execute('''SELECT r.*, s.scope_id, s.mode FROM ai_allocation_run r LEFT JOIN ai_run_scope s ON s.run_id=r.id
                          WHERE r.invoice_batch=? AND r.bank_batch=? ORDER BY r.created DESC LIMIT 20''', (invoice_batch, bank_batch)).fetchall()
     with st.expander(f'AI run diagnostics ({len(runs)})'):
@@ -173,18 +208,22 @@ def show_workbench(db):
     with st.expander(f'Allocation exceptions ({len(reviews)})', expanded=bool(reviews)):
         for review in reviews:
             bank_info = json.loads(db.execute('SELECT normalized FROM record WHERE id=?', (review['bank_record_id'],)).fetchone()[0])
-            st.write(f"{review['reference']} · {bank_info.get('transaction_id') or 'Payment'} · {', '.join(json.loads(review['reasons']))}")
-            amount = st.text_input('Proposed amount', value=review['amount_decimal'] or '', key='review-amount-' + review['id'])
-            cols = st.columns(2)
-            if cols[0].button('Approve allocation', key='approve-' + review['id'], disabled=not review['invoice_record_id']):
-                try:
-                    decide_allocation(db, review['id'], 'approved', amount, lookback, lookahead)
-                    st.rerun()
-                except ValueError as error:
-                    st.error(str(error))
-            if cols[1].button('Reject proposal', key='reject-' + review['id']):
-                decide_allocation(db, review['id'], 'rejected')
-                st.rerun()
+            with st.container(border=True):
+                st.write(f"{review['reference']} · {bank_info.get('transaction_id') or 'Payment'} · {', '.join(json.loads(review['reasons']))}")
+                amount = st.text_input('Proposed amount', value=review['amount_decimal'] or '', key='review-amount-' + review['id'])
+                cols = st.columns(2)
+                if cols[0].button('Approve allocation', type='primary', key='approve-' + review['id'], disabled=not reviewer_authorized or not review['invoice_record_id']):
+                    try:
+                        decide_allocation(db, review['id'], 'approved', amount, lookback, lookahead)
+                        st.rerun()
+                    except ValueError as error:
+                        st.error(str(error))
+                if cols[1].button('Reject proposal', key='reject-' + review['id'], disabled=not reviewer_authorized):
+                    try:
+                        decide_allocation(db, review['id'], 'rejected')
+                        st.rerun()
+                    except ValueError as error:
+                        st.error(str(error))
     rejected = db.execute('''SELECT ar.*, i.normalized AS invoice_data, b.normalized AS bank_data
         FROM allocation_review ar LEFT JOIN record i ON i.id=ar.invoice_record_id JOIN record b ON b.id=ar.bank_record_id
         LEFT JOIN ai_review_scope s ON s.review_id=ar.id
@@ -201,7 +240,7 @@ def show_workbench(db):
             invoice_data = json.loads(item['invoice_data']) if item['invoice_data'] else {}
             bank_data = json.loads(item['bank_data'])
             st.write(f"{invoice_data.get('invoice_number') or item['reference']} · {bank_data.get('transaction_id') or 'Payment'} · {len(items)} rejection(s)")
-            if st.button('Withdraw rejection', key='withdraw-' + item['id']):
+            if st.button('Withdraw rejection', key='withdraw-' + item['id'], disabled=not reviewer_authorized):
                 try:
                     withdraw_rejection(db, item['id'])
                     st.rerun()
@@ -218,11 +257,12 @@ def show_workbench(db):
                        'Reasons': '; '.join(json.loads(row['reasons']))} for row in history])
     result = inspect(db, invoice_batch, bank_batch, lookback, lookahead)
     st.write(f"Matching eligible · invoices: {len(result['eligible']['invoice'])} · bank transactions: {len(result['eligible']['bank'])}")
-    st.subheader('Established matches')
     stored = allocations(db, invoice_batch, bank_batch)
-    with st.expander('Allocation balances'):
+    invoice_items, bank_items = balances(db, invoice_batch), balances(db, bank_batch)
+    render_reconciliation_kpis(invoice_items, bank_items, len(stored), len(reviews))
+    st.subheader('Established matches')
+    with st.expander('Allocation balances', expanded=True):
         st.caption('Active proposed and confirmed allocations reserve balance, including allocations to other imports. Reversed allocations are excluded.')
-        invoice_items, bank_items = balances(db, invoice_batch), balances(db, bank_batch)
         references = invoice_references_by_payment(db, bank_batch)
         counts = settlement_counts(invoice_items)
         st.write('Invoices')
@@ -242,21 +282,21 @@ def show_workbench(db):
         st.caption('Choose an invoice, a payment and an amount. Confirm each relationship explicitly, including payments shared across customers.')
         invoice_options = {item['id']: item for item in invoice_items if item['valid'] and item['remaining'] > 0}
         bank_options = {item['id']: item for item in bank_items if item['valid'] and item['remaining'] > 0}
-        def label(options, key):
+        def option_label(options, key):
             if key is None:
                 return 'Select a record'
             item = options[key]
             return f"Row {item['row']} · {item['identifier'] or key} · {item['counterparty'] or 'Counterparty not provided'} · {item['remaining']} {item['currency']} available"
-        chosen_invoice = st.selectbox('Invoice to allocate', [None, *invoice_options], format_func=lambda key: label(invoice_options, key))
-        chosen_bank = st.selectbox('Payment to allocate', [None, *bank_options], format_func=lambda key: label(bank_options, key))
+        chosen_invoice = st.selectbox('Invoice to allocate', [None, *invoice_options], format_func=lambda key: option_label(invoice_options, key))
+        chosen_bank = st.selectbox('Payment to allocate', [None, *bank_options], format_func=lambda key: option_label(bank_options, key))
         if chosen_invoice:
             invoice_data = json.loads(db.execute('SELECT normalized FROM record WHERE id=?', (chosen_invoice,)).fetchone()[0])
             if any(invoice_data.get(field) is not None for field in ('reported_paid', 'reported_outstanding')):
                 st.warning('This invoice has reported payment observations. The available balance shown here does not deduct those observations; check their cutoff and avoid counting a payment twice.')
         chosen_amount = st.text_input('Allocation amount')
-        if st.button('Confirm allocation', disabled=not (chosen_invoice and chosen_bank)):
+        if st.button('Confirm allocation', type='primary', disabled=not reviewer_authorized or not (chosen_invoice and chosen_bank)):
             try:
-                confirm_allocation(db, chosen_invoice, chosen_bank, chosen_amount, lookback, lookahead)
+                manual_confirm_allocation(db, chosen_invoice, chosen_bank, chosen_amount, lookback, lookahead)
             except ValueError as error:
                 st.error(str(error))
             else:
@@ -266,13 +306,13 @@ def show_workbench(db):
         with st.expander(f"Invoice row {allocation['invoice_row']} · bank row {allocation['bank_row']} · {allocation['amount_decimal']} {allocation['currency']}"):
             st.json(allocation)
             reverse_key = f"reverse-allocation-{allocation['id']}"
-            if st.button('Reverse this allocation', key=reverse_key):
+            if st.button('Reverse this allocation', key=reverse_key, disabled=not reviewer_authorized):
                 st.session_state['pending-reversal'] = allocation['id']
             if st.session_state.get('pending-reversal') == allocation['id']:
                 st.warning('Reverse this allocation and restore its amount to both records?')
                 if st.button('Confirm reversal', key=f"confirm-{reverse_key}"):
                     try:
-                        deallocate(db, allocation['id'], allocation['invoice_record_id'])
+                        manual_deallocate(db, allocation['id'], allocation['invoice_record_id'])
                     except ValueError as error:
                         st.error(str(error))
                     else:
@@ -284,9 +324,11 @@ def show_workbench(db):
     if not stored:
         st.write('No established matches.')
     def display(items):
-        return [{'Row': item['row'], 'Record ID': item['id'], 'Amount': str(item['amount']),
+        return [{'Row': item['row'], 'Record ID': item['id'],
+                 'Amount': str(item.get('remaining', item['amount'])),
                  'Identifier': item['data'].get('invoice_number') or item['data'].get('transaction_id'),
-                 'Counterparty': item['data'].get('counterparty')} for item in items]
+                 'Counterparty': item['data'].get('counterparty'),
+                 'Status': item.get('settlement_status', 'unsettled')} for item in items]
     st.subheader('Unmatched invoices')
     st.dataframe(display(result['unmatched_invoices'] + [c['invoice'] for c in result['matches']]))
     st.subheader('Unmatched bank transactions')
@@ -315,7 +357,7 @@ def show_workbench(db):
             if not active:
                 continue
             key = f"deallocate-{item['id']}-{active['id']}"
-            if columns[4].button('Deallocate', key=key):
+            if columns[4].button('Deallocate', key=key, disabled=not reviewer_authorized):
                 st.session_state['pending-deallocation'] = (active['id'], item['id'])
             if st.session_state.get('pending-deallocation') == (active['id'], item['id']):
                 st.warning(f"Release the existing allocation between invoice row {active['invoice_row']} "
@@ -323,7 +365,7 @@ def show_workbench(db):
                            "Both records will return to eligibility checks; no new match will be confirmed.")
                 if st.button('Confirm deallocation', key=f'confirm-{key}'):
                     try:
-                        deallocate(db, active['id'], item['id'])
+                        manual_deallocate(db, active['id'], item['id'])
                     except ValueError as error:
                         st.error(str(error))
                     else:

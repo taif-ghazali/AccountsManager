@@ -15,7 +15,10 @@ def assess_edge(db, invoice, bank, amount, banks, lookback, lookahead):
     if not invoice:
         return reasons + ['Unresolved invoice reference'], None
     i, b = invoice['normalized'], bank['normalized']
-    if bank_relationship_state(db, bank['record_id'])['blockers']:
+    relationships = bank.get('bank_relationships')
+    if relationships is None:
+        relationships = bank_relationship_state(db, bank['record_id'])
+    if relationships['blockers']:
         return reasons, 'Bank transaction relationship prevents allocation or requires review'
     if not bank_status_allows_allocation(b):
         return reasons, 'Source transaction status prevents allocation or requires review'

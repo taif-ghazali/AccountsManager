@@ -1,0 +1,11 @@
+{
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "results": [
+    {
+      "case": "exact",
+      "latency_seconds": 0.4690000000409782,
+      "error_type": "HTTPError",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ]
+}

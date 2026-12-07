@@ -1,0 +1,243 @@
+{
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "truth_pairs": 730,
+  "candidate_recalled": 730,
+  "shadow_proposal_recalled": 0,
+  "shadow_proposals": 0,
+  "shadow_usage": {
+    "calls": 1,
+    "failed": 1,
+    "latency_seconds": 0.0,
+    "prompt_tokens": 0,
+    "completion_tokens": 0,
+    "total_tokens": 0,
+    "partitions": [],
+    "errors": [],
+    "timeouts": 1,
+    "observed_wait_seconds": 20.0
+  },
+  "shadow_seconds": 29.76500000001397,
+  "committed_correct": 356,
+  "committed_incorrect": 0,
+  "missed_expected": 374,
+  "review_transactions": 344,
+  "allocated_transactions": 356,
+  "routing": {
+    "total_transactions": 700,
+    "transactions_considered": 700,
+    "ineligible_or_closed": 0,
+    "resolved_without_ai": 356,
+    "sent_to_ai": 7,
+    "fallback_transactions": 344,
+    "unmatched_without_ai": 0,
+    "manual_review_transactions": 344,
+    "ai_without_proposal": 7,
+    "ai_calls": 2,
+    "provider_failure": null,
+    "fallback_request_too_large": true
+  },
+  "hybrid_usage": {
+    "calls": 2,
+    "failed": 1,
+    "latency_seconds": 24.96799999999348,
+    "prompt_tokens": 2073,
+    "completion_tokens": 1936,
+    "total_tokens": 4009,
+    "partitions": [
+      {
+        "usage": {
+          "prompt_tokens": 2073,
+          "completion_tokens": 1936,
+          "total_tokens": 4009,
+          "cost": 0,
+          "is_byok": false,
+          "prompt_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0,
+            "audio_tokens": 0,
+            "video_tokens": 0
+          },
+          "cost_details": {
+            "upstream_inference_cost": 0,
+            "upstream_inference_prompt_cost": 0,
+            "upstream_inference_completions_cost": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 859,
+            "image_tokens": 0,
+            "audio_tokens": 0
+          }
+        },
+        "latency_seconds": 24.96799999999348,
+        "request_bytes": 7052,
+        "headers_seconds": 3.187000000034459,
+        "body_read_seconds": 21.780999999959022,
+        "envelope_parse_seconds": 0.0,
+        "proposal_parse_seconds": 0.0
+      }
+    ],
+    "errors": [],
+    "timeouts": 1,
+    "observed_wait_seconds": 54.96799999999348,
+    "requests": [
+      {
+        "record_ids": [
+          "0341333b-39aa-433e-beb1-a9f9677493c6",
+          "571fa34d-e402-4886-a28c-3bce9e7e624b",
+          "8b90327d-2a76-4719-9d98-ba5afdec3298",
+          "ab593638-f2a2-4d68-bdb7-c0df92481d43"
+        ],
+        "request_characters": 7052,
+        "invoice_count": 1,
+        "transaction_count": 3,
+        "candidate_relationships": 3,
+        "graph_relationships": 3,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1763,
+        "context_seconds": 0.0,
+        "status": "completed",
+        "retries": 0,
+        "wait_seconds": 24.96799999999348
+      },
+      {
+        "record_ids": [
+          "0a2a02a9-e4f8-4fb4-89b3-4b967753259e",
+          "0d530219-1ac7-4383-9a81-b0d43b9b6296",
+          "0f91cccb-aec1-4df1-9352-6e9ac64933e9",
+          "3e7cbf0d-d950-4c5e-a9c9-65d185188ba2",
+          "9c07d1cc-bc26-4f47-922c-6a614676354c"
+        ],
+        "request_characters": 8448,
+        "invoice_count": 1,
+        "transaction_count": 4,
+        "candidate_relationships": 4,
+        "graph_relationships": 4,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 2112,
+        "context_seconds": 0.0,
+        "status": "failed",
+        "retries": 0,
+        "error_type": "TimeoutError",
+        "error": "Provider did not respond before the deadline",
+        "wait_seconds": 30.0
+      },
+      {
+        "record_ids": [
+          "1b1d0599-bed6-4eca-adcb-71437835f126",
+          "4d8b9dfb-f355-4018-afa2-e8eaa7cc6576",
+          "73cac149-d775-42f4-955f-f155c7ac6c87",
+          "b26dda40-0a3f-4538-9e4e-9b1f7b3e546c",
+          "fb369c1b-9076-4268-9d32-5e65c6305d93"
+        ],
+        "request_characters": 8489,
+        "invoice_count": 1,
+        "transaction_count": 4,
+        "candidate_relationships": 4,
+        "graph_relationships": 4,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 2123,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "1d9f0593-deae-42b3-9e5f-4db1db79b715",
+          "5adfb13c-9ef1-4534-a79b-48b3dba82a8e",
+          "66fea98d-2b61-40b0-af9b-d3157ada93de",
+          "6a5bdcb7-98aa-468c-a85a-3df4aae5d673"
+        ],
+        "request_characters": 7153,
+        "invoice_count": 1,
+        "transaction_count": 3,
+        "candidate_relationships": 3,
+        "graph_relationships": 3,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1789,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "1f3e6e89-fda7-42c7-b333-b3a92dee9c08",
+          "4cb152ab-6fdb-490b-96d7-35ac7bf2e1b1",
+          "65de3866-a0ca-4f2e-812a-3c6fd5da328f",
+          "6a7cd066-a645-4bfc-a1b0-a8093e7576d4",
+          "a390d041-be40-4a33-b557-b43916d19ba3"
+        ],
+        "request_characters": 8385,
+        "invoice_count": 1,
+        "transaction_count": 4,
+        "candidate_relationships": 4,
+        "graph_relationships": 4,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 2097,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "28f4520e-505d-4ae2-9d0b-153ba4d56c62",
+          "3e3ef55d-6a44-4d49-b9c3-5ab25ab2b23f",
+          "75d673e5-5444-41b9-a725-47114588f6a2",
+          "90213797-ef67-4742-b537-ae32f90e90fd"
+        ],
+        "request_characters": 7122,
+        "invoice_count": 1,
+        "transaction_count": 3,
+        "candidate_relationships": 3,
+        "graph_relationships": 3,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1781,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "5c6ce29b-dd09-4b56-9c7e-55aba40fbeb7",
+          "8125239a-be9c-4af1-962a-ee865696f600",
+          "ba0fbcc4-e2f0-48a4-b3ae-473cd9ea5584",
+          "f86151b8-f14c-4d48-9dc4-e8cda39103a8"
+        ],
+        "request_characters": 7155,
+        "invoice_count": 1,
+        "transaction_count": 3,
+        "candidate_relationships": 3,
+        "graph_relationships": 3,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1789,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      },
+      {
+        "record_ids": [
+          "7592a25d-2d59-483b-99b5-bc463ec99069",
+          "a54f4f6e-5c13-4d67-815c-e22d4efe29e3"
+        ],
+        "request_characters": 4395,
+        "invoice_count": 1,
+        "transaction_count": 1,
+        "candidate_relationships": 0,
+        "graph_relationships": 1,
+        "duplicate_invoice_records": 0,
+        "duplicate_transaction_records": 0,
+        "estimated_tokens_chars_div_4": 1099,
+        "context_seconds": 0.0,
+        "status": "not_sent",
+        "retries": 0
+      }
+    ]
+  },
+  "hybrid_seconds": 123.04699999996228
+}

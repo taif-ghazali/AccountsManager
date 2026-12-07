@@ -71,7 +71,8 @@ def pending_review_conflict(db, context, entries):
     return None
 
 
-def plan_routes(db, context, lookback, lookahead, scope_id):
+def plan_routes(db, context, lookback, lookahead, scope_id, *, diagnostics=None):
+    diagnostics = {} if diagnostics is None else diagnostics
     invoices = {r['record_id']: r for r in context['invoices'] if r['accepted'] and r['balance'] and r['balance']['valid'] and Decimal(r['balance']['remaining']) > 0}
     banks = [r for r in context['transactions'] if r['accepted'] and r['balance'] and r['balance']['valid'] and Decimal(r['balance']['remaining']) > 0]
     edges, eligible_bank_ids, fallback, held_banks = [], set(), set(), set()
@@ -83,6 +84,7 @@ def plan_routes(db, context, lookback, lookahead, scope_id):
             fallback.add(bank['record_id']); continue
         distribution = bank.get('explicit_distribution')
         if len(strong) > 1 and not distribution:
+            diagnostics[bank['record_id']] = 'Multiple explicit claims without a complete consistent distribution'
             fallback.add(bank['record_id']); continue
         local = []
         for candidate in strong:
@@ -137,12 +139,14 @@ def plan_routes(db, context, lookback, lookahead, scope_id):
                     changed = True
         component_edges = [edges[i] for i in sorted(component)]
         if inv_ids & fallback_invoices:
+            diagnostics.update(dict.fromkeys(bank_ids, 'Unresolved competing payment shares an invoice'))
             fallback.update(bank_ids)
             held_banks.update(bank_ids)
             continue
         try:
             validate_allocation_group(db, component_edges, lookback, lookahead, scope_id, context=context)
-        except ValueError:
+        except ValueError as error:
+            diagnostics.update(dict.fromkeys(bank_ids, str(error)))
             fallback.update(bank_ids)
             held_banks.update(bank_ids)
             continue
@@ -158,6 +162,7 @@ def plan_routes(db, context, lookback, lookahead, scope_id):
         if not rejected:
             break
         for component in rejected:
+            diagnostics.update(dict.fromkeys(component[2], 'Competing payment failed preflight'))
             fallback.update(component[2])
             held_banks.update(component[2])
             approved_components.remove(component)
